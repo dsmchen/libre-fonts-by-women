@@ -9,7 +9,10 @@
     "lint": "oxlint",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "data:import": "node scripts/import-fonts.mjs",
+    "data:download": "node scripts/fetch-fonts.mjs",
+    "data:validate": "node scripts/validate-fonts.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",
@@ -21,6 +24,7 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
+    "node-html-parser": "^9.0.14",
     "oxlint": "^1.94.0",
     "prettier": "^3.10.2",
     "tailwindcss": "^4.3.5",

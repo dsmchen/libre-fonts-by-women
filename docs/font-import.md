@@ -1,0 +1,66 @@
+# Font data import
+
+The catalogue on [design-research.be/by-womxn](https://www.design-research.be/by-womxn/)
+("Badass Libre Fonts by Womxn") is imported into `src/data/fonts.json` for use
+by this project.
+
+## Sources
+
+| Source                                                                                                                 | Role                                                           |
+| ---------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
+| [GitLab `lfurter/by-womxn`](https://gitlab.com/lfurter/by-womxn)                                                       | Text and font files from the last repository commit (2023)     |
+| [Wayback snapshot 20260106162833](https://web.archive.org/web/20260106162833/https://www.design-research.be/by-womxn/) | Newer entries added after 2023, plus files missing from GitLab |
+
+The live site is protected by an Anubis bot challenge, so the importer reads the
+archived page and the public repository instead. The snapshot is newer than the
+repository: it adds Ácrata, Asadera, Degheest (6 entries), Fraunces, Inclusive
+Sans, Pleasure ABC and Squatina.
+
+## Commands
+
+```sh
+npm run data:import      # parse sources, write fonts.json + font-faces.css
+npm run data:download    # fetch woff2/woff/otf files into public/fonts
+npm run data:validate    # check schema, paths and local font files
+npm run data:validate -- --skip-assets
+```
+
+Raw responses are cached in `.cache/fonts-import/` (gitignored) so imports can
+be re-run offline. Pass `--refresh` to ignore the cache. Downloads can be
+resumed; existing valid files are skipped. Use `--force` to refetch.
+
+## Output
+
+- `src/data/fonts.json` — 101 records, one per catalogue entry.
+- `src/styles/font-faces.css` — generated `@font-face` rules for every face
+  referenced by the dataset.
+- `public/fonts/**` — vendored font files (woff2 preferred, other formats only
+  when the source provides no woff2).
+- `scripts/font-overrides.json` — manual corrections for names, designers,
+  shared projects, specimen families and face matching.
+
+The dataset keeps the original description verbatim. `name` and `designers` are
+parsed from that text and reviewed against `font-overrides.json`; overrides win.
+`stylesNote` contains the site's separate weight/style note.
+
+### Records with special handling
+
+- **Degheest**: six records share the `Degheest` project and the same designers.
+- **Compagnon**, **Almendra**, **Oleo**, **Authentic Sans**, **Lexend**,
+  **Mon Hugo** and **Yaldevi**: split entries or styles grouped through
+  `facePrefixes` / `specimenFamily` overrides.
+- **Infini** and the empty Universe Else / Yamantrav placeholders are commented
+  out on the live page and therefore excluded.
+- **Literata** is loaded from Google Fonts by the original site and has no local
+  face yet: `assetsPending: true`.
+
+## Licensing
+
+The font files keep the licenses set by their designers and foundries. This
+import does not relicense them. Many link to Google Fonts, Velvetyne, Collletttivo
+or the designer's own site; check the linked source before redistributing or
+modifying a face. `src/data/ATTRIBUTION.md` lists the credits and sources.
+
+The original site's text and design are by Loraine Furter and contributors. The
+descriptions are imported for this project with attribution; they are not
+covered by the fonts' licenses.

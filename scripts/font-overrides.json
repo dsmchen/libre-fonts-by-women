@@ -1,0 +1,119 @@
+{
+  "skipSlugs": ["styles", "universe-else", "yamantrav"],
+  "fonts": {
+    "acrata": {
+      "name": "Ácrata",
+      "specimenFamily": "acrata"
+    },
+    "authenticsans90": {
+      "name": "Authentic Sans",
+      "facePrefixes": ["authenticsans"]
+    },
+    "authenticsanscondensed90": {
+      "name": "Authentic Sans Condensed",
+      "facePrefixes": ["authenticsanscondensed"]
+    },
+    "coconat-regular": {
+      "name": "Coconat"
+    },
+    "combine": {
+      "specimenFamily": "combine"
+    },
+    "compagnon-light": {
+      "name": "Compagnon Light & Roman",
+      "project": "Compagnon",
+      "facePrefixes": ["compagnon-light", "compagnon-roman"]
+    },
+    "compagnon-bold": {
+      "name": "Compagnon Bold",
+      "project": "Compagnon",
+      "facePrefixes": ["compagnon-bold"]
+    },
+    "dauphine": {
+      "name": "Dauphine"
+    },
+    "degheest-abordage": {
+      "name": "Degheest Abordage",
+      "project": "Degheest",
+      "facePrefixes": ["abordage"],
+      "specimenFamily": "Abordage"
+    },
+    "degheest-basalte-fond": {
+      "name": "Degheest Basalte",
+      "project": "Degheest",
+      "facePrefixes": ["basalte"],
+      "specimenFamily": "Basalte-Fond"
+    },
+    "degheest-director": {
+      "name": "Degheest Director",
+      "project": "Degheest",
+      "facePrefixes": ["director"],
+      "specimenFamily": "Director"
+    },
+    "degheest-ft88-regular": {
+      "name": "Degheest FT88",
+      "project": "Degheest",
+      "facePrefixes": ["ft88"],
+      "specimenFamily": "FT88-Regular"
+    },
+    "degheest-latitude": {
+      "name": "Degheest Latitude",
+      "project": "Degheest",
+      "facePrefixes": ["latitude"],
+      "specimenFamily": "Latitude"
+    },
+    "degheest-louise": {
+      "name": "Degheest Louise",
+      "project": "Degheest",
+      "facePrefixes": ["louise"],
+      "specimenFamily": "Louise"
+    },
+    "fraunces": {
+      "specimenFamily": "fraunces"
+    },
+    "inclusive-sans": {
+      "specimenFamily": "inclusive-sans"
+    },
+    "lexend-deca": {
+      "name": "Lexend",
+      "facePrefixes": ["lexend"]
+    },
+    "literata": {
+      "name": "Literata",
+      "assetsPending": true
+    },
+    "monhugo-in": {
+      "name": "Mon Hugo In & Out",
+      "facePrefixes": ["monhugo"]
+    },
+    "movement-direct": {
+      "name": "Movement Direct"
+    },
+    "movement-indirect": {
+      "name": "Movement Indirect"
+    },
+    "oleo": {
+      "name": "Oleo Script"
+    },
+    "ortica-light": {
+      "name": "Ortica"
+    },
+    "palanquin": {
+      "name": "Palanquin & Palanquin Dark"
+    },
+    "squatina": {
+      "specimenFamily": "squatina"
+    },
+    "typefesse": {
+      "facePrefixes": ["typefesse"]
+    },
+    "yaldevi": {
+      "facePrefixes": ["yaldevi"]
+    },
+    "pleasure-abc": {
+      "name": "PLEASURE ABC",
+      "specimenFamily": "pleasureABC",
+      "facePrefixes": ["pleasureabc"]
+    }
+  }
+}
