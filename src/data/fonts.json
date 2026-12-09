@@ -1,0 +1,3920 @@
+[
+  {
+    "id": "abeezee",
+    "sourceSlug": "abeezee",
+    "name": "ABeeZee",
+    "designers": ["Anja Meiners"],
+    "description": "ABeeZee by Anja Meiners is a children’s learning font. Open, friendly and simple, the definite shapes support the process of learning to read and write. The italic carefully reminds young readers of fluent writing movements and inspires them to create their own unique handwriting.",
+    "specimenFamily": "abeezeeregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/ABeeZee"
+      }
+    ],
+    "faces": [
+      {
+        "family": "abeezeeitalic",
+        "file": "abeezee-italic-webfont.woff2",
+        "weight": 400,
+        "style": "italic"
+      },
+      {
+        "family": "abeezeeregular",
+        "file": "abeezee-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "abhaya",
+    "sourceSlug": "abhaya",
+    "name": "Abhaya Libre",
+    "designers": ["Sol Matas", "Pushpanada Ekanayake"],
+    "description": "Abhaya Libre by Sol Matas and Pushpanada Ekanayake is a Latin and Sinhala font (Sri Lanka), inspired by the style of the original Sinhala, with the notable inherent contrast in between thick and thin strokes, was modified to tally with the visualization logics of Latin typefaces.",
+    "stylesNote": "Abhaya Libre has Regular, Medium, SemiBold, Bold, ExtraBold",
+    "specimenFamily": "abhaya_libreregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Abhaya+Libre"
+      }
+    ],
+    "faces": [
+      {
+        "family": "abhaya_libreregular",
+        "file": "abhayalibre-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "abhaya_libremedium",
+        "file": "abhayalibre-medium-webfont.woff2",
+        "weight": 500,
+        "style": "normal"
+      },
+      {
+        "family": "abhaya_librebold",
+        "file": "abhayalibre-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "abhaya_libresemibold",
+        "file": "abhayalibre-semibold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "abhaya_libreextrabold",
+        "file": "abhayalibre-extrabold-webfont.woff2",
+        "weight": 800,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "abril",
+    "sourceSlug": "abril",
+    "name": "Abril Fatface",
+    "designers": ["Veronika Burian", "José Scaglione"],
+    "description": "Abril Fatface by Veronika Burian and José Scaglione is inspired by the heavy titling fonts used in advertising posters in 19th century Britain and France. The thin serifs and clean curves lend the typeface a refined touch that give any headline an elegant appearance.",
+    "specimenFamily": "abril_fatfaceregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Abril+Fatface"
+      }
+    ],
+    "faces": [
+      {
+        "family": "abril_fatfaceregular",
+        "file": "abrilfatface-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "acrata",
+    "sourceSlug": "acrata",
+    "name": "Ácrata",
+    "designers": [
+      "Aspacia Kusulas",
+      "Karla Mateos",
+      "Romina Hernández",
+      "Sandra Morales",
+      "Tamara Segura"
+    ],
+    "description": "Ácrata (Serifas) by Aspacia Kusulas, Karla Mateos, Romina Hernández, Sandra Morales y Tamara Segura, is a font made to smash the Patriarchy. It was developed, as part of the 1st Typographic Tournament of the Letrástica Community 2020 in Mexico.",
+    "stylesNote": "Ácrata has Regular, Bold (Serifas) and Heavy.",
+    "specimenFamily": "acrata",
+    "links": [
+      {
+        "kind": "info",
+        "url": "https://www.behance.net/gallery/105933393/Acrata"
+      },
+      {
+        "kind": "download",
+        "url": "https://github.com/Torneo-Tipografico-Comunidad/Torneo-2020/tree/master/%C3%81crata"
+      }
+    ],
+    "faces": [
+      {
+        "family": "acrata",
+        "file": "Acrata_Text_Beta_4.otf",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "acrata-serifas",
+        "file": "Acrata_Serifas_Text_Heavy.otf",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "almendra",
+    "sourceSlug": "almendra",
+    "name": "Almendra",
+    "designers": ["Ana Sanfelippo"],
+    "description": "Almendra by Ana Sanfelippo is a typeface design based on calligraphy. Its style is related to the chancery and gothic hands. It is intended to be used in long texts, especially young children’s literature.",
+    "stylesNote": "Almendra has Italic, Bold, Bold Italic and a Display version",
+    "specimenFamily": "almendraregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Almendra"
+      }
+    ],
+    "faces": [
+      {
+        "family": "almendraitalic",
+        "file": "almendra-italic-webfont.woff2",
+        "weight": 400,
+        "style": "italic"
+      },
+      {
+        "family": "almendraregular",
+        "file": "almendra-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "almendrabold_italic",
+        "file": "almendra-bolditalic-webfont.woff2",
+        "weight": 700,
+        "style": "italic"
+      },
+      {
+        "family": "almendrabold",
+        "file": "almendra-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "almendra-display",
+    "sourceSlug": "almendra-display",
+    "name": "Almendra Display",
+    "designers": ["Ana Sanfelippo"],
+    "description": "Almendra Display by Ana Sanfelippo is a typeface design based on calligraphy. Its style is related to the chancery and gothic hands. It is intended to be used in long texts, especially young children’s literature.",
+    "specimenFamily": "almendra_displayregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Almendra+Display"
+      }
+    ],
+    "faces": [
+      {
+        "family": "almendra_displayregular",
+        "file": "almendradisplay-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "amarante",
+    "sourceSlug": "amarante",
+    "name": "Amarante",
+    "designers": ["Karolina Lach"],
+    "description": "Amarante by Karolina Lach uses unconventional Art Nouveau inspired shapes. Amarante is a display face but works surprisingly well in text and headlines too.",
+    "specimenFamily": "amaranteregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Amarante"
+      }
+    ],
+    "faces": [
+      {
+        "family": "amaranteregular",
+        "file": "amarante-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "amaranth",
+    "sourceSlug": "amaranth",
+    "name": "Amaranth",
+    "designers": ["Gesine Todt"],
+    "description": "Amaranth by Gesine Todt is a friendly upright italic design with a slight contrast and distinctive curves.",
+    "stylesNote": "Amaranth has Regular, Italic, Bold, Bold Italic",
+    "specimenFamily": "amaranthregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Amaranth"
+      }
+    ],
+    "faces": [
+      {
+        "family": "amaranthitalic",
+        "file": "amaranth-italic-webfont.woff2",
+        "weight": 400,
+        "style": "italic"
+      },
+      {
+        "family": "amaranthregular",
+        "file": "amaranth-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "amaranthbold_italic",
+        "file": "amaranth-bolditalic-webfont.woff2",
+        "weight": 700,
+        "style": "italic"
+      },
+      {
+        "family": "amaranthbold",
+        "file": "amaranth-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "andada",
+    "sourceSlug": "andada",
+    "name": "Andada",
+    "designers": ["Carolina Giovagnoli"],
+    "description": "Andada by Carolina Giovagnoli is a text font with an organic-slab serif, hybrid style, a solid design of medium stroke contrast.",
+    "stylesNote": "Andada has Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, ExtraBold, ExtraBold Italic",
+    "specimenFamily": "andadaregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Andada+Pro"
+      }
+    ],
+    "faces": [
+      {
+        "family": "andadaitalic",
+        "file": "andada-italic-webfont.woff2",
+        "weight": 400,
+        "style": "italic"
+      },
+      {
+        "family": "andada_scitalic",
+        "file": "andadasc-italic-webfont.woff2",
+        "weight": 400,
+        "style": "italic"
+      },
+      {
+        "family": "andadaregular",
+        "file": "andada-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "andada_scregular",
+        "file": "andadasc-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "andadabold_italic",
+        "file": "andada-bolditalic-webfont.woff2",
+        "weight": 700,
+        "style": "italic"
+      },
+      {
+        "family": "andada_scbold_italic",
+        "file": "andadasc-bolditalic-webfont.woff2",
+        "weight": 700,
+        "style": "italic"
+      },
+      {
+        "family": "andadabold",
+        "file": "andada-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "andada_scbold",
+        "file": "andadasc-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "anthony",
+    "sourceSlug": "anthony",
+    "name": "Anthony",
+    "designers": ["Sun Young Oh"],
+    "description": "Anthony by Sun Young Oh is inspired from artworks by British sculptor Anthony Caro. The form of this typeface comes from his sculptures that are leaning against each other. The typeface is packed with alternates for most letters that are pseudo-randomly picked when you write some text. Sun Young Oh is a graphic designer from South Korea who studied graphic design in HfG Karlsruhe in Germany. Her focus lies in building and experimenting with new tools to create humour and play through design. She often applies random combinatorics through a self-generated system to produce unexpected visual results.",
+    "specimenFamily": "anthony",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://www.velvetyne.fr/fonts/anthony/"
+      }
+    ],
+    "faces": [
+      {
+        "family": "anthony",
+        "file": "Anthony.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "arbutus",
+    "sourceSlug": "arbutus",
+    "name": "Arbutus Slab",
+    "designers": ["Karolina Lach"],
+    "description": "Arbutus Slab by Karolina Lach is a sturdy, medium contrast, slab serif typeface inspired by 18th and 19th American jobbing type. The generous spacing found in this design means that it can be used at fairly small sizes which makes it surprisingly versatile.",
+    "specimenFamily": "arbutus_slabregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Arbutus+Slab"
+      }
+    ],
+    "faces": [
+      {
+        "family": "arbutus_slabregular",
+        "file": "arbutusslab-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "armata",
+    "sourceSlug": "armata",
+    "name": "Armata",
+    "designers": ["Viktoriya Grabowska"],
+    "description": "Armata by Viktoriya Grabowska is a low contrast sans serif text face, with a mixture of familiar and unfamiliar shapes.",
+    "specimenFamily": "armataregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Armata"
+      }
+    ],
+    "faces": [
+      {
+        "family": "armataregular",
+        "file": "armata-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "asadera",
+    "sourceSlug": "asadera",
+    "name": "Asadera",
+    "designers": [
+      "Las Plebes (Mónica Elizabeth Munguía Cejudo, Rebeca Anaya Martinez, Jassiel Rivera Arreola, Karla P. Pasten López y Nitzchia Elena Díaz Zazueta)"
+    ],
+    "description": "Asadera by Las Plebes (Mónica Elizabeth Munguía Cejudo, Rebeca Anaya Martinez, Jassiel Rivera Arreola, Karla P. Pasten López y Nitzchia Elena Díaz Zazueta) is a Neo-grotesque sans-serif font that features a low contrast, which is ideal to be used for UI and web projects. It was developed, as part of the 1st Typographic Tournament of the Letrástica Community 2020 in Mexico.",
+    "specimenFamily": "asadera",
+    "links": [
+      {
+        "kind": "info",
+        "url": "https://www.behance.net/gallery/104364797/Asadera-Sans"
+      },
+      {
+        "kind": "download",
+        "url": "https://github.com/Torneo-Tipografico-Comunidad/Torneo-2020/tree/master/Plebes"
+      }
+    ],
+    "faces": [
+      {
+        "family": "asadera",
+        "file": "Asadera-regular.otf",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "asul",
+    "sourceSlug": "asul",
+    "name": "Asul",
+    "designers": ["Mariela Monsalve"],
+    "description": "Asul by Mariela Monsalve can be described as a baroque humanist typface. It has semi-serifs and it is a type revival project developed for editorial use. It is based on a typeface found in some Argentinian books and magazines from the early 20th century.",
+    "stylesNote": "Asul has Regular and Bold",
+    "specimenFamily": "asulregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Asul"
+      }
+    ],
+    "faces": [
+      {
+        "family": "asulregular",
+        "file": "asul-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "asulbold",
+        "file": "asul-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "authenticsans90",
+    "sourceSlug": "authenticsans90",
+    "name": "Authentic Sans",
+    "designers": ["Christina Janus", "Desmond Wong"],
+    "description": "Authentic Sans 60, 90, 130, 150 by Christina Janus and Desmond Wong is a typeface intended for situations where Oriya Sangam MN seems too sophisticated and LiHei Pro too vulgar, or vice versa. Authentic Sans explores the semiotic and aesthetic idiosyncrasies of the anonymous Latin glyphs included with CJK system fonts; the typeface aims to subvert the Eurocentric standards of typographic quality and refinement.",
+    "stylesNote": "Authentic Sans has 60, 90, 130, 150 and Condensed 60, 90, 130, 150",
+    "specimenFamily": "authenticsans90",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://authentic.website/shop.html#sans"
+      }
+    ],
+    "faces": [
+      {
+        "family": "authenticsans60",
+        "file": "AUTHENTICSans-60.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "authenticsans90",
+        "file": "AUTHENTICSans-90.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "authenticsans130",
+        "file": "AUTHENTICSans-130.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "authenticsans150",
+        "file": "AUTHENTICSans-150.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "authenticsanscondensed90",
+    "sourceSlug": "authenticsanscondensed90",
+    "name": "Authentic Sans Condensed",
+    "designers": ["Christina Janus", "Desmond Wong"],
+    "description": "Authentic Sans Condensed 60, 90, 130, 150 by Christina Janus and Desmond Wong is a typeface intended for situations where Oriya Sangam MN seems too sophisticated and LiHei Pro too vulgar, or vice versa. Authentic Sans explores the semiotic and aesthetic idiosyncrasies of the anonymous Latin glyphs included with CJK system fonts; the typeface aims to subvert the Eurocentric standards of typographic quality and refinement.",
+    "specimenFamily": "authenticsanscondensed90",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://authentic.website/shop.html#sans"
+      }
+    ],
+    "faces": [
+      {
+        "family": "authenticsanscondensed60",
+        "file": "AUTHENTICSans-Condensed-60.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "authenticsanscondensed90",
+        "file": "AUTHENTICSans-Condensed-90.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "authenticsanscondensed130",
+        "file": "AUTHENTICSans-Condensed-130.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "authenticsanscondensed150",
+        "file": "AUTHENTICSans-Condensed-150.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "bitter",
+    "sourceSlug": "bitter",
+    "name": "Bitter",
+    "designers": ["Sol Matas"],
+    "description": "Bitter by Sol Matas is a contemporary slab serif typeface for text, specially designed for comfortably reading on any computer or device.",
+    "specimenFamily": "bitterregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Bitter"
+      }
+    ],
+    "faces": [
+      {
+        "family": "bitteritalic",
+        "file": "bitter-italic-webfont.woff2",
+        "weight": 400,
+        "style": "italic"
+      },
+      {
+        "family": "bitterregular",
+        "file": "bitter-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "bitterbold",
+        "file": "bitter-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "caladea",
+    "sourceSlug": "caladea",
+    "name": "Caladea",
+    "designers": ["Carolina Giovagnoli", "Andres Torresi"],
+    "description": "Caladea by Carolina Giovagnoli and Andres Torresi is a modern, friendly serif font which works with Afrikaans, Baltic, Basic Latin, Catalan, Central European, Dutch, Esperanto, Euro, Turkish and Western European languages.",
+    "specimenFamily": "caladearegular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Caladea"
+      }
+    ],
+    "faces": [
+      {
+        "family": "caladeaitalic",
+        "file": "caladea-italic-webfont.woff2",
+        "weight": 400,
+        "style": "italic"
+      },
+      {
+        "family": "caladearegular",
+        "file": "caladea-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "caladeabold_italic",
+        "file": "caladea-bolditalic-webfont.woff2",
+        "weight": 700,
+        "style": "italic"
+      },
+      {
+        "family": "caladeabold",
+        "file": "caladea-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "cambay",
+    "sourceSlug": "cambay",
+    "name": "Cambay",
+    "designers": ["Pooja Saxena"],
+    "description": "Cambay by Pooja Saxena is a libre Devanagari typeface family designed to match the Latin Cantarell. It comes in two weights, Regular and Bold, in upright and oblique styles. The oblique styles are slanted with only the absolutely necessary optical corrections.",
+    "specimenFamily": "cambayregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Cambay"
+      }
+    ],
+    "faces": [
+      {
+        "family": "cambayitalic",
+        "file": "cambay-italic-webfont.woff2",
+        "weight": 400,
+        "style": "italic"
+      },
+      {
+        "family": "cambayregular",
+        "file": "cambay-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "cambaybold_italic",
+        "file": "cambay-bolditalic-webfont.woff2",
+        "weight": 700,
+        "style": "italic"
+      },
+      {
+        "family": "cambaybold",
+        "file": "cambay-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "cambo",
+    "sourceSlug": "cambo",
+    "name": "Cambo",
+    "designers": ["Carolina Giovagnoli", "Andrés Torresi"],
+    "description": "Cambo by Carolina Giovagnoli and Andrés Torresi is a modern Latin typeface inspired by the contrast, style and ornaments of Khmer typefaces and writing styles. Its main objective is to be used to write Latin texts in a Khmer context, but it is also an elegant choice for all kinds of texts.",
+    "specimenFamily": "camboregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Cambo"
+      }
+    ],
+    "faces": [
+      {
+        "family": "camboregular",
+        "file": "cambo-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "cantataone",
+    "sourceSlug": "cantataone",
+    "name": "Cantata One",
+    "designers": ["Joana Correia"],
+    "description": "Cantata One by Joana Correia is a high contrast extended Didone style text face. In addition to being useful in medium to large text sizes, Cantata One is meant to evoke luxury when used in display sizes. Cantata One was originally inspired by hand written letters made with a pointed pen on an old handmade map of New York City.",
+    "specimenFamily": "cantata_oneregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Cantata+One"
+      }
+    ],
+    "faces": [
+      {
+        "family": "cantata_oneregular",
+        "file": "cantataone-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "capriola",
+    "sourceSlug": "capriola",
+    "name": "Capriola",
+    "designers": ["Viktoriya Grabowska"],
+    "description": "Capriola by Viktoriya Grabowska is a sans-serif typeface whose unique style draws upon forms seen in handwriting and italic types. Skeletons of the most characteristic glyphs are inspired by quick handwriting and based on a single hand movement (G,a,g,k,e).",
+    "specimenFamily": "capriolaregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Capriola"
+      }
+    ],
+    "faces": [
+      {
+        "family": "capriolaregular",
+        "file": "capriola-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "catamaran",
+    "sourceSlug": "catamaran",
+    "name": "Catamaran",
+    "designers": ["Pria Ravichandran"],
+    "description": "Catamaran by Pria Ravichandran Latin and Tamil text type family designed for the digital age. The Tamil is monolinear and was designed alongside the sans serif Latin and Devanagari family Palanquin.",
+    "specimenFamily": "catamaranregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Catamaran"
+      }
+    ],
+    "faces": [
+      {
+        "family": "catamaranthin",
+        "file": "catamaran-thin-webfont.woff2",
+        "weight": 100,
+        "style": "normal"
+      },
+      {
+        "family": "catamaranextralight",
+        "file": "catamaran-extralight-webfont.woff2",
+        "weight": 200,
+        "style": "normal"
+      },
+      {
+        "family": "catamaranlight",
+        "file": "catamaran-light-webfont.woff2",
+        "weight": 300,
+        "style": "normal"
+      },
+      {
+        "family": "catamaranregular",
+        "file": "catamaran-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "catamaranmedium",
+        "file": "catamaran-medium-webfont.woff2",
+        "weight": 500,
+        "style": "normal"
+      },
+      {
+        "family": "catamaranbold",
+        "file": "catamaran-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "catamaransemibold",
+        "file": "catamaran-semibold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "catamaranextrabold",
+        "file": "catamaran-extrabold-webfont.woff2",
+        "weight": 800,
+        "style": "normal"
+      },
+      {
+        "family": "catamaranblack",
+        "file": "catamaran-black-webfont.woff2",
+        "weight": 900,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "cherry-swash",
+    "sourceSlug": "cherry-swash",
+    "name": "Cherry Swash",
+    "designers": ["Nataliya Kasatkina"],
+    "description": "Cherry Swash by Nataliya Kasatkina is a contemporary, monolinear slab-serif with eye-catching forms and elegant swash capitals.",
+    "specimenFamily": "cherry_swashregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Cherry+Swash"
+      }
+    ],
+    "faces": [
+      {
+        "family": "cherry_swashregular",
+        "file": "cherryswash-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "cherry_swashbold",
+        "file": "cherryswash-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "cirruscumulus",
+    "sourceSlug": "cirruscumulus",
+    "name": "Cirrus Cumulus",
+    "designers": ["Clara Sambot"],
+    "description": "Cirrus Cumulus, dessinée par Clara Sambot, est une typographie sans courbes mais avec plusieurs alternatives au point médian et des glyphes inclusifs et non-binaires. CirrusCumulus by Clara Sambot was designed without using curves and is a hybridization of two styles: it has a lineal-style lowercase set, as well as a script-like uppercase set, while some glyphs adopt italic forms which produce unusual combinations, arabesques and ligatures. CirrusCumulus includes a large panel of characters that can be used to draw figures, shapes or patterns, a variable ligature system, and many non-binary and inclusive glyphs.",
+    "specimenFamily": "cirruscumulus",
+    "links": [
+      {
+        "kind": "info",
+        "url": "https://gitlab.com/Clarasambot/cirruscumulus/-/raw/master/Specimen/specimen_book.pdf"
+      },
+      {
+        "kind": "download",
+        "url": "https://www.velvetyne.fr/fonts/cirruscumulus/"
+      }
+    ],
+    "faces": [
+      {
+        "family": "cirruscumulus",
+        "file": "CirrusCumulus.woff",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "coconat-regular",
+    "sourceSlug": "coconat-regular",
+    "name": "Coconat",
+    "designers": ["Sara Lavazza"],
+    "description": "Coconat Regular and Bold Extented by Sara Lavazza is an arrogant two style non-conventional type family: a flared fair-proportioned regular style which changes completely its impact in the extended bold version.",
+    "specimenFamily": "coconat-regular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "http://www.collletttivo.it/"
+      }
+    ],
+    "faces": [
+      {
+        "family": "coconat-regular",
+        "file": "coconat-regular.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "coconat-boldext",
+        "file": "coconat-boldext.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "combine",
+    "sourceSlug": "combine",
+    "name": "Combine",
+    "designers": ["Julie Patard"],
+    "description": "Combine, dessiné.e par Julie Patard, est hybride, sa structure est fluide et ses déliés sont décalés. La Combine est en perpétuelle évolution depuis 2018, et elle contient les glyphes inclusifs qui permettent de s'adresser à tous.tes les indiscipliné.es, les résistant.es et à touxx les amoureux.ses de la liberté. La Combine combine plusieurs types de typo, elle est née de l'intersection des courbes d'une linéale et d'une didone.",
+    "specimenFamily": "combine",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://www.design-research.be/by-womxn/fonts/Combine.otf"
+      }
+    ],
+    "faces": [
+      {
+        "family": "combine",
+        "file": "Combine.otf",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "compagnon-light",
+    "sourceSlug": "compagnon-light",
+    "name": "Compagnon Light & Roman",
+    "project": "Compagnon",
+    "designers": ["Juliette Duhé", "Léa Pradine"],
+    "description": "Compagnon Light and Roman by Juliette Duhé and Léa Pradine finds its inspiration in the online archives of Typewriter Database specimens and combines different periods of the history of typewriter typefaces.",
+    "specimenFamily": "compagnon-light",
+    "links": [
+      {
+        "kind": "download",
+        "url": "http://velvetyne.fr/fonts/compagnon/"
+      }
+    ],
+    "faces": [
+      {
+        "family": "compagnon-light",
+        "file": "compagnon-light.woff2",
+        "weight": 300,
+        "style": "normal"
+      },
+      {
+        "family": "compagnon-roman",
+        "file": "compagnon-roman.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "compagnon-bold",
+    "sourceSlug": "compagnon-bold",
+    "name": "Compagnon Bold",
+    "project": "Compagnon",
+    "designers": ["Chloé Lozano"],
+    "description": "Compagnon Bold by Chloé Lozano is a bolder script member of the Compagnon family below. Inspired by typewriter archives, it brings the constraint of being a linked script monospace.",
+    "specimenFamily": "compagnon-bold",
+    "links": [
+      {
+        "kind": "download",
+        "url": "http://velvetyne.fr/fonts/compagnon/"
+      }
+    ],
+    "faces": [
+      {
+        "family": "compagnon-bold",
+        "file": "compagnon-bold.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "courgette",
+    "sourceSlug": "courgette",
+    "name": "Courgette",
+    "designers": ["Karolina Lach"],
+    "description": "Courgette by Karolina Lach is a medium-contrast, brushy, italic-script typeface. The genre is traditionally used at large sizes but Courgette was carefully made for the web, with low stroke contrast that works well in smaller sizes and even in text.",
+    "specimenFamily": "courgetteregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Courgette"
+      }
+    ],
+    "faces": [
+      {
+        "family": "courgetteregular",
+        "file": "courgette-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "dauphine",
+    "sourceSlug": "dauphine",
+    "name": "Dauphine",
+    "designers": [
+      "Coline Sunier",
+      "Stéphanie Vilayphiou",
+      "Alexandre Leray",
+      "Charles Mazé"
+    ],
+    "description": "Dauphine regular et italic (et Dingbats, …), dessinée par Coline Sunier, Stéphanie Vilayphiou, Alexandre Leray et Charles Mazé dans le contexte de la nouvelle identité de l'ÉSAD Valence, est une typographie sans sérif basée sur des lettrages relevés sur des cartographies de la fin du XIXe siècle jusqu’au milieu du XXe siècle, et conçue d’après des modèles pour dessinateurs industriels ou cartographes français et américains. La graisse et les formes de la Dauphine se rapprochent des signes mono-linéaires utilisés en cartographie tout en faisant référence aux modèles destinés à l’apprentissage de l’écriture par le squelette des lettres. La Dauphine est l’unique typographie de l’identité visuelle et est utilisée sur l’ensemble des supports. Elle se compose d’un romain, d’une italique (romain penché) et de dingbats dans une graisse moyenne. Afin de créer différents niveaux de lecture en référence à la cartographie, la Dauphine possède un set de caractères en exposant. Ainsi, à partir d’un même dessin, d’une même graisse et d’un même corps, il est possible d'obtenir plusieurs niveaux de lecture. Regular, Italic, Dingbats, Superior.",
+    "specimenFamily": "dauphine",
+    "links": [
+      {
+        "kind": "info",
+        "url": "http://www.esad-gv.fr/fr/contact/identite-visuelle/ecrire-lecole-superieure-dart-et-design-grenoble-v/"
+      },
+      {
+        "kind": "download",
+        "url": "http://www.esad-gv.fr/media/images/Identite/%C3%89SAD%E2%80%A2%E2%80%A2_Dauphine_DEF.zip"
+      }
+    ],
+    "faces": [
+      {
+        "family": "dauphine",
+        "file": "dauphine_italic-webfont.woff2",
+        "weight": 400,
+        "style": "italic"
+      },
+      {
+        "family": "dauphine",
+        "file": "dauphine_regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "degheest-abordage",
+    "sourceSlug": "degheest-abordage",
+    "name": "Degheest Abordage",
+    "project": "Degheest",
+    "designers": [
+      "Ange Degheest",
+      "Eugénie Bidaut",
+      "Oriane Charvieux",
+      "Mandy Elbé",
+      "Luna Delabre",
+      "Camille Depalle",
+      "Justine Herbel",
+      "May Jolivet",
+      "Benjamin Gomez"
+    ],
+    "description": "Degheest👻 Abordage is part of the project “Reviving Ange Degheest” by Ange Degheest, Eugénie Bidaut, Oriane Charvieux, Mandy Elbé, Luna Delabre, Camille Depalle, Justine Herbel, May Jolivet and Benjamin Gomez, a sort of resurrection of the memory of Ange Degheest and other forgotten women in the field of type design before the 1980s, bearing witness to the technical upheavals in printing and telecommunications in the second half of the 20th century.",
+    "specimenFamily": "Abordage",
+    "links": [
+      {
+        "kind": "info",
+        "url": "https://velvetyne.fr/degheest/fr.html"
+      },
+      {
+        "kind": "download",
+        "url": "https://velvetyne.fr/fonts/degheest/"
+      }
+    ],
+    "faces": [
+      {
+        "family": "Abordage",
+        "file": "degheest/Abordage-Regular.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "degheest-director",
+    "sourceSlug": "degheest-director",
+    "name": "Degheest Director",
+    "project": "Degheest",
+    "designers": [
+      "Ange Degheest",
+      "Eugénie Bidaut",
+      "Oriane Charvieux",
+      "Mandy Elbé",
+      "Luna Delabre",
+      "Camille Depalle",
+      "Justine Herbel",
+      "May Jolivet",
+      "Benjamin Gomez"
+    ],
+    "description": "Degheest👻 Director is part of the project “Reviving Ange Degheest” by Ange Degheest, Eugénie Bidaut, Oriane Charvieux, Mandy Elbé, Luna Delabre, Camille Depalle, Justine Herbel, May Jolivet and Benjamin Gomez, a sort of resurrection of the memory of Ange Degheest and other forgotten women in the field of type design before the 1980s, bearing witness to the technical upheavals in printing and telecommunications in the second half of the 20th century.",
+    "specimenFamily": "Director",
+    "links": [
+      {
+        "kind": "info",
+        "url": "https://velvetyne.fr/degheest/fr.html"
+      },
+      {
+        "kind": "download",
+        "url": "https://velvetyne.fr/fonts/degheest/"
+      }
+    ],
+    "faces": [
+      {
+        "family": "Director",
+        "file": "degheest/Director-Regular.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "degheest-latitude",
+    "sourceSlug": "degheest-latitude",
+    "name": "Degheest Latitude",
+    "project": "Degheest",
+    "designers": [
+      "Ange Degheest",
+      "Eugénie Bidaut",
+      "Oriane Charvieux",
+      "Mandy Elbé",
+      "Luna Delabre",
+      "Camille Depalle",
+      "Justine Herbel",
+      "May Jolivet",
+      "Benjamin Gomez"
+    ],
+    "description": "Degheest👻 Latitude is part of the project “Reviving Ange Degheest” by Ange Degheest, Eugénie Bidaut, Oriane Charvieux, Mandy Elbé, Luna Delabre, Camille Depalle, Justine Herbel, May Jolivet and Benjamin Gomez, a sort of resurrection of the memory of Ange Degheest and other forgotten women in the field of type design before the 1980s, bearing witness to the technical upheavals in printing and telecommunications in the second half of the 20th century.",
+    "specimenFamily": "Latitude",
+    "links": [
+      {
+        "kind": "info",
+        "url": "https://velvetyne.fr/degheest/fr.html"
+      },
+      {
+        "kind": "download",
+        "url": "https://velvetyne.fr/fonts/degheest/"
+      }
+    ],
+    "faces": [
+      {
+        "family": "Latitude",
+        "file": "degheest/Latitude-Regular.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "degheest-louise",
+    "sourceSlug": "degheest-louise",
+    "name": "Degheest Louise",
+    "project": "Degheest",
+    "designers": [
+      "Ange Degheest",
+      "Eugénie Bidaut",
+      "Oriane Charvieux",
+      "Mandy Elbé",
+      "Luna Delabre",
+      "Camille Depalle",
+      "Justine Herbel",
+      "May Jolivet",
+      "Benjamin Gomez"
+    ],
+    "description": "Degheest👻 Louise is part of the project “Reviving Ange Degheest” by Ange Degheest, Eugénie Bidaut, Oriane Charvieux, Mandy Elbé, Luna Delabre, Camille Depalle, Justine Herbel, May Jolivet and Benjamin Gomez, a sort of resurrection of the memory of Ange Degheest and other forgotten women in the field of type design before the 1980s, bearing witness to the technical upheavals in printing and telecommunications in the second half of the 20th century.",
+    "specimenFamily": "Louise",
+    "links": [
+      {
+        "kind": "info",
+        "url": "https://velvetyne.fr/degheest/fr.html"
+      },
+      {
+        "kind": "download",
+        "url": "https://velvetyne.fr/fonts/degheest/"
+      }
+    ],
+    "faces": [
+      {
+        "family": "Louise",
+        "file": "degheest/Louise-Regular.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "degheest-ft88-regular",
+    "sourceSlug": "degheest-FT88-Regular",
+    "name": "Degheest FT88",
+    "project": "Degheest",
+    "designers": [
+      "Ange Degheest",
+      "Eugénie Bidaut",
+      "Oriane Charvieux",
+      "Mandy Elbé",
+      "Luna Delabre",
+      "Camille Depalle",
+      "Justine Herbel",
+      "May Jolivet",
+      "Benjamin Gomez"
+    ],
+    "description": "Degheest👻 FT88 Gothique, Italic, School et Serif is part of the project “Reviving Ange Degheest” by Ange Degheest, Eugénie Bidaut, Oriane Charvieux, Mandy Elbé, Luna Delabre, Camille Depalle, Justine Herbel, May Jolivet and Benjamin Gomez, a sort of resurrection of the memory of Ange Degheest and other forgotten women in the field of type design before the 1980s, bearing witness to the technical upheavals in printing and telecommunications in the second half of the 20th century.",
+    "specimenFamily": "FT88-Regular",
+    "links": [
+      {
+        "kind": "info",
+        "url": "https://velvetyne.fr/degheest/fr.html"
+      },
+      {
+        "kind": "download",
+        "url": "https://velvetyne.fr/fonts/degheest/"
+      }
+    ],
+    "faces": [
+      {
+        "family": "FT88Italic",
+        "file": "degheest/FT88-Italic.woff2",
+        "weight": 400,
+        "style": "italic"
+      },
+      {
+        "family": "FT88Gothique",
+        "file": "degheest/FT88-Gothique.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "FT88School",
+        "file": "degheest/FT88-School.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "FT88-Regular",
+        "file": "degheest/FT88-Regular.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "FT88-Serif",
+        "file": "degheest/FT88-Serif.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "degheest-basalte-fond",
+    "sourceSlug": "degheest-Basalte-Fond",
+    "name": "Degheest Basalte",
+    "project": "Degheest",
+    "designers": [
+      "Ange Degheest",
+      "Eugénie Bidaut",
+      "Oriane Charvieux",
+      "Mandy Elbé",
+      "Luna Delabre",
+      "Camille Depalle",
+      "Justine Herbel",
+      "May Jolivet",
+      "Benjamin Gomez"
+    ],
+    "description": "Degheest👻 Basalte fond et Volume is part of the project “Reviving Ange Degheest” by Ange Degheest, Eugénie Bidaut, Oriane Charvieux, Mandy Elbé, Luna Delabre, Camille Depalle, Justine Herbel, May Jolivet and Benjamin Gomez, a sort of resurrection of the memory of Ange Degheest and other forgotten women in the field of type design before the 1980s, bearing witness to the technical upheavals in printing and telecommunications in the second half of the 20th century.",
+    "specimenFamily": "Basalte-Fond",
+    "links": [
+      {
+        "kind": "info",
+        "url": "https://velvetyne.fr/degheest/fr.html"
+      },
+      {
+        "kind": "download",
+        "url": "https://velvetyne.fr/fonts/degheest/"
+      }
+    ],
+    "faces": [
+      {
+        "family": "Basalte-Fond",
+        "file": "degheest/Basalte-Fond.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "Basalte-Volume",
+        "file": "degheest/Basalte-Volume.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "delius",
+    "sourceSlug": "delius",
+    "name": "Delius",
+    "designers": ["Natalia Raices"],
+    "description": "Delius by Natalia Raices is a comic book lettering typeface. A round marker was used to define Delius’s stroke: the line gets thicker at both ends to define the beginning and end of the stroke, as a marker line would do, and the ductus imitates the movements of handwriting.",
+    "specimenFamily": "deliusregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Delius"
+      }
+    ],
+    "faces": [
+      {
+        "family": "deliusregular",
+        "file": "delius-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "delius_unicaseregular",
+        "file": "deliusunicase-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "delius_unicasebold",
+        "file": "deliusunicase-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "euripides",
+    "sourceSlug": "euripides",
+    "name": "Euripides",
+    "designers": ["Tanvi Sharma"],
+    "description": "Euripides by Tanvi Sharma is a typeface designed for Anne Carson's Grief Lessons, a translation of Four Plays by Euripides. It is a reverse stress body typeface.",
+    "specimenFamily": "euripides_semibold",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://github.com/ny3t0/euripides-files"
+      }
+    ],
+    "faces": [
+      {
+        "family": "euripides_semibold",
+        "file": "Euripides-SemiBold_web.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "fjord",
+    "sourceSlug": "fjord",
+    "name": "Fjord One",
+    "designers": ["Viktoriya Grabowska"],
+    "description": "Fjord One by Viktoriya Grabowska is a serif typeface designed with printed books in mind, and particularly intended for long texts in small print sizes.",
+    "specimenFamily": "fjordone",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://www.fontsquirrel.com/fonts/fjord"
+      }
+    ],
+    "faces": [
+      {
+        "family": "fjordone",
+        "file": "fjordone-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "fraunces",
+    "sourceSlug": "fraunces",
+    "name": "Fraunces",
+    "designers": ["Phaedra Charles", "Flavia Zimbardi"],
+    "description": "Fraunces by Phaedra Charles and Flavia Zimbardi is a display, \"Old Style\" soft-serif typeface inspired by the mannerisms of early 20th century typefaces such as Windsor, Souvenir, and the Cooper Series.",
+    "specimenFamily": "fraunces",
+    "links": [
+      {
+        "kind": "info",
+        "url": "https://fraunces.undercase.xyz/"
+      },
+      {
+        "kind": "download",
+        "url": "https://github.com/undercasetype/Fraunces/releases"
+      }
+    ],
+    "faces": [
+      {
+        "family": "fraunces",
+        "file": "Fraunces72ptSuperSoft-Light.woff2",
+        "weight": 300,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "fredoka-one",
+    "sourceSlug": "fredoka-one",
+    "name": "Fredoka One",
+    "designers": ["Milena Brandao"],
+    "description": "Fredoka One by Milena Brandao is a big, round, bold font that is perfect for adding a little fun to any headline or large text.",
+    "specimenFamily": "fredoka_oneregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Fredoka+One"
+      }
+    ],
+    "faces": [
+      {
+        "family": "fredoka_oneregular",
+        "file": "fredokaone-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "gemunu",
+    "sourceSlug": "gemunu",
+    "name": "Gemunu Libre ෴",
+    "designers": ["Sol Matas", "Pushpanada Ekanayake"],
+    "description": "Gemunu Libre ෴ by Sol Matas and Pushpanada Ekanayake is a Latin and Sinhala font (Sri Lanka).",
+    "specimenFamily": "gemunu_libreregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://github.com/mooniak/gemunu-libre-font"
+      }
+    ],
+    "faces": [
+      {
+        "family": "gemunu_librelight",
+        "file": "gemunulibre-light-webfont.woff2",
+        "weight": 300,
+        "style": "normal"
+      },
+      {
+        "family": "gemunu_libreregular",
+        "file": "gemunulibre-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "gemunu_libremedium",
+        "file": "gemunulibre-medium-webfont.woff2",
+        "weight": 500,
+        "style": "normal"
+      },
+      {
+        "family": "gemunu_librebold",
+        "file": "gemunulibre-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "gemunu_libreextrabold",
+        "file": "gemunulibre-extrabold-webfont.woff2",
+        "weight": 800,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "gudea",
+    "sourceSlug": "gudea",
+    "name": "Gudea",
+    "designers": ["Agustina Mingote"],
+    "description": "Gudea by Agustina Mingote is inspired by engineering documentation, it expresses the technical feeling of graphic information enjoyed by those who are interested in areas such as engineering, land surveying and architecture. Initially this type was developed for use in labels and maps",
+    "specimenFamily": "gudearegular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Gudea"
+      }
+    ],
+    "faces": [
+      {
+        "family": "gudeaitalic",
+        "file": "gudea-italic-webfont.woff2",
+        "weight": 400,
+        "style": "italic"
+      },
+      {
+        "family": "gudearegular",
+        "file": "gudea-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "gudeabold",
+        "file": "gudea-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "happy-monkey",
+    "sourceSlug": "happy-monkey",
+    "name": "Happy Monkey",
+    "designers": ["Brenda Gallo"],
+    "description": "Happy Monkey by Brenda Gallo is a display sans serif typeface family, with thin and rounded strokes. Suitable for informal headlines and all your fun typography!",
+    "specimenFamily": "happy_monkeyregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Happy+Monkey"
+      }
+    ],
+    "faces": [
+      {
+        "family": "happy_monkeyregular",
+        "file": "happymonkey-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "harmattan",
+    "sourceSlug": "harmattan",
+    "name": "Harmattan",
+    "designers": ["Becca Hirsbrunner", "George W. Nuss", "Iska Routamaa"],
+    "description": "Harmattan by Becca Hirsbrunner, George W. Nuss and Iska Routamaa is named after the trade winds that blow during the winter in West Africa. It is designed in a Warsh style to suit the needs of languages using the Arabic script in West Africa.",
+    "specimenFamily": "harmattanregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Harmattan"
+      }
+    ],
+    "faces": [
+      {
+        "family": "harmattanregular",
+        "file": "harmattan-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "hind",
+    "sourceSlug": "hind",
+    "name": "Hind",
+    "designers": ["Manushi Parikh"],
+    "description": "Hind by Manushi Parikh is an Open Source typeface supporting the Devanagari and Latin scripts. Developed explicitly for use in User Interface design, the Hind font family includes five styles.",
+    "specimenFamily": "hindregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Hind"
+      }
+    ],
+    "faces": [
+      {
+        "family": "hindlight",
+        "file": "hind-light-webfont.woff2",
+        "weight": 300,
+        "style": "normal"
+      },
+      {
+        "family": "hindregular",
+        "file": "hind-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "hindmedium",
+        "file": "hind-medium-webfont.woff2",
+        "weight": 500,
+        "style": "normal"
+      },
+      {
+        "family": "hindbold",
+        "file": "hind-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "hindsemibold",
+        "file": "hind-semibold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "inclusive-sans",
+    "sourceSlug": "inclusive-sans",
+    "name": "Inclusive Sans",
+    "designers": ["Olivia King"],
+    "description": "Inclusive Sans by Olivia King is a friendly personality text font designed for accessibility and readability. Inclusive Sans incorporates the following key features: Clear distinction between I, l and 1. Non-mirroring of letters d, b, q and p. Distinction between O and 0. Wider, more open counter forms on c, o, a and e. A higher x-height for easier readability at small sizes. Wider default letter-spacing. Clear difference between capital height and ascender height. Living and working on Gadigal Country (Sydney, Australia) Olivia King felt it was important to include support for Aboriginal and Torres Strait Islander languages. She added an additional 48 glyphs with the help of Vincent Chan (in consultation with Sasha Wilmouth from the University of Melbourne).",
+    "stylesNote": "Inclusive Sans has Semi-bold Italic.",
+    "specimenFamily": "inclusive-sans",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://www.oliviaking.com/inclusivesans/feature"
+      }
+    ],
+    "faces": [
+      {
+        "family": "inclusive-sans",
+        "file": "InclusiveSans-Regular.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "inclusive-sans",
+        "file": "InclusiveSans-SemiBoldItalic.woff2",
+        "weight": 700,
+        "style": "italic"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "inika",
+    "sourceSlug": "inika",
+    "name": "Inika",
+    "designers": ["Constanza Artigas"],
+    "description": "Inika by Constanza Artigas is inspired by Easter Island and its Rapa Nui language and culture, this typeface captures the essence of an island located in Chile, South America, full of mystery, sacred places and stories of the past. “Inika” means “ink” in the Rapa Nui language, and it represents the tradition of the rongo-rongo writing, used by people on the island thousands of years ago. The tiki style was worked into the characters with a light touch while developing the upper and lowercase letters forms to evoke the spirit of the island.",
+    "specimenFamily": "inikaregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Inika"
+      }
+    ],
+    "faces": [
+      {
+        "family": "inikaregular",
+        "file": "inika-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "inikabold",
+        "file": "inika-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "junction",
+    "sourceSlug": "junction",
+    "name": "Junction",
+    "designers": ["Caroline Hadilaksono"],
+    "description": "Junction by Caroline Hadilaksono is inspired by the designer’s favorite humanist sans serif typefaces, such as Meta, Myriad and Scala.",
+    "specimenFamily": "junctionregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://www.theleagueofmoveabletype.com/junction"
+      }
+    ],
+    "faces": [
+      {
+        "family": "junctionlight",
+        "file": "junction-light-webfont.woff2",
+        "weight": 300,
+        "style": "normal"
+      },
+      {
+        "family": "junctionregular",
+        "file": "junction-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "junctionbold",
+        "file": "junction-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "kaerukaeru",
+    "sourceSlug": "kaerukaeru",
+    "name": "Kaeru Kaeru",
+    "designers": ["Isabel Motz"],
+    "description": "Kaeru Kaeru by Isabel Motz combines inspiration from the bright colored and blobby shaped patterns of the poison dart frog with the strangely formed muscles in Japanese woodcuts into a single typeface.",
+    "specimenFamily": "kaerukaeru",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://www.velvetyne.fr/fonts/kaeru-kaeru/"
+      }
+    ],
+    "faces": [
+      {
+        "family": "kaerukaeru",
+        "file": "kaerukaeru-Regular.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "karma",
+    "sourceSlug": "karma",
+    "name": "Karma",
+    "designers": ["Joana Correia"],
+    "description": "Karma by Joana Correia is an Open Source multi-script typeface supporting both the Devanagari and the Latin script. The family was developed for use in body text on screen, and five fonts are available.",
+    "specimenFamily": "karmamedium",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Karma"
+      }
+    ],
+    "faces": [
+      {
+        "family": "karmalight",
+        "file": "karma-light-webfont.woff2",
+        "weight": 300,
+        "style": "normal"
+      },
+      {
+        "family": "karma_regularregular",
+        "file": "karma-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "karmamedium",
+        "file": "karma-medium-webfont.woff2",
+        "weight": 500,
+        "style": "normal"
+      },
+      {
+        "family": "karmabold",
+        "file": "karma-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "karmasemibold",
+        "file": "karma-semibold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "keania-one",
+    "sourceSlug": "keania-one",
+    "name": "Keania One",
+    "designers": ["Julia Petretta"],
+    "description": "Keania One by Julia Petretta is a re-development of Kenia. As a stencil font its idea stems from experiences of travel and life in Kenya, especially from the large lettering seen on shop fronts and market stands. The shapes play with sharp and soft corners and create a rhythmic pattern of black and white. This font is great for magazine headings, adverts and sporty content.",
+    "specimenFamily": "keania_oneregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Keania+One"
+      }
+    ],
+    "faces": [
+      {
+        "family": "keania_oneregular",
+        "file": "keaniaone-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "khula",
+    "sourceSlug": "khula",
+    "name": "Khula",
+    "designers": ["Erin McLaughlin"],
+    "description": "Khula by Erin McLaughlin is a contemporary text Devanagari typeface family designed by Erin McLaughlin as a compliment to Open Sans, a Latin family designed by Steve Matteson.",
+    "specimenFamily": "khularegular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Khula"
+      }
+    ],
+    "faces": [
+      {
+        "family": "khulalight",
+        "file": "khula-light-webfont.woff2",
+        "weight": 300,
+        "style": "normal"
+      },
+      {
+        "family": "khularegular",
+        "file": "khula-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "khulabold",
+        "file": "khula-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "khulasemibold",
+        "file": "khula-semibold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "khulaextrabold",
+        "file": "khula-extrabold-webfont.woff2",
+        "weight": 800,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "kotta-one",
+    "sourceSlug": "kotta-one",
+    "name": "Kotta One",
+    "designers": ["Ania Kruk"],
+    "description": "Kotta One by Ania Kruk is a new and unusual text typeface that mixes the characteristics of an italic with legibility of a roman. Kotta uses a true calligraphic construction, with a structure based on a real italic hand, not simple mechanical slanted forms. Like Renaissance typefaces it is an independent style, not merely an accompaniment for a roman. Kotta One is also a modern style, angular and geometric, exploring the ideas of American typographer Williams Addison Dwiggins and his M-Formula. Sharp lines and strong horizontal strokes give it a rhythm that reads well in long texts.",
+    "specimenFamily": "kotta_oneregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Kotta+One"
+      }
+    ],
+    "faces": [
+      {
+        "family": "kotta_oneregular",
+        "file": "kottaone-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "kreon",
+    "sourceSlug": "kreon",
+    "name": "Kreon",
+    "designers": ["Julia Petretta"],
+    "description": "Kreon by Julia Petretta targets text typesetting for magazines and news sites. With a slight slab-serif look and the low contrast design, it is a sturdy typeface for your website, blog or online magazine. Its friendly feel will soon be accompanied by a sans serif as well as italics. Enjoy.",
+    "specimenFamily": "kreonregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Kreon"
+      }
+    ],
+    "faces": [
+      {
+        "family": "kreonlight",
+        "file": "kreon-light-webfont.woff2",
+        "weight": 300,
+        "style": "normal"
+      },
+      {
+        "family": "kreonregular",
+        "file": "kreon-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "kreonbold",
+        "file": "kreon-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "krona-one",
+    "sourceSlug": "krona-one",
+    "name": "Krona One",
+    "designers": ["Yvonne Schüttler"],
+    "description": "Krona One by Yvonne Schüttler was inspired by hand lettering on early 20th century Swedish posters.",
+    "specimenFamily": "krona_oneregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Krona+One"
+      }
+    ],
+    "faces": [
+      {
+        "family": "krona_oneregular",
+        "file": "kronaone-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "league-gothic",
+    "sourceSlug": "league-gothic",
+    "name": "League Gothic",
+    "designers": ["Caroline Hadilaksono", "Micah Rich", "Tyler Finck"],
+    "description": "League Gothic by Caroline Hadilaksono, Micah Rich and Tyler Finck is a revival of an old classic, and one of our favorite typefaces, Alternate Gothic #1. It was originally designed by Morris Fuller Benton for the American Type Founders Company in 1903. The company went bankrupt in 1993, and since the original typeface was created before 1923, the typeface is in the public domain.",
+    "specimenFamily": "league_gothicregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://www.theleagueofmoveabletype.com/league-gothic"
+      }
+    ],
+    "faces": [
+      {
+        "family": "league_gothiccondensed_italic",
+        "file": "leaguegothic-condenseditalic-webfont.woff2",
+        "weight": 400,
+        "style": "italic"
+      },
+      {
+        "family": "league_gothicitalic",
+        "file": "leaguegothic-italic-webfont.woff2",
+        "weight": 400,
+        "style": "italic"
+      },
+      {
+        "family": "league_gothicCnRg",
+        "file": "leaguegothic-condensedregular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "league_gothicregular",
+        "file": "leaguegothic-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "league-spartan",
+    "sourceSlug": "league-spartan",
+    "name": "League Spartan",
+    "designers": ["Caroline Hadilaksono", "Micah Rich", "Tyler Finck"],
+    "description": "League Spartan by Caroline Hadilaksono, Micah Rich and Tyler Finck is a bold, modern, geometric sans-serif that has no problem kicking its enemies in the chest. Taking a strong influence from ATF’s classic Spartan family, we’re starting our own family out with a single strong weight. We’ve put a few unique touches into a beautiful, historical typeface, and made sure to include an extensive characterset – currently totaling over 300 glyphs.",
+    "specimenFamily": "league_spartanbold",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://www.theleagueofmoveabletype.com/league-spartan"
+      }
+    ],
+    "faces": [
+      {
+        "family": "league_spartanbold",
+        "file": "leaguespartan-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "lily-script",
+    "sourceSlug": "lily-script",
+    "name": "Lily Script One",
+    "designers": ["Julia Petretta"],
+    "description": "Lily Script One by Julia Petretta is a sturdy display script with a playful, bold texture. It’s soft, but clear shapes come with romantic connotations. Still its bold personality make it well-suited for charming looking headlines and texts.",
+    "specimenFamily": "lily_script_oneregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Lily+Script"
+      }
+    ],
+    "faces": [
+      {
+        "family": "lily_script_oneregular",
+        "file": "lilyscriptone-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "literata",
+    "sourceSlug": "literata",
+    "name": "Literata",
+    "designers": [
+      "Veronika Burian",
+      "Irene Vlachou",
+      "Vera Evstafieva",
+      "Jose Scaglione (TypeTogether)"
+    ],
+    "description": "Literata (italic, bold, …) by Veronika Burian, Irene Vlachou, Vera Evstafieva and Jose Scaglione (TypeTogether) is a contemporary serif typeface family designed for long-form reading especially in eBooks. Regular, Medium, Semi-bold and Bold + Italic, Medium italic, Semi-bold italic and Bold italic.",
+    "specimenFamily": "Literata",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Literata"
+      }
+    ],
+    "faces": [],
+    "license": null,
+    "status": "published",
+    "assetsPending": true,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "lexend-deca",
+    "sourceSlug": "lexend-deca",
+    "name": "Lexend",
+    "designers": ["Bonnie Shaver-Troup", "Thomas Jockin"],
+    "description": "Lexend Deca Exa, Giga, Mega, Peta, Tera, Zetta by Bonnie Shaver-Troup and Thomas Jockin is a variable font designed to improve reading, based on a study by educational therapist Bonnie Shaver-Troup who identified that the use of a sans-serif font reduces cognitive noise, expanded scaling improves potential for character recognition and hyper-expansion of character spacing creates a greater lag time and reduces potential crowding and masking effects.",
+    "specimenFamily": "lexend-deca",
+    "links": [
+      {
+        "kind": "info",
+        "url": "https://www.lexend.com/"
+      },
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/?query=lexend"
+      }
+    ],
+    "faces": [
+      {
+        "family": "lexend-deca",
+        "file": "lexenddeca-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "lexend-exa",
+        "file": "lexendexa-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "lexend-giga",
+        "file": "lexendgiga-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "lexend-mega",
+        "file": "lexendmega-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "lexend-peta",
+        "file": "lexendpeta-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "lexend-tera",
+        "file": "lexendtera-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "lexend-zetta",
+        "file": "lexendzetta-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "lusitana",
+    "sourceSlug": "lusitana",
+    "name": "Lusitana",
+    "designers": ["Ana Paula Megda"],
+    "description": "Lusitana by Ana Paula Megda is inspired by the type found in the 1572 first edition of \"The Lusiads\", a Portuguese epic poem by Luís Vaz de Camões. This typeface is made for long texts at small sizes.",
+    "specimenFamily": "lusitanaregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Lusitana"
+      }
+    ],
+    "faces": [
+      {
+        "family": "lusitanaregular",
+        "file": "lusitana-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "lusitanabold",
+        "file": "lusitana-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "marvel",
+    "sourceSlug": "marvel",
+    "name": "Marvel",
+    "designers": ["Carolina Trebol"],
+    "description": "Marvel by Carolina Trebol is a contemporary and multipurpose sans serif typeface family. It was designed to look sharp, modern and even technical while keeping a unique personality.",
+    "specimenFamily": "marvelregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Marvel"
+      }
+    ],
+    "faces": [
+      {
+        "family": "marvelitalic",
+        "file": "marvel-italic-webfont.woff2",
+        "weight": 400,
+        "style": "italic"
+      },
+      {
+        "family": "marvelregular",
+        "file": "marvel-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "marvelbold_italic",
+        "file": "marvel-bolditalic-webfont.woff2",
+        "weight": 700,
+        "style": "italic"
+      },
+      {
+        "family": "marvelbold",
+        "file": "marvel-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "monhugo-in",
+    "sourceSlug": "monhugo-in",
+    "name": "Mon Hugo In & Out",
+    "designers": ["Vika Usmanova"],
+    "description": "Mon Hugo In & Mon Hugo Out by Vika Usmanova is a Latin and Cyrillic font family. It is an heavy techno font without capitals.",
+    "specimenFamily": "monhugo-in",
+    "links": [
+      {
+        "kind": "download",
+        "url": "http://montifonti.tilda.ws/mon_hugo"
+      }
+    ],
+    "faces": [
+      {
+        "family": "monhugo-in",
+        "file": "MonHugo-in.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "monhugo-out",
+        "file": "MonHugo-out.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "montrappist",
+    "sourceSlug": "montrappist",
+    "name": "Mon Trappist",
+    "designers": ["Vika Usmanova"],
+    "description": "Mon Trappist by Vika Usmanova is a Latin and Cyrillic font family. It is a generous sans dedicated to all the Belgian beers. It will help you to express deep love and genuine respect for your favourite breweries in more than 70 languages even with cyrillic letters.",
+    "specimenFamily": "montrappist",
+    "links": [
+      {
+        "kind": "download",
+        "url": "http://montifonti.tilda.ws/mon_trappist"
+      }
+    ],
+    "faces": [
+      {
+        "family": "montrappist",
+        "file": "MonTrappist-Black.woff2",
+        "weight": 900,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "montaga",
+    "sourceSlug": "montaga",
+    "name": "Montaga",
+    "designers": ["Alejandra Rodriguez"],
+    "description": "Montaga by Alejandra Rodriguez is an Old Style font, inspired by Venetian calligraphy. Her main feature is the strong inclination in the modulation axis, that generates shapes with marked stress. This gives her a strong personality. The uppercases are slender and arrogant, and the narrowness of shapes provide optimum performance. Montaga is evolving and will be updated. As of now there is only Regular style.",
+    "specimenFamily": "montagaregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Montaga"
+      }
+    ],
+    "faces": [
+      {
+        "family": "montagaregular",
+        "file": "montaga-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "montserrat",
+    "sourceSlug": "montserrat",
+    "name": "Montserrat",
+    "designers": ["Julieta Ulanovsky"],
+    "description": "Montserrat by Julieta Ulanovsky is inspired by old posters and signs in the traditional neighborhood of Buenos Aires called Montserrat from the first half of the twentieth century. As urban development changes this place, it will never return to its original form and loses forever the designs that are so special and unique. The aim of the font was to rescue and set it free, under a free, libre and open source license, the SIL Open Font License.",
+    "specimenFamily": "montserratregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Montserrat"
+      }
+    ],
+    "faces": [
+      {
+        "family": "montserratthin_italic",
+        "file": "montserrat-thinitalic-webfont.woff2",
+        "weight": 100,
+        "style": "italic"
+      },
+      {
+        "family": "montserratthin",
+        "file": "montserrat-thin-webfont.woff2",
+        "weight": 100,
+        "style": "normal"
+      },
+      {
+        "family": "montserratextralight_italic",
+        "file": "montserrat-extralightitalic-webfont.woff2",
+        "weight": 200,
+        "style": "italic"
+      },
+      {
+        "family": "montserratextralight",
+        "file": "montserrat-extralight-webfont.woff2",
+        "weight": 200,
+        "style": "normal"
+      },
+      {
+        "family": "montserratlight_italic",
+        "file": "montserrat-lightitalic-webfont.woff2",
+        "weight": 300,
+        "style": "italic"
+      },
+      {
+        "family": "montserratlight",
+        "file": "montserrat-light-webfont.woff2",
+        "weight": 300,
+        "style": "normal"
+      },
+      {
+        "family": "montserratitalic",
+        "file": "montserrat-italic-webfont.woff2",
+        "weight": 400,
+        "style": "italic"
+      },
+      {
+        "family": "montserratregular",
+        "file": "montserrat-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "montserratmedium_italic",
+        "file": "montserrat-mediumitalic-webfont.woff2",
+        "weight": 500,
+        "style": "italic"
+      },
+      {
+        "family": "montserratmedium",
+        "file": "montserrat-medium-webfont.woff2",
+        "weight": 500,
+        "style": "normal"
+      },
+      {
+        "family": "montserratbold_italic",
+        "file": "montserrat-bolditalic-webfont.woff2",
+        "weight": 700,
+        "style": "italic"
+      },
+      {
+        "family": "montserratsemibold_italic",
+        "file": "montserrat-semibolditalic-webfont.woff2",
+        "weight": 700,
+        "style": "italic"
+      },
+      {
+        "family": "montserratbold",
+        "file": "montserrat-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "montserratsemibold",
+        "file": "montserrat-semibold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "montserratextrabold_italic",
+        "file": "montserrat-extrabolditalic-webfont.woff2",
+        "weight": 800,
+        "style": "italic"
+      },
+      {
+        "family": "montserratextrabold",
+        "file": "montserrat-extrabold-webfont.woff2",
+        "weight": 800,
+        "style": "normal"
+      },
+      {
+        "family": "montserratblack_italic",
+        "file": "montserrat-blackitalic-webfont.woff2",
+        "weight": 900,
+        "style": "italic"
+      },
+      {
+        "family": "montserratblack",
+        "file": "montserrat-black-webfont.woff2",
+        "weight": 900,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "montserrat-alternates",
+    "sourceSlug": "montserrat-alternates",
+    "name": "Montserrat Alternates",
+    "designers": [
+      "Julieta Ulanovsky",
+      "Sol Matas",
+      "Juan Pablo del Peral",
+      "Jacques Le Bailly"
+    ],
+    "description": "Montserrat Alternates by Julieta Ulanovsky, Sol Matas, Juan Pablo del Peral, Jacques Le Bailly.",
+    "specimenFamily": "montserrat_alternatesregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Montserrat+Alternates"
+      }
+    ],
+    "faces": [
+      {
+        "family": "montserrat_alternatesThIt",
+        "file": "montserratalternates-thinitalic-webfont.woff2",
+        "weight": 100,
+        "style": "italic"
+      },
+      {
+        "family": "montserrat_alternatesthin",
+        "file": "montserratalternates-thin-webfont.woff2",
+        "weight": 100,
+        "style": "normal"
+      },
+      {
+        "family": "montserrat_alternatesXLtIt",
+        "file": "montserratalternates-extralightitalic-webfont.woff2",
+        "weight": 200,
+        "style": "italic"
+      },
+      {
+        "family": "montserrat_alternatesXLt",
+        "file": "montserratalternates-extralight-webfont.woff2",
+        "weight": 200,
+        "style": "normal"
+      },
+      {
+        "family": "montserrat_alternatesLtIt",
+        "file": "montserratalternates-lightitalic-webfont.woff2",
+        "weight": 300,
+        "style": "italic"
+      },
+      {
+        "family": "montserrat_alternateslight",
+        "file": "montserratalternates-light-webfont.woff2",
+        "weight": 300,
+        "style": "normal"
+      },
+      {
+        "family": "montserrat_alternatesitalic",
+        "file": "montserratalternates-italic-webfont.woff2",
+        "weight": 400,
+        "style": "italic"
+      },
+      {
+        "family": "montserrat_alternatesregular",
+        "file": "montserratalternates-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "montserrat_alternatesMdIt",
+        "file": "montserratalternates-mediumitalic-webfont.woff2",
+        "weight": 500,
+        "style": "italic"
+      },
+      {
+        "family": "montserrat_alternatesmedium",
+        "file": "montserratalternates-medium-webfont.woff2",
+        "weight": 500,
+        "style": "normal"
+      },
+      {
+        "family": "montserrat_alternatesBdIt",
+        "file": "montserratalternates-bolditalic-webfont.woff2",
+        "weight": 700,
+        "style": "italic"
+      },
+      {
+        "family": "montserrat_alternatesSBdIt",
+        "file": "montserratalternates-semibolditalic-webfont.woff2",
+        "weight": 700,
+        "style": "italic"
+      },
+      {
+        "family": "montserrat_alternatesbold",
+        "file": "montserratalternates-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "montserrat_alternatessemibold",
+        "file": "montserratalternates-semibold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "montserrat_alternatesXBdIt",
+        "file": "montserratalternates-extrabolditalic-webfont.woff2",
+        "weight": 800,
+        "style": "italic"
+      },
+      {
+        "family": "montserrat_alternatesXBd",
+        "file": "montserratalternates-extrabold-webfont.woff2",
+        "weight": 800,
+        "style": "normal"
+      },
+      {
+        "family": "montserrat_alternatesBlkIt",
+        "file": "montserratalternates-blackitalic-webfont.woff2",
+        "weight": 900,
+        "style": "italic"
+      },
+      {
+        "family": "montserrat_alternatesblack",
+        "file": "montserratalternates-black-webfont.woff2",
+        "weight": 900,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "movement-direct",
+    "sourceSlug": "movement-direct",
+    "name": "Movement Direct",
+    "designers": ["María Ramos", "Noel Pretorius"],
+    "description": "Movement Direct (thin) by María Ramos and Noel Pretorius is a variable font inspired by dance movements. The project began as a collaboration with Design Indaba and the contemporary dancer Andile Vellem. Dance and other art disciplines use movement as a way of expression. The body of a dancer or the hand of a painter can perfectly be seen as creative tools. Andile’s performance became a departing point for the design. By tracking his movements and using the paths as a reference the letters found their shape. Inspiration was also found in the dance theories of the historical choreographer Rudolf Laban. Laban described movement by the inner intention of the dancer. Three main characteristics were considered when studying Andile’s movements; weight, space and time. The typeface represent direct movement with bound straight strokes, and indirect movement with flexible curved shapes.",
+    "specimenFamily": "movement-direct",
+    "links": [
+      {
+        "kind": "download",
+        "url": "http://www.nmtype.com/movement/"
+      }
+    ],
+    "faces": [
+      {
+        "family": "movement-direct",
+        "file": "Movement-DirectThin.woff2",
+        "weight": 100,
+        "style": "normal"
+      },
+      {
+        "family": "movement-direct",
+        "file": "Movement-DirectBlack.woff2",
+        "weight": 900,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "movement-indirect",
+    "sourceSlug": "movement-indirect",
+    "name": "Movement Indirect",
+    "designers": ["María Ramos", "Noel Pretorius"],
+    "description": "Movement Indirect (black) by María Ramos and Noel Pretorius is a variable font inspired by dance movements. The project began as a collaboration with Design Indaba and the contemporary dancer Andile Vellem. Dance and other art disciplines use movement as a way of expression. The body of a dancer or the hand of a painter can perfectly be seen as creative tools. Andile’s performance became a departing point for the design. By tracking his movements and using the paths as a reference the letters found their shape. Inspiration was also found in the dance theories of the historical choreographer Rudolf Laban. Laban described movement by the inner intention of the dancer. Three main characteristics were considered when studying Andile’s movements; weight, space and time. The typeface represent direct movement with bound straight strokes, and indirect movement with flexible curved shapes.",
+    "specimenFamily": "movement-indirect",
+    "links": [
+      {
+        "kind": "download",
+        "url": "http://www.nmtype.com/movement/"
+      }
+    ],
+    "faces": [
+      {
+        "family": "movement-indirect",
+        "file": "Movement-IndirectThin.woff2",
+        "weight": 100,
+        "style": "normal"
+      },
+      {
+        "family": "movement-indirect",
+        "file": "Movement-IndirectBlack.woff2",
+        "weight": 900,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "nadia-serif",
+    "sourceSlug": "nadia-serif",
+    "name": "Nadia Serif",
+    "designers": ["Nadia Knechtle"],
+    "description": "Nadia Serif by Nadia Knechtle is a slab serif.",
+    "specimenFamily": "nadia_serifnormal",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://www.fontsquirrel.com/fonts/Nadia-Serif"
+      }
+    ],
+    "faces": [
+      {
+        "family": "nadia_serifnormal",
+        "file": "nadia_serif-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "notcouriersans",
+    "sourceSlug": "notcouriersans",
+    "name": "NotCourierSans",
+    "designers": ["Ludivine Loiseau", "OSP"],
+    "description": "NotCourierSans by Ludivine Loiseau and OSP is a re-interpretation of Nimbus Mono whose design began in Wroclaw at the occasion of the Libre Graphics Meeting 2008: We proceeded to remove the serifs with raw cuts. We did not soften the edges. We are not here to be polite.",
+    "specimenFamily": "notcouriersansregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fontlibrary.org/en/font/notcouriersans"
+      }
+    ],
+    "faces": [
+      {
+        "family": "notcouriersansregular",
+        "file": "notcouriersans-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "notcouriersansbold",
+        "file": "notcouriersans-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "ovo",
+    "sourceSlug": "ovo",
+    "name": "Ovo",
+    "designers": ["Nicole Fally"],
+    "description": "Ovo by Nicole Fally was inspired by a set of hand lettered caps seen in a 1930’s lettering guide. The capitals suggested the time in which they were made because of the soft serif treatment used. This detail and a subtle casual feeling creeping into the otherwise classical forms led to the soft genial lowercase and the whimsical numbers now seen in Ovo. Ovo is a medium contrast serif font. Because of the old style variable letter widths and subtle detail it will work best at medium to large sizes.",
+    "specimenFamily": "ovoregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Ovo"
+      }
+    ],
+    "faces": [
+      {
+        "family": "ovoregular",
+        "file": "ovo-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "oleo",
+    "sourceSlug": "oleo",
+    "name": "Oleo Script",
+    "designers": ["Lea Ágreda", "Mariela Monsalve", "Angelina Sánchez"],
+    "description": "Oleo, by Lea Ágreda, Mariela Monsalve and Angelina Sánchez, is a flowy yet legible non-connected script typeface. It is perfect for situations where a quaint and casual lettering effect is desired. Suitable for various typography contexts including captions, headlines, packaging, invitations, cards, posters, advertising, greeting cards, and book jackets. Oleo Script is currently available in two weights, Regular and Bold. It also has a Swash Caps sister family, also available in Regular and Bold.",
+    "specimenFamily": "oleo_scriptregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Oleo+Script"
+      }
+    ],
+    "faces": [
+      {
+        "family": "oleo_scriptregular",
+        "file": "oleoscript-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "oleo_scriptbold",
+        "file": "oleoscript-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "oleo-swash",
+    "sourceSlug": "oleo-swash",
+    "name": "Oleo Script Swash Caps",
+    "designers": ["Lea Ágreda", "Mariela Monsalve", "Angelina Sánchez"],
+    "description": "Oleo Script Swash Caps, by Lea Ágreda, Mariela Monsalve and Angelina Sánchez, is a flowy script typeface. It also has a Oleo Script sister family, also available in Regular and Bold.",
+    "specimenFamily": "oleo_script_swash_capsregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Oleo+Script+Swash+Caps"
+      }
+    ],
+    "faces": [
+      {
+        "family": "oleo_script_swash_capsregular",
+        "file": "oleoscriptswashcaps-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "oleo_script_swash_capsbold",
+        "file": "oleoscriptswashcaps-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "ortica-light",
+    "sourceSlug": "ortica-light",
+    "name": "Ortica",
+    "designers": ["Benedetta Bovani"],
+    "description": "Ortica Light and Bold, by Benedetta Bovani, is a calligraphic serif with two contrasting but matching personalities. Ortica Bold takes inspiration from the work of Czech designer Vojtech Preissig: like his Preissig Antiqua it’s made just of straight segments. Ortica Light has an apparently smoother personality: it has curves but it also has sharp and spiky serifs. Used big, Ortica fully shows its construction and character; in smaller sizes it still keeps its elegance and functionality.",
+    "specimenFamily": "ortica-light",
+    "links": [
+      {
+        "kind": "download",
+        "url": "http://www.collletttivo.it/"
+      }
+    ],
+    "faces": [
+      {
+        "family": "ortica-light",
+        "file": "ortica-light.woff2",
+        "weight": 300,
+        "style": "normal"
+      },
+      {
+        "family": "ortica-bold",
+        "file": "ortica-bold.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "palanquin",
+    "sourceSlug": "palanquin",
+    "name": "Palanquin & Palanquin Dark",
+    "designers": ["Pria Ravichandran"],
+    "description": "Palanquin & Palanquin Dark by Pria Ravichandran is a Latin and Devangari font superfamily. It is versatile and strikes a balance between typographic conventions and that bit of sparkle.",
+    "specimenFamily": "palanquinregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Palanquin"
+      }
+    ],
+    "faces": [
+      {
+        "family": "palanquinthin",
+        "file": "palanquin-thin-webfont.woff2",
+        "weight": 100,
+        "style": "normal"
+      },
+      {
+        "family": "palanquinextralight",
+        "file": "palanquin-extralight-webfont.woff2",
+        "weight": 200,
+        "style": "normal"
+      },
+      {
+        "family": "palanquinlight",
+        "file": "palanquin-light-webfont.woff2",
+        "weight": 300,
+        "style": "normal"
+      },
+      {
+        "family": "palanquinregular",
+        "file": "palanquin-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "palanquin_darkregular",
+        "file": "palanquindark-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "palanquinmedium",
+        "file": "palanquin-medium-webfont.woff2",
+        "weight": 500,
+        "style": "normal"
+      },
+      {
+        "family": "palanquin_darkmedium",
+        "file": "palanquindark-medium-webfont.woff2",
+        "weight": 500,
+        "style": "normal"
+      },
+      {
+        "family": "palanquinbold",
+        "file": "palanquin-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "palanquinsemibold",
+        "file": "palanquin-semibold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "palanquin_darkbold",
+        "file": "palanquindark-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "palanquin_darksemibold",
+        "file": "palanquindark-semibold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "pinyon-script",
+    "sourceSlug": "pinyon-script",
+    "name": "Pinyon Script",
+    "designers": ["Nicolle Fally"],
+    "description": "Pinyon Script by Nicolle Fally is a romantic round hand script style font. It also sports swashes which are confident and showy somehow giving the type a feeling suggestive of the American west. Perhaps this is why, despite refinement and aristocratic style; Pinyon Script manages to feel so friendly.",
+    "specimenFamily": "pinyon_scriptregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Pinyon+Script"
+      }
+    ],
+    "faces": [
+      {
+        "family": "pinyon_scriptregular",
+        "file": "pinyonscript-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "pleasure-abc",
+    "sourceSlug": "pleasureABC",
+    "name": "PLEASURE ABC",
+    "designers": ["Wondering Woman AKA Maximiliane Schmid"],
+    "description": "PLEASURE ABC by Wondering Woman AKA Maximiliane Schmid is a font made of sex toys. »Choose your Weapon« — »Dump Him«... these just hit differently when written with Dildos ¨̮.",
+    "specimenFamily": "pleasureABC",
+    "links": [
+      {
+        "kind": "info",
+        "url": "http://maximilianeschmid.de/pleasure-abc-type-design/"
+      },
+      {
+        "kind": "download",
+        "url": "https://www.dropbox.com/sh/4uahr7hytgi2idf/AAA5_GytFKLCWHdKiaxMhPKia?dl=0"
+      }
+    ],
+    "faces": [
+      {
+        "family": "pleasureABC",
+        "file": "PleasureABC_byWonderingWoman.otf",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "poller-one",
+    "sourceSlug": "poller-one",
+    "name": "Poller One",
+    "designers": ["Yvonne Schüttler"],
+    "description": "Poller One by Yvonne Schüttler is a high contrast semi-extended style Sans Serif. Poller is both readable and full of personality. Because of the higher contrast it is best used from medium sizes to larger display settings. Poller was inspired by hand lettering on early 20th century German posters.",
+    "specimenFamily": "poller_oneregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Poller+One"
+      }
+    ],
+    "faces": [
+      {
+        "family": "poller_oneregular",
+        "file": "pollerone-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "pompiere",
+    "sourceSlug": "pompiere",
+    "name": "Pompiere",
+    "designers": ["Karolina Lach"],
+    "description": "Pompiere by Karolina Lach was inspired by a handmade sign seen outside of NYC firefighters Squad Co. 18 in the West Village of Manhattan.",
+    "specimenFamily": "pompiere_regular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Pompiere"
+      }
+    ],
+    "faces": [
+      {
+        "family": "pompiere_regular",
+        "file": "pompiere-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "pt-sans",
+    "sourceSlug": "pt-sans",
+    "name": "PT Sans",
+    "designers": ["Alexandra Korolkova", "Olga Umpeleva", "Vladimir Yefimov"],
+    "description": "PT Sans by Alexandra Korolkova, Olga Umpeleva and Vladimir Yefimov was developed for the project “Public Types of Russian Federation”. The project is dedicated to the 300 year anniversary of the civil type invented by Peter the Great in 1708–1710. It was given financial support from the Russian Federal Agency for Press and Mass Communications.",
+    "specimenFamily": "pt_sansregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/PT+Sans"
+      }
+    ],
+    "faces": [
+      {
+        "family": "pt_sansitalic",
+        "file": "pt_sans-web-italic-webfont.woff2",
+        "weight": 400,
+        "style": "italic"
+      },
+      {
+        "family": "pt_sansregular",
+        "file": "pt_sans-web-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "pt_sans_captionregular",
+        "file": "pt_sans-caption-web-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "pt_sansbold_italic",
+        "file": "pt_sans-web-bolditalic-webfont.woff2",
+        "weight": 700,
+        "style": "italic"
+      },
+      {
+        "family": "pt_sansbold",
+        "file": "pt_sans-web-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "pt_sans_captionbold",
+        "file": "pt_sans-caption-web-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "pt-serif",
+    "sourceSlug": "pt-serif",
+    "name": "PT Serif",
+    "designers": ["Alexandra Korolkova", "Olga Umpeleva", "Vladimir Yefimov"],
+    "description": "PT Serif by Alexandra Korolkova, Olga Umpeleva and Vladimir Yefimov was developed for the project “Public Types of Russian Federation”. The project is dedicated to the 300 year anniversary of the civil type invented by Peter the Great in 1708–1710. It was given financial support from the Russian Federal Agency for Press and Mass Communications.",
+    "specimenFamily": "pt_serifregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/PT+Serif"
+      }
+    ],
+    "faces": [
+      {
+        "family": "pt_serifitalic",
+        "file": "pt_serif-web-italic-webfont.woff2",
+        "weight": 400,
+        "style": "italic"
+      },
+      {
+        "family": "pt_serifregular",
+        "file": "pt_serif-web-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "pt_serifbold_italic",
+        "file": "pt_serif-web-bolditalic-webfont.woff2",
+        "weight": 700,
+        "style": "italic"
+      },
+      {
+        "family": "pt_serifbold",
+        "file": "pt_serif-web-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "quando",
+    "sourceSlug": "quando",
+    "name": "Quando",
+    "designers": ["Joana Correira"],
+    "description": "Quando by Joana Correira is a serifed text typeface inspired by brushy handwritten letters seen on an italian poster from the second world war. Quando is a flexible text typeface made for the web whose personality consistently shows in both small and large sizes. Quando's low contrast design helps it work better on screens and smaller sizes.",
+    "specimenFamily": "quandoregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Quando"
+      }
+    ],
+    "faces": [
+      {
+        "family": "quandoregular",
+        "file": "quando-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "rasa",
+    "sourceSlug": "rasa",
+    "name": "Rasa",
+    "designers": ["Anna Giedryś", "David Březina"],
+    "description": "Rasa by Anna Giedryś and David Březina is a Latin, Gujarati and Kachchi script.",
+    "specimenFamily": "rasaregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Rasa"
+      }
+    ],
+    "faces": [
+      {
+        "family": "rasalight",
+        "file": "rasa-light-webfont.woff2",
+        "weight": 300,
+        "style": "normal"
+      },
+      {
+        "family": "rasaregular",
+        "file": "rasa-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "rasamedium",
+        "file": "rasa-medium-webfont.woff2",
+        "weight": 500,
+        "style": "normal"
+      },
+      {
+        "family": "rasabold",
+        "file": "rasa-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "rasasemibold",
+        "file": "rasa-semibold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "ruda",
+    "sourceSlug": "ruda",
+    "name": "Ruda",
+    "designers": ["Mariela Monsalve", "Angelina Sánchez"],
+    "description": "Ruda by Mariela Monsalve and Angelina Sánchez is a sans serif typeface originally developed for a specific context of use, product labels. Designed by Mariela Monsalve and Angelina S‡nchez, Ruda features a very large x-height, low cap-height and open forms.",
+    "specimenFamily": "rudaregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Ruda"
+      }
+    ],
+    "faces": [
+      {
+        "family": "rudaregular",
+        "file": "ruda-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "rudabold",
+        "file": "ruda-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "rudablack",
+        "file": "ruda-black-webfont.woff2",
+        "weight": 900,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "signika",
+    "sourceSlug": "signika",
+    "name": "Signika",
+    "designers": ["Anna Giedryś"],
+    "description": "Signika by Anna Giedryś is a sans-serif with a gentle character, developed for wayfinding, signage, and other media where clarity of information is required.",
+    "specimenFamily": "signikaregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Signika"
+      }
+    ],
+    "faces": [
+      {
+        "family": "signikalight",
+        "file": "signika-light-webfont.woff2",
+        "weight": 300,
+        "style": "normal"
+      },
+      {
+        "family": "signikaregular",
+        "file": "signika-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "signikabold",
+        "file": "signika-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "signikasemibold",
+        "file": "signika-semibold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "sniglet",
+    "sourceSlug": "sniglet",
+    "name": "Sniglet",
+    "designers": ["Haley Fiege"],
+    "description": "Sniglet by Haley Fiege is a rounded display face that’s great for headlines.",
+    "specimenFamily": "snigletregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Sniglet"
+      }
+    ],
+    "faces": [
+      {
+        "family": "snigletregular",
+        "file": "sniglet-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "snigletextrabold",
+        "file": "sniglet-extrabold-webfont.woff2",
+        "weight": 800,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "spinnaker",
+    "sourceSlug": "spinnaker",
+    "name": "Spinnaker",
+    "designers": ["Elena Albertoni"],
+    "description": "Spinnaker by Elena Albertoni is based on French and UK lettering found on posters for travel by ship.",
+    "specimenFamily": "spinnakerregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Spinnaker"
+      }
+    ],
+    "faces": [
+      {
+        "family": "spinnakerregular",
+        "file": "spinnaker-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "squatina",
+    "sourceSlug": "squatina",
+    "name": "Squatina",
+    "designers": ["Louise Sansoldi", "Anaelle Turc", "Julia Veljkovic"],
+    "description": "Squatina by Louise Sansoldi, Anaelle Turc, Julia Veljkovic is a revival made from an incomplete set of wooden characters from the wooden type collection of the design school ESAD in Valence, France. The name squatina means angelshark.",
+    "specimenFamily": "squatina",
+    "links": [
+      {
+        "kind": "info",
+        "url": "https://xcicero.esad-gv.net/page/squatina/index.php"
+      },
+      {
+        "kind": "download",
+        "url": "https://design-research.be/by-womxn/fonts/Squatina-Regular.woff"
+      }
+    ],
+    "faces": [
+      {
+        "family": "squatina",
+        "file": "Squatina-Regular.woff",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "tauri",
+    "sourceSlug": "tauri",
+    "name": "Tauri",
+    "designers": ["Yvonne Schüttler"],
+    "description": "Tauri by Yvonne Schüttler is a semi condensed sans typeface with a sense of restraint, clarity and rigor.",
+    "specimenFamily": "tauriregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Tauri"
+      }
+    ],
+    "faces": [
+      {
+        "family": "tauriregular",
+        "file": "tauri-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "torrefarfan",
+    "sourceSlug": "torrefarfan",
+    "name": "TorreFarfan",
+    "designers": ["Estefanía González Sánchez"],
+    "description": "TorreFarfan, por Estefanía González Sánchez, es una remasterización digital tipográfica, que tiene su origen en la ti­pografía barroca del siglo XVII empleada en la impresión del libro realizado con motivo de la canonización de San Fernando, escrito por Fernan­do de la Torre Farfán del que procede el nombre de la fuente, e impreso en Sevilla en 1671 por la Viuda de Nicolás Rodríguez de Ábrego. The revival brings to light the figure of an unrecognized female printer in Spain in the sixteenth Century, the Widow of Nicolás Rodríguez de Ábrego.",
+    "specimenFamily": "torrefarfan",
+    "links": [
+      {
+        "kind": "info",
+        "url": "https://www.unostiposduros.com/torrefarfan-una-mirada-tipografica-al-barroco/"
+      },
+      {
+        "kind": "download",
+        "url": "https://www.behance.net/gallery/100523339/Tipografia-TorreFarfan-free-font"
+      }
+    ],
+    "faces": [
+      {
+        "family": "torrefarfan",
+        "file": "torrefarfan_regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "trueno",
+    "sourceSlug": "trueno",
+    "name": "Trueno",
+    "designers": ["Julieta Ulanovsky"],
+    "description": "Trueno by Julieta Ulanovsky is a fork of the font Montserrat.",
+    "specimenFamily": "truenoregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fontlibrary.org/en/font/trueno"
+      }
+    ],
+    "faces": [
+      {
+        "family": "truenoultralight_italic",
+        "file": "truenoultltit-webfont.woff2",
+        "weight": 200,
+        "style": "italic"
+      },
+      {
+        "family": "truenoultralight",
+        "file": "truenoultlt-webfont.woff2",
+        "weight": 200,
+        "style": "normal"
+      },
+      {
+        "family": "truenolight_italic",
+        "file": "truenoltit-webfont.woff2",
+        "weight": 300,
+        "style": "italic"
+      },
+      {
+        "family": "truenolight",
+        "file": "truenolt-webfont.woff2",
+        "weight": 300,
+        "style": "normal"
+      },
+      {
+        "family": "truenoregular_italic",
+        "file": "truenorgit-webfont.woff2",
+        "weight": 400,
+        "style": "italic"
+      },
+      {
+        "family": "truenoregular",
+        "file": "truenorg-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "truenobold_italic",
+        "file": "truenobdit-webfont.woff2",
+        "weight": 700,
+        "style": "italic"
+      },
+      {
+        "family": "truenobold_outline_italic",
+        "file": "truenobdolit-webfont.woff2",
+        "weight": 700,
+        "style": "italic"
+      },
+      {
+        "family": "truenosemibold_italic",
+        "file": "truenosbdit-webfont.woff2",
+        "weight": 700,
+        "style": "italic"
+      },
+      {
+        "family": "truenobold",
+        "file": "truenobd-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "truenobold_outline",
+        "file": "truenobdol-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "truenosemibold",
+        "file": "truenosbd-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "truenoextrabold_italic",
+        "file": "truenoexbdit-webfont.woff2",
+        "weight": 800,
+        "style": "italic"
+      },
+      {
+        "family": "truenoXBdoutlineIt",
+        "file": "truenoexbdolit-webfont.woff2",
+        "weight": 800,
+        "style": "italic"
+      },
+      {
+        "family": "truenoextrabold",
+        "file": "truenoexbd-webfont.woff2",
+        "weight": 800,
+        "style": "normal"
+      },
+      {
+        "family": "truenoextrabold_outline",
+        "file": "truenoexbdol-webfont.woff2",
+        "weight": 800,
+        "style": "normal"
+      },
+      {
+        "family": "truenoblack_italic",
+        "file": "truenoblkit-webfont.woff2",
+        "weight": 900,
+        "style": "italic"
+      },
+      {
+        "family": "truenoblack_outline_italic",
+        "file": "truenoblkolit-webfont.woff2",
+        "weight": 900,
+        "style": "italic"
+      },
+      {
+        "family": "truenoblack",
+        "file": "truenoblk-webfont.woff2",
+        "weight": 900,
+        "style": "normal"
+      },
+      {
+        "family": "truenoblack_outline",
+        "file": "truenoblkol-webfont.woff2",
+        "weight": 900,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "tulpen",
+    "sourceSlug": "tulpen",
+    "name": "Tulpen One",
+    "designers": ["Naima Ben Ayed"],
+    "description": "Tulpen One by Naima Ben Ayed is a tall sans serif type, suitable for display uses in headlines and other large text.",
+    "specimenFamily": "tulpen_oneregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://www.fontsquirrel.com/fonts/tulpen-one"
+      }
+    ],
+    "faces": [
+      {
+        "family": "tulpen_oneregular",
+        "file": "tulpenone-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "typefesse",
+    "sourceSlug": "typefesse",
+    "name": "Typefesse",
+    "designers": ["Océane Juvin"],
+    "description": "Typefesse by Océane Juvin is a playful butt-shaped typeface in which the letters are rendered in such a way that the reading is done through the folds of the body. The design of Typefesse is motivated by the surprising combination of two vocabularies, that of the body and that of the alphabet.",
+    "specimenFamily": "typefesse_claire-obscure",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://www.velvetyne.fr/fonts/typefesse/"
+      }
+    ],
+    "faces": [
+      {
+        "family": "typefesse_pleineregular",
+        "file": "Typefesse_Pleine.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "typefesse_claire-obscure",
+        "file": "Typefesse_Claire-Obscure.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "vast-shadow",
+    "sourceSlug": "vast-shadow",
+    "name": "Vast Shadow",
+    "designers": ["Nicole Fally"],
+    "description": "Vast Shadow by Nicole Fally is a Victorian slab serif advertising type.",
+    "specimenFamily": "vast_shadowregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Vast+Shadow"
+      }
+    ],
+    "faces": [
+      {
+        "family": "vast_shadowregular",
+        "file": "vastshadow-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "voltaire",
+    "sourceSlug": "voltaire",
+    "name": "Voltaire",
+    "designers": ["Yvonne Schüttler"],
+    "description": "Voltaire by Yvonne Schüttler was inspired by 20th century Swedish posters whose letters have similar forms.",
+    "specimenFamily": "voltaireregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Voltaire"
+      }
+    ],
+    "faces": [
+      {
+        "family": "voltaireregular",
+        "file": "voltaire-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "yaldevi",
+    "sourceSlug": "yaldevi",
+    "name": "Yaldevi",
+    "designers": ["Sol Matas", "Mooniak"],
+    "description": "Yaldevi by Sol Matas and Mooniak is a narrow font intended for titles and short texts in the web, with support for Sinhala, Tamil, and Latin. The name ‘Yaldevi’ is taken from the name of a major intercity train in Sri Lanka that run from Colombo to northern city Jaffna.",
+    "specimenFamily": "yaldevi_jaffnaregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://github.com/mooniak/yaldevi-fonts/tree/master/fonts"
+      }
+    ],
+    "faces": [
+      {
+        "family": "yaldevi_colomboextralight",
+        "file": "yaldevicolombo-extralight-webfont.woff2",
+        "weight": 200,
+        "style": "normal"
+      },
+      {
+        "family": "yaldevi_jaffnaextralight",
+        "file": "yaldevijaffna-extralight-webfont.woff2",
+        "weight": 200,
+        "style": "normal"
+      },
+      {
+        "family": "yaldevi_colombolight",
+        "file": "yaldevicolombo-light-webfont.woff2",
+        "weight": 300,
+        "style": "normal"
+      },
+      {
+        "family": "yaldevi_jaffnalight",
+        "file": "yaldevijaffna-light-webfont.woff2",
+        "weight": 300,
+        "style": "normal"
+      },
+      {
+        "family": "yaldevi_colomboregular",
+        "file": "yaldevicolombo-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "yaldevi_jaffnaregular",
+        "file": "yaldevijaffna-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      },
+      {
+        "family": "yaldevi_colombomedium",
+        "file": "yaldevicolombo-medium-webfont.woff2",
+        "weight": 500,
+        "style": "normal"
+      },
+      {
+        "family": "yaldevi_jaffnamedium",
+        "file": "yaldevijaffna-medium-webfont.woff2",
+        "weight": 500,
+        "style": "normal"
+      },
+      {
+        "family": "yaldevi_colombobold1",
+        "file": "yaldevicolombo-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "yaldevi_colombosemibold",
+        "file": "yaldevicolombo-semibold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "yaldevi_jaffnabold",
+        "file": "yaldevijaffna-bold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      },
+      {
+        "family": "yaldevi_jaffnasemibold",
+        "file": "yaldevijaffna-semibold-webfont.woff2",
+        "weight": 700,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "yatra-one",
+    "sourceSlug": "yatra-one",
+    "name": "Yatra One",
+    "designers": ["Catherine Leigh Schmidt"],
+    "description": "Yatra One by Catherine Leigh Schmidt is a Devanagari and Latin libre font inspired by the hand-painted signage of the Mumbai local railway. This heavy weight high-contrast display face preserves the idiosyncratic character of brush-painted signage by featuring angular cuts and open knots. Notably, the Latin adopts a Devanagari brush angle. A Mumbai native, Yatra offers basic Marathi alternates.",
+    "specimenFamily": "yatra_oneregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://fonts.google.com/specimen/Yatra+One"
+      }
+    ],
+    "faces": [
+      {
+        "family": "yatra_oneregular",
+        "file": "yatraone-regular-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  },
+  {
+    "id": "zarathustra",
+    "sourceSlug": "zarathustra",
+    "name": "Zarathustra",
+    "designers": ["Lorène Ceccon"],
+    "description": "Zarathustra by Lorène Ceccon is a revival from a typeface designed brussel painter Georges Lemmen at the beggining of the 20th century. It was specifically designed for the 1908 version of the Friedrich Nietzsche's book Thus Spoke Zarathustra, published by the Insel Verlag, based in Leipzig.",
+    "specimenFamily": "zarathustraregular",
+    "links": [
+      {
+        "kind": "download",
+        "url": "https://github.com/lorene-cn/zarathustra-typeface"
+      }
+    ],
+    "faces": [
+      {
+        "family": "zarathustraregular",
+        "file": "zarathustra-v01-webfont.woff2",
+        "weight": 400,
+        "style": "normal"
+      }
+    ],
+    "license": null,
+    "status": "published",
+    "assetsPending": false,
+    "sourceUrl": "https://www.design-research.be/by-womxn/"
+  }
+]
