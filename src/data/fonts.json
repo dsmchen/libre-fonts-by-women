@@ -4,6 +4,9 @@
     "sourceSlug": "abeezee",
     "name": "ABeeZee",
     "designers": ["Anja Meiners"],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "abeezee",
     "description": "ABeeZee by Anja Meiners is a children’s learning font. Open, friendly and simple, the definite shapes support the process of learning to read and write. The italic carefully reminds young readers of fluent writing movements and inspires them to create their own unique handwriting.",
     "specimenFamily": "abeezeeregular",
     "links": [
@@ -26,6 +29,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -36,6 +40,9 @@
     "sourceSlug": "abhaya",
     "name": "Abhaya Libre",
     "designers": ["Sol Matas", "Pushpanada Ekanayake"],
+    "category": "serif",
+    "scripts": ["Latin", "Sinhala"],
+    "familyGroup": "abhaya",
     "description": "Abhaya Libre by Sol Matas and Pushpanada Ekanayake is a Latin and Sinhala font (Sri Lanka), inspired by the style of the original Sinhala, with the notable inherent contrast in between thick and thin strokes, was modified to tally with the visualization logics of Latin typefaces.",
     "stylesNote": "Abhaya Libre has Regular, Medium, SemiBold, Bold, ExtraBold",
     "specimenFamily": "abhaya_libreregular",
@@ -77,6 +84,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -87,6 +95,9 @@
     "sourceSlug": "abril",
     "name": "Abril Fatface",
     "designers": ["Veronika Burian", "José Scaglione"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "abril",
     "description": "Abril Fatface by Veronika Burian and José Scaglione is inspired by the heavy titling fonts used in advertising posters in 19th century Britain and France. The thin serifs and clean curves lend the typeface a refined touch that give any headline an elegant appearance.",
     "specimenFamily": "abril_fatfaceregular",
     "links": [
@@ -103,6 +114,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -119,6 +131,9 @@
       "Sandra Morales",
       "Tamara Segura"
     ],
+    "category": "serif",
+    "scripts": ["Latin"],
+    "familyGroup": "acrata",
     "description": "Ácrata (Serifas) by Aspacia Kusulas, Karla Mateos, Romina Hernández, Sandra Morales y Tamara Segura, is a font made to smash the Patriarchy. It was developed, as part of the 1st Typographic Tournament of the Letrástica Community 2020 in Mexico.",
     "stylesNote": "Ácrata has Regular, Bold (Serifas) and Heavy.",
     "specimenFamily": "acrata",
@@ -146,6 +161,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -156,6 +172,9 @@
     "sourceSlug": "almendra",
     "name": "Almendra",
     "designers": ["Ana Sanfelippo"],
+    "category": "serif",
+    "scripts": ["Latin"],
+    "familyGroup": "almendra",
     "description": "Almendra by Ana Sanfelippo is a typeface design based on calligraphy. Its style is related to the chancery and gothic hands. It is intended to be used in long texts, especially young children’s literature.",
     "stylesNote": "Almendra has Italic, Bold, Bold Italic and a Display version",
     "specimenFamily": "almendraregular",
@@ -191,6 +210,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -201,6 +221,9 @@
     "sourceSlug": "almendra-display",
     "name": "Almendra Display",
     "designers": ["Ana Sanfelippo"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "almendra",
     "description": "Almendra Display by Ana Sanfelippo is a typeface design based on calligraphy. Its style is related to the chancery and gothic hands. It is intended to be used in long texts, especially young children’s literature.",
     "specimenFamily": "almendra_displayregular",
     "links": [
@@ -217,6 +240,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -227,6 +251,9 @@
     "sourceSlug": "amarante",
     "name": "Amarante",
     "designers": ["Karolina Lach"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "amarante",
     "description": "Amarante by Karolina Lach uses unconventional Art Nouveau inspired shapes. Amarante is a display face but works surprisingly well in text and headlines too.",
     "specimenFamily": "amaranteregular",
     "links": [
@@ -243,6 +270,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -253,6 +281,9 @@
     "sourceSlug": "amaranth",
     "name": "Amaranth",
     "designers": ["Gesine Todt"],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "amaranth",
     "description": "Amaranth by Gesine Todt is a friendly upright italic design with a slight contrast and distinctive curves.",
     "stylesNote": "Amaranth has Regular, Italic, Bold, Bold Italic",
     "specimenFamily": "amaranthregular",
@@ -288,6 +319,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -298,6 +330,9 @@
     "sourceSlug": "andada",
     "name": "Andada",
     "designers": ["Carolina Giovagnoli"],
+    "category": "slab",
+    "scripts": ["Latin"],
+    "familyGroup": "andada",
     "description": "Andada by Carolina Giovagnoli is a text font with an organic-slab serif, hybrid style, a solid design of medium stroke contrast.",
     "stylesNote": "Andada has Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, ExtraBold, ExtraBold Italic",
     "specimenFamily": "andadaregular",
@@ -357,6 +392,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -367,6 +403,9 @@
     "sourceSlug": "anthony",
     "name": "Anthony",
     "designers": ["Sun Young Oh"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "anthony",
     "description": "Anthony by Sun Young Oh is inspired from artworks by British sculptor Anthony Caro. The form of this typeface comes from his sculptures that are leaning against each other. The typeface is packed with alternates for most letters that are pseudo-randomly picked when you write some text. Sun Young Oh is a graphic designer from South Korea who studied graphic design in HfG Karlsruhe in Germany. Her focus lies in building and experimenting with new tools to create humour and play through design. She often applies random combinatorics through a self-generated system to produce unexpected visual results.",
     "specimenFamily": "anthony",
     "links": [
@@ -383,6 +422,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -393,6 +433,9 @@
     "sourceSlug": "arbutus",
     "name": "Arbutus Slab",
     "designers": ["Karolina Lach"],
+    "category": "slab",
+    "scripts": ["Latin"],
+    "familyGroup": "arbutus",
     "description": "Arbutus Slab by Karolina Lach is a sturdy, medium contrast, slab serif typeface inspired by 18th and 19th American jobbing type. The generous spacing found in this design means that it can be used at fairly small sizes which makes it surprisingly versatile.",
     "specimenFamily": "arbutus_slabregular",
     "links": [
@@ -409,6 +452,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -419,6 +463,9 @@
     "sourceSlug": "armata",
     "name": "Armata",
     "designers": ["Viktoriya Grabowska"],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "armata",
     "description": "Armata by Viktoriya Grabowska is a low contrast sans serif text face, with a mixture of familiar and unfamiliar shapes.",
     "specimenFamily": "armataregular",
     "links": [
@@ -435,6 +482,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -447,6 +495,9 @@
     "designers": [
       "Las Plebes (Mónica Elizabeth Munguía Cejudo, Rebeca Anaya Martinez, Jassiel Rivera Arreola, Karla P. Pasten López y Nitzchia Elena Díaz Zazueta)"
     ],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "asadera",
     "description": "Asadera by Las Plebes (Mónica Elizabeth Munguía Cejudo, Rebeca Anaya Martinez, Jassiel Rivera Arreola, Karla P. Pasten López y Nitzchia Elena Díaz Zazueta) is a Neo-grotesque sans-serif font that features a low contrast, which is ideal to be used for UI and web projects. It was developed, as part of the 1st Typographic Tournament of the Letrástica Community 2020 in Mexico.",
     "specimenFamily": "asadera",
     "links": [
@@ -467,6 +518,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -477,6 +529,9 @@
     "sourceSlug": "asul",
     "name": "Asul",
     "designers": ["Mariela Monsalve"],
+    "category": "serif",
+    "scripts": ["Latin"],
+    "familyGroup": "asul",
     "description": "Asul by Mariela Monsalve can be described as a baroque humanist typface. It has semi-serifs and it is a type revival project developed for editorial use. It is based on a typeface found in some Argentinian books and magazines from the early 20th century.",
     "stylesNote": "Asul has Regular and Bold",
     "specimenFamily": "asulregular",
@@ -500,6 +555,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -510,6 +566,9 @@
     "sourceSlug": "authenticsans90",
     "name": "Authentic Sans",
     "designers": ["Christina Janus", "Desmond Wong"],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "authentic-sans",
     "description": "Authentic Sans 60, 90, 130, 150 by Christina Janus and Desmond Wong is a typeface intended for situations where Oriya Sangam MN seems too sophisticated and LiHei Pro too vulgar, or vice versa. Authentic Sans explores the semiotic and aesthetic idiosyncrasies of the anonymous Latin glyphs included with CJK system fonts; the typeface aims to subvert the Eurocentric standards of typographic quality and refinement.",
     "stylesNote": "Authentic Sans has 60, 90, 130, 150 and Condensed 60, 90, 130, 150",
     "specimenFamily": "authenticsans90",
@@ -545,6 +604,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -555,6 +615,9 @@
     "sourceSlug": "authenticsanscondensed90",
     "name": "Authentic Sans Condensed",
     "designers": ["Christina Janus", "Desmond Wong"],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "authentic-sans",
     "description": "Authentic Sans Condensed 60, 90, 130, 150 by Christina Janus and Desmond Wong is a typeface intended for situations where Oriya Sangam MN seems too sophisticated and LiHei Pro too vulgar, or vice versa. Authentic Sans explores the semiotic and aesthetic idiosyncrasies of the anonymous Latin glyphs included with CJK system fonts; the typeface aims to subvert the Eurocentric standards of typographic quality and refinement.",
     "specimenFamily": "authenticsanscondensed90",
     "links": [
@@ -589,6 +652,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -599,6 +663,9 @@
     "sourceSlug": "bitter",
     "name": "Bitter",
     "designers": ["Sol Matas"],
+    "category": "slab",
+    "scripts": ["Latin", "Cyrillic"],
+    "familyGroup": "bitter",
     "description": "Bitter by Sol Matas is a contemporary slab serif typeface for text, specially designed for comfortably reading on any computer or device.",
     "specimenFamily": "bitterregular",
     "links": [
@@ -627,6 +694,14 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [
+      {
+        "tag": "wght",
+        "min": 100,
+        "max": 900,
+        "default": 400
+      }
+    ],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -637,6 +712,9 @@
     "sourceSlug": "caladea",
     "name": "Caladea",
     "designers": ["Carolina Giovagnoli", "Andres Torresi"],
+    "category": "serif",
+    "scripts": ["Latin"],
+    "familyGroup": "caladea",
     "description": "Caladea by Carolina Giovagnoli and Andres Torresi is a modern, friendly serif font which works with Afrikaans, Baltic, Basic Latin, Catalan, Central European, Dutch, Esperanto, Euro, Turkish and Western European languages.",
     "specimenFamily": "caladearegular",
     "links": [
@@ -671,6 +749,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -681,6 +760,9 @@
     "sourceSlug": "cambay",
     "name": "Cambay",
     "designers": ["Pooja Saxena"],
+    "category": "sans",
+    "scripts": ["Latin", "Devanagari"],
+    "familyGroup": "cambay",
     "description": "Cambay by Pooja Saxena is a libre Devanagari typeface family designed to match the Latin Cantarell. It comes in two weights, Regular and Bold, in upright and oblique styles. The oblique styles are slanted with only the absolutely necessary optical corrections.",
     "specimenFamily": "cambayregular",
     "links": [
@@ -715,6 +797,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -725,6 +808,9 @@
     "sourceSlug": "cambo",
     "name": "Cambo",
     "designers": ["Carolina Giovagnoli", "Andrés Torresi"],
+    "category": "serif",
+    "scripts": ["Latin"],
+    "familyGroup": "cambo",
     "description": "Cambo by Carolina Giovagnoli and Andrés Torresi is a modern Latin typeface inspired by the contrast, style and ornaments of Khmer typefaces and writing styles. Its main objective is to be used to write Latin texts in a Khmer context, but it is also an elegant choice for all kinds of texts.",
     "specimenFamily": "camboregular",
     "links": [
@@ -741,6 +827,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -751,6 +838,9 @@
     "sourceSlug": "cantataone",
     "name": "Cantata One",
     "designers": ["Joana Correia"],
+    "category": "serif",
+    "scripts": ["Latin"],
+    "familyGroup": "cantataone",
     "description": "Cantata One by Joana Correia is a high contrast extended Didone style text face. In addition to being useful in medium to large text sizes, Cantata One is meant to evoke luxury when used in display sizes. Cantata One was originally inspired by hand written letters made with a pointed pen on an old handmade map of New York City.",
     "specimenFamily": "cantata_oneregular",
     "links": [
@@ -767,6 +857,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -777,6 +868,9 @@
     "sourceSlug": "capriola",
     "name": "Capriola",
     "designers": ["Viktoriya Grabowska"],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "capriola",
     "description": "Capriola by Viktoriya Grabowska is a sans-serif typeface whose unique style draws upon forms seen in handwriting and italic types. Skeletons of the most characteristic glyphs are inspired by quick handwriting and based on a single hand movement (G,a,g,k,e).",
     "specimenFamily": "capriolaregular",
     "links": [
@@ -793,6 +887,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -803,6 +898,9 @@
     "sourceSlug": "catamaran",
     "name": "Catamaran",
     "designers": ["Pria Ravichandran"],
+    "category": "sans",
+    "scripts": ["Latin", "Tamil"],
+    "familyGroup": "catamaran",
     "description": "Catamaran by Pria Ravichandran Latin and Tamil text type family designed for the digital age. The Tamil is monolinear and was designed alongside the sans serif Latin and Devanagari family Palanquin.",
     "specimenFamily": "catamaranregular",
     "links": [
@@ -867,6 +965,14 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [
+      {
+        "tag": "wght",
+        "min": 100,
+        "max": 900,
+        "default": 400
+      }
+    ],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -877,6 +983,9 @@
     "sourceSlug": "cherry-swash",
     "name": "Cherry Swash",
     "designers": ["Nataliya Kasatkina"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "cherry-swash",
     "description": "Cherry Swash by Nataliya Kasatkina is a contemporary, monolinear slab-serif with eye-catching forms and elegant swash capitals.",
     "specimenFamily": "cherry_swashregular",
     "links": [
@@ -899,6 +1008,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -909,6 +1019,9 @@
     "sourceSlug": "cirruscumulus",
     "name": "Cirrus Cumulus",
     "designers": ["Clara Sambot"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "cirruscumulus",
     "description": "Cirrus Cumulus, dessinée par Clara Sambot, est une typographie sans courbes mais avec plusieurs alternatives au point médian et des glyphes inclusifs et non-binaires. CirrusCumulus by Clara Sambot was designed without using curves and is a hybridization of two styles: it has a lineal-style lowercase set, as well as a script-like uppercase set, while some glyphs adopt italic forms which produce unusual combinations, arabesques and ligatures. CirrusCumulus includes a large panel of characters that can be used to draw figures, shapes or patterns, a variable ligature system, and many non-binary and inclusive glyphs.",
     "specimenFamily": "cirruscumulus",
     "links": [
@@ -929,6 +1042,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -939,6 +1053,9 @@
     "sourceSlug": "coconat-regular",
     "name": "Coconat",
     "designers": ["Sara Lavazza"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "coconat-regular",
     "description": "Coconat Regular and Bold Extented by Sara Lavazza is an arrogant two style non-conventional type family: a flared fair-proportioned regular style which changes completely its impact in the extended bold version.",
     "specimenFamily": "coconat-regular",
     "links": [
@@ -961,6 +1078,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -971,6 +1089,9 @@
     "sourceSlug": "combine",
     "name": "Combine",
     "designers": ["Julie Patard"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "combine",
     "description": "Combine, dessiné.e par Julie Patard, est hybride, sa structure est fluide et ses déliés sont décalés. La Combine est en perpétuelle évolution depuis 2018, et elle contient les glyphes inclusifs qui permettent de s'adresser à tous.tes les indiscipliné.es, les résistant.es et à touxx les amoureux.ses de la liberté. La Combine combine plusieurs types de typo, elle est née de l'intersection des courbes d'une linéale et d'une didone.",
     "specimenFamily": "combine",
     "links": [
@@ -987,6 +1108,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -998,6 +1120,9 @@
     "name": "Compagnon Light & Roman",
     "project": "Compagnon",
     "designers": ["Juliette Duhé", "Léa Pradine"],
+    "category": "mono",
+    "scripts": ["Latin"],
+    "familyGroup": "compagnon",
     "description": "Compagnon Light and Roman by Juliette Duhé and Léa Pradine finds its inspiration in the online archives of Typewriter Database specimens and combines different periods of the history of typewriter typefaces.",
     "specimenFamily": "compagnon-light",
     "links": [
@@ -1020,6 +1145,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1031,6 +1157,9 @@
     "name": "Compagnon Bold",
     "project": "Compagnon",
     "designers": ["Chloé Lozano"],
+    "category": "mono",
+    "scripts": ["Latin"],
+    "familyGroup": "compagnon",
     "description": "Compagnon Bold by Chloé Lozano is a bolder script member of the Compagnon family below. Inspired by typewriter archives, it brings the constraint of being a linked script monospace.",
     "specimenFamily": "compagnon-bold",
     "links": [
@@ -1047,6 +1176,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1057,6 +1187,9 @@
     "sourceSlug": "courgette",
     "name": "Courgette",
     "designers": ["Karolina Lach"],
+    "category": "script",
+    "scripts": ["Latin"],
+    "familyGroup": "courgette",
     "description": "Courgette by Karolina Lach is a medium-contrast, brushy, italic-script typeface. The genre is traditionally used at large sizes but Courgette was carefully made for the web, with low stroke contrast that works well in smaller sizes and even in text.",
     "specimenFamily": "courgetteregular",
     "links": [
@@ -1073,6 +1206,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1088,6 +1222,9 @@
       "Alexandre Leray",
       "Charles Mazé"
     ],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "dauphine",
     "description": "Dauphine regular et italic (et Dingbats, …), dessinée par Coline Sunier, Stéphanie Vilayphiou, Alexandre Leray et Charles Mazé dans le contexte de la nouvelle identité de l'ÉSAD Valence, est une typographie sans sérif basée sur des lettrages relevés sur des cartographies de la fin du XIXe siècle jusqu’au milieu du XXe siècle, et conçue d’après des modèles pour dessinateurs industriels ou cartographes français et américains. La graisse et les formes de la Dauphine se rapprochent des signes mono-linéaires utilisés en cartographie tout en faisant référence aux modèles destinés à l’apprentissage de l’écriture par le squelette des lettres. La Dauphine est l’unique typographie de l’identité visuelle et est utilisée sur l’ensemble des supports. Elle se compose d’un romain, d’une italique (romain penché) et de dingbats dans une graisse moyenne. Afin de créer différents niveaux de lecture en référence à la cartographie, la Dauphine possède un set de caractères en exposant. Ainsi, à partir d’un même dessin, d’une même graisse et d’un même corps, il est possible d'obtenir plusieurs niveaux de lecture. Regular, Italic, Dingbats, Superior.",
     "specimenFamily": "dauphine",
     "links": [
@@ -1114,6 +1251,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1135,6 +1273,9 @@
       "May Jolivet",
       "Benjamin Gomez"
     ],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "degheest",
     "description": "Degheest👻 Abordage is part of the project “Reviving Ange Degheest” by Ange Degheest, Eugénie Bidaut, Oriane Charvieux, Mandy Elbé, Luna Delabre, Camille Depalle, Justine Herbel, May Jolivet and Benjamin Gomez, a sort of resurrection of the memory of Ange Degheest and other forgotten women in the field of type design before the 1980s, bearing witness to the technical upheavals in printing and telecommunications in the second half of the 20th century.",
     "specimenFamily": "Abordage",
     "links": [
@@ -1155,6 +1296,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1176,6 +1318,9 @@
       "May Jolivet",
       "Benjamin Gomez"
     ],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "degheest",
     "description": "Degheest👻 Director is part of the project “Reviving Ange Degheest” by Ange Degheest, Eugénie Bidaut, Oriane Charvieux, Mandy Elbé, Luna Delabre, Camille Depalle, Justine Herbel, May Jolivet and Benjamin Gomez, a sort of resurrection of the memory of Ange Degheest and other forgotten women in the field of type design before the 1980s, bearing witness to the technical upheavals in printing and telecommunications in the second half of the 20th century.",
     "specimenFamily": "Director",
     "links": [
@@ -1196,6 +1341,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1217,6 +1363,9 @@
       "May Jolivet",
       "Benjamin Gomez"
     ],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "degheest",
     "description": "Degheest👻 Latitude is part of the project “Reviving Ange Degheest” by Ange Degheest, Eugénie Bidaut, Oriane Charvieux, Mandy Elbé, Luna Delabre, Camille Depalle, Justine Herbel, May Jolivet and Benjamin Gomez, a sort of resurrection of the memory of Ange Degheest and other forgotten women in the field of type design before the 1980s, bearing witness to the technical upheavals in printing and telecommunications in the second half of the 20th century.",
     "specimenFamily": "Latitude",
     "links": [
@@ -1237,6 +1386,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1258,6 +1408,9 @@
       "May Jolivet",
       "Benjamin Gomez"
     ],
+    "category": "serif",
+    "scripts": ["Latin"],
+    "familyGroup": "degheest",
     "description": "Degheest👻 Louise is part of the project “Reviving Ange Degheest” by Ange Degheest, Eugénie Bidaut, Oriane Charvieux, Mandy Elbé, Luna Delabre, Camille Depalle, Justine Herbel, May Jolivet and Benjamin Gomez, a sort of resurrection of the memory of Ange Degheest and other forgotten women in the field of type design before the 1980s, bearing witness to the technical upheavals in printing and telecommunications in the second half of the 20th century.",
     "specimenFamily": "Louise",
     "links": [
@@ -1278,6 +1431,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1299,6 +1453,9 @@
       "May Jolivet",
       "Benjamin Gomez"
     ],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "degheest",
     "description": "Degheest👻 FT88 Gothique, Italic, School et Serif is part of the project “Reviving Ange Degheest” by Ange Degheest, Eugénie Bidaut, Oriane Charvieux, Mandy Elbé, Luna Delabre, Camille Depalle, Justine Herbel, May Jolivet and Benjamin Gomez, a sort of resurrection of the memory of Ange Degheest and other forgotten women in the field of type design before the 1980s, bearing witness to the technical upheavals in printing and telecommunications in the second half of the 20th century.",
     "specimenFamily": "FT88-Regular",
     "links": [
@@ -1343,6 +1500,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1364,6 +1522,9 @@
       "May Jolivet",
       "Benjamin Gomez"
     ],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "degheest",
     "description": "Degheest👻 Basalte fond et Volume is part of the project “Reviving Ange Degheest” by Ange Degheest, Eugénie Bidaut, Oriane Charvieux, Mandy Elbé, Luna Delabre, Camille Depalle, Justine Herbel, May Jolivet and Benjamin Gomez, a sort of resurrection of the memory of Ange Degheest and other forgotten women in the field of type design before the 1980s, bearing witness to the technical upheavals in printing and telecommunications in the second half of the 20th century.",
     "specimenFamily": "Basalte-Fond",
     "links": [
@@ -1390,6 +1551,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1400,6 +1562,9 @@
     "sourceSlug": "delius",
     "name": "Delius",
     "designers": ["Natalia Raices"],
+    "category": "script",
+    "scripts": ["Latin"],
+    "familyGroup": "delius",
     "description": "Delius by Natalia Raices is a comic book lettering typeface. A round marker was used to define Delius’s stroke: the line gets thicker at both ends to define the beginning and end of the stroke, as a marker line would do, and the ductus imitates the movements of handwriting.",
     "specimenFamily": "deliusregular",
     "links": [
@@ -1428,6 +1593,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1438,6 +1604,9 @@
     "sourceSlug": "euripides",
     "name": "Euripides",
     "designers": ["Tanvi Sharma"],
+    "category": "serif",
+    "scripts": ["Latin"],
+    "familyGroup": "euripides",
     "description": "Euripides by Tanvi Sharma is a typeface designed for Anne Carson's Grief Lessons, a translation of Four Plays by Euripides. It is a reverse stress body typeface.",
     "specimenFamily": "euripides_semibold",
     "links": [
@@ -1454,6 +1623,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1464,6 +1634,9 @@
     "sourceSlug": "fjord",
     "name": "Fjord One",
     "designers": ["Viktoriya Grabowska"],
+    "category": "serif",
+    "scripts": ["Latin"],
+    "familyGroup": "fjord",
     "description": "Fjord One by Viktoriya Grabowska is a serif typeface designed with printed books in mind, and particularly intended for long texts in small print sizes.",
     "specimenFamily": "fjordone",
     "links": [
@@ -1480,6 +1653,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1490,6 +1664,9 @@
     "sourceSlug": "fraunces",
     "name": "Fraunces",
     "designers": ["Phaedra Charles", "Flavia Zimbardi"],
+    "category": "serif",
+    "scripts": ["Latin"],
+    "familyGroup": "fraunces",
     "description": "Fraunces by Phaedra Charles and Flavia Zimbardi is a display, \"Old Style\" soft-serif typeface inspired by the mannerisms of early 20th century typefaces such as Windsor, Souvenir, and the Cooper Series.",
     "specimenFamily": "fraunces",
     "links": [
@@ -1510,6 +1687,32 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [
+      {
+        "tag": "SOFT",
+        "min": 0,
+        "max": 100,
+        "default": 0
+      },
+      {
+        "tag": "WONK",
+        "min": 0,
+        "max": 1,
+        "default": 0
+      },
+      {
+        "tag": "opsz",
+        "min": 9,
+        "max": 144,
+        "default": 14
+      },
+      {
+        "tag": "wght",
+        "min": 100,
+        "max": 900,
+        "default": 400
+      }
+    ],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1520,6 +1723,9 @@
     "sourceSlug": "fredoka-one",
     "name": "Fredoka One",
     "designers": ["Milena Brandao"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "fredoka-one",
     "description": "Fredoka One by Milena Brandao is a big, round, bold font that is perfect for adding a little fun to any headline or large text.",
     "specimenFamily": "fredoka_oneregular",
     "links": [
@@ -1536,6 +1742,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1546,6 +1753,9 @@
     "sourceSlug": "gemunu",
     "name": "Gemunu Libre ෴",
     "designers": ["Sol Matas", "Pushpanada Ekanayake"],
+    "category": "sans",
+    "scripts": ["Latin", "Sinhala"],
+    "familyGroup": "gemunu",
     "description": "Gemunu Libre ෴ by Sol Matas and Pushpanada Ekanayake is a Latin and Sinhala font (Sri Lanka).",
     "specimenFamily": "gemunu_libreregular",
     "links": [
@@ -1586,6 +1796,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1596,6 +1807,9 @@
     "sourceSlug": "gudea",
     "name": "Gudea",
     "designers": ["Agustina Mingote"],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "gudea",
     "description": "Gudea by Agustina Mingote is inspired by engineering documentation, it expresses the technical feeling of graphic information enjoyed by those who are interested in areas such as engineering, land surveying and architecture. Initially this type was developed for use in labels and maps",
     "specimenFamily": "gudearegular",
     "links": [
@@ -1624,6 +1838,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1634,6 +1849,9 @@
     "sourceSlug": "happy-monkey",
     "name": "Happy Monkey",
     "designers": ["Brenda Gallo"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "happy-monkey",
     "description": "Happy Monkey by Brenda Gallo is a display sans serif typeface family, with thin and rounded strokes. Suitable for informal headlines and all your fun typography!",
     "specimenFamily": "happy_monkeyregular",
     "links": [
@@ -1650,6 +1868,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1660,6 +1879,9 @@
     "sourceSlug": "harmattan",
     "name": "Harmattan",
     "designers": ["Becca Hirsbrunner", "George W. Nuss", "Iska Routamaa"],
+    "category": "sans",
+    "scripts": ["Latin", "Arabic"],
+    "familyGroup": "harmattan",
     "description": "Harmattan by Becca Hirsbrunner, George W. Nuss and Iska Routamaa is named after the trade winds that blow during the winter in West Africa. It is designed in a Warsh style to suit the needs of languages using the Arabic script in West Africa.",
     "specimenFamily": "harmattanregular",
     "links": [
@@ -1676,6 +1898,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1686,6 +1909,9 @@
     "sourceSlug": "hind",
     "name": "Hind",
     "designers": ["Manushi Parikh"],
+    "category": "sans",
+    "scripts": ["Latin", "Devanagari"],
+    "familyGroup": "hind",
     "description": "Hind by Manushi Parikh is an Open Source typeface supporting the Devanagari and Latin scripts. Developed explicitly for use in User Interface design, the Hind font family includes five styles.",
     "specimenFamily": "hindregular",
     "links": [
@@ -1726,6 +1952,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1736,6 +1963,9 @@
     "sourceSlug": "inclusive-sans",
     "name": "Inclusive Sans",
     "designers": ["Olivia King"],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "inclusive-sans",
     "description": "Inclusive Sans by Olivia King is a friendly personality text font designed for accessibility and readability. Inclusive Sans incorporates the following key features: Clear distinction between I, l and 1. Non-mirroring of letters d, b, q and p. Distinction between O and 0. Wider, more open counter forms on c, o, a and e. A higher x-height for easier readability at small sizes. Wider default letter-spacing. Clear difference between capital height and ascender height. Living and working on Gadigal Country (Sydney, Australia) Olivia King felt it was important to include support for Aboriginal and Torres Strait Islander languages. She added an additional 48 glyphs with the help of Vincent Chan (in consultation with Sasha Wilmouth from the University of Melbourne).",
     "stylesNote": "Inclusive Sans has Semi-bold Italic.",
     "specimenFamily": "inclusive-sans",
@@ -1759,6 +1989,14 @@
         "style": "italic"
       }
     ],
+    "variableAxes": [
+      {
+        "tag": "wght",
+        "min": 300,
+        "max": 700,
+        "default": 400
+      }
+    ],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1769,6 +2007,9 @@
     "sourceSlug": "inika",
     "name": "Inika",
     "designers": ["Constanza Artigas"],
+    "category": "serif",
+    "scripts": ["Latin"],
+    "familyGroup": "inika",
     "description": "Inika by Constanza Artigas is inspired by Easter Island and its Rapa Nui language and culture, this typeface captures the essence of an island located in Chile, South America, full of mystery, sacred places and stories of the past. “Inika” means “ink” in the Rapa Nui language, and it represents the tradition of the rongo-rongo writing, used by people on the island thousands of years ago. The tiki style was worked into the characters with a light touch while developing the upper and lowercase letters forms to evoke the spirit of the island.",
     "specimenFamily": "inikaregular",
     "links": [
@@ -1791,6 +2032,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1801,6 +2043,9 @@
     "sourceSlug": "junction",
     "name": "Junction",
     "designers": ["Caroline Hadilaksono"],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "junction",
     "description": "Junction by Caroline Hadilaksono is inspired by the designer’s favorite humanist sans serif typefaces, such as Meta, Myriad and Scala.",
     "specimenFamily": "junctionregular",
     "links": [
@@ -1829,6 +2074,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1839,6 +2085,9 @@
     "sourceSlug": "kaerukaeru",
     "name": "Kaeru Kaeru",
     "designers": ["Isabel Motz"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "kaerukaeru",
     "description": "Kaeru Kaeru by Isabel Motz combines inspiration from the bright colored and blobby shaped patterns of the poison dart frog with the strangely formed muscles in Japanese woodcuts into a single typeface.",
     "specimenFamily": "kaerukaeru",
     "links": [
@@ -1855,6 +2104,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1865,6 +2115,9 @@
     "sourceSlug": "karma",
     "name": "Karma",
     "designers": ["Joana Correia"],
+    "category": "serif",
+    "scripts": ["Latin", "Devanagari"],
+    "familyGroup": "karma",
     "description": "Karma by Joana Correia is an Open Source multi-script typeface supporting both the Devanagari and the Latin script. The family was developed for use in body text on screen, and five fonts are available.",
     "specimenFamily": "karmamedium",
     "links": [
@@ -1905,6 +2158,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1915,6 +2169,9 @@
     "sourceSlug": "keania-one",
     "name": "Keania One",
     "designers": ["Julia Petretta"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "keania-one",
     "description": "Keania One by Julia Petretta is a re-development of Kenia. As a stencil font its idea stems from experiences of travel and life in Kenya, especially from the large lettering seen on shop fronts and market stands. The shapes play with sharp and soft corners and create a rhythmic pattern of black and white. This font is great for magazine headings, adverts and sporty content.",
     "specimenFamily": "keania_oneregular",
     "links": [
@@ -1931,6 +2188,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1941,6 +2199,9 @@
     "sourceSlug": "khula",
     "name": "Khula",
     "designers": ["Erin McLaughlin"],
+    "category": "sans",
+    "scripts": ["Latin", "Devanagari"],
+    "familyGroup": "khula",
     "description": "Khula by Erin McLaughlin is a contemporary text Devanagari typeface family designed by Erin McLaughlin as a compliment to Open Sans, a Latin family designed by Steve Matteson.",
     "specimenFamily": "khularegular",
     "links": [
@@ -1981,6 +2242,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -1991,6 +2253,9 @@
     "sourceSlug": "kotta-one",
     "name": "Kotta One",
     "designers": ["Ania Kruk"],
+    "category": "serif",
+    "scripts": ["Latin"],
+    "familyGroup": "kotta-one",
     "description": "Kotta One by Ania Kruk is a new and unusual text typeface that mixes the characteristics of an italic with legibility of a roman. Kotta uses a true calligraphic construction, with a structure based on a real italic hand, not simple mechanical slanted forms. Like Renaissance typefaces it is an independent style, not merely an accompaniment for a roman. Kotta One is also a modern style, angular and geometric, exploring the ideas of American typographer Williams Addison Dwiggins and his M-Formula. Sharp lines and strong horizontal strokes give it a rhythm that reads well in long texts.",
     "specimenFamily": "kotta_oneregular",
     "links": [
@@ -2007,6 +2272,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2017,6 +2283,9 @@
     "sourceSlug": "kreon",
     "name": "Kreon",
     "designers": ["Julia Petretta"],
+    "category": "slab",
+    "scripts": ["Latin"],
+    "familyGroup": "kreon",
     "description": "Kreon by Julia Petretta targets text typesetting for magazines and news sites. With a slight slab-serif look and the low contrast design, it is a sturdy typeface for your website, blog or online magazine. Its friendly feel will soon be accompanied by a sans serif as well as italics. Enjoy.",
     "specimenFamily": "kreonregular",
     "links": [
@@ -2045,6 +2314,14 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [
+      {
+        "tag": "wght",
+        "min": 300,
+        "max": 700,
+        "default": 400
+      }
+    ],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2055,6 +2332,9 @@
     "sourceSlug": "krona-one",
     "name": "Krona One",
     "designers": ["Yvonne Schüttler"],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "krona-one",
     "description": "Krona One by Yvonne Schüttler was inspired by hand lettering on early 20th century Swedish posters.",
     "specimenFamily": "krona_oneregular",
     "links": [
@@ -2071,6 +2351,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2081,6 +2362,9 @@
     "sourceSlug": "league-gothic",
     "name": "League Gothic",
     "designers": ["Caroline Hadilaksono", "Micah Rich", "Tyler Finck"],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "league-gothic",
     "description": "League Gothic by Caroline Hadilaksono, Micah Rich and Tyler Finck is a revival of an old classic, and one of our favorite typefaces, Alternate Gothic #1. It was originally designed by Morris Fuller Benton for the American Type Founders Company in 1903. The company went bankrupt in 1993, and since the original typeface was created before 1923, the typeface is in the public domain.",
     "specimenFamily": "league_gothicregular",
     "links": [
@@ -2115,6 +2399,14 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [
+      {
+        "tag": "wdth",
+        "min": 75,
+        "max": 100,
+        "default": 100
+      }
+    ],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2125,6 +2417,9 @@
     "sourceSlug": "league-spartan",
     "name": "League Spartan",
     "designers": ["Caroline Hadilaksono", "Micah Rich", "Tyler Finck"],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "league-spartan",
     "description": "League Spartan by Caroline Hadilaksono, Micah Rich and Tyler Finck is a bold, modern, geometric sans-serif that has no problem kicking its enemies in the chest. Taking a strong influence from ATF’s classic Spartan family, we’re starting our own family out with a single strong weight. We’ve put a few unique touches into a beautiful, historical typeface, and made sure to include an extensive characterset – currently totaling over 300 glyphs.",
     "specimenFamily": "league_spartanbold",
     "links": [
@@ -2141,6 +2436,14 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [
+      {
+        "tag": "wght",
+        "min": 100,
+        "max": 900,
+        "default": 400
+      }
+    ],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2151,6 +2454,9 @@
     "sourceSlug": "lily-script",
     "name": "Lily Script One",
     "designers": ["Julia Petretta"],
+    "category": "script",
+    "scripts": ["Latin"],
+    "familyGroup": "lily-script",
     "description": "Lily Script One by Julia Petretta is a sturdy display script with a playful, bold texture. It’s soft, but clear shapes come with romantic connotations. Still its bold personality make it well-suited for charming looking headlines and texts.",
     "specimenFamily": "lily_script_oneregular",
     "links": [
@@ -2167,6 +2473,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2182,6 +2489,9 @@
       "Vera Evstafieva",
       "Jose Scaglione (TypeTogether)"
     ],
+    "category": "serif",
+    "scripts": ["Latin", "Cyrillic", "Greek"],
+    "familyGroup": "literata",
     "description": "Literata (italic, bold, …) by Veronika Burian, Irene Vlachou, Vera Evstafieva and Jose Scaglione (TypeTogether) is a contemporary serif typeface family designed for long-form reading especially in eBooks. Regular, Medium, Semi-bold and Bold + Italic, Medium italic, Semi-bold italic and Bold italic.",
     "specimenFamily": "Literata",
     "links": [
@@ -2191,6 +2501,20 @@
       }
     ],
     "faces": [],
+    "variableAxes": [
+      {
+        "tag": "opsz",
+        "min": 7,
+        "max": 72,
+        "default": 14
+      },
+      {
+        "tag": "wght",
+        "min": 200,
+        "max": 900,
+        "default": 400
+      }
+    ],
     "license": null,
     "status": "published",
     "assetsPending": true,
@@ -2201,6 +2525,9 @@
     "sourceSlug": "lexend-deca",
     "name": "Lexend",
     "designers": ["Bonnie Shaver-Troup", "Thomas Jockin"],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "lexend-deca",
     "description": "Lexend Deca Exa, Giga, Mega, Peta, Tera, Zetta by Bonnie Shaver-Troup and Thomas Jockin is a variable font designed to improve reading, based on a study by educational therapist Bonnie Shaver-Troup who identified that the use of a sans-serif font reduces cognitive noise, expanded scaling improves potential for character recognition and hyper-expansion of character spacing creates a greater lag time and reduces potential crowding and masking effects.",
     "specimenFamily": "lexend-deca",
     "links": [
@@ -2257,6 +2584,14 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [
+      {
+        "tag": "wght",
+        "min": 100,
+        "max": 900,
+        "default": 400
+      }
+    ],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2267,6 +2602,9 @@
     "sourceSlug": "lusitana",
     "name": "Lusitana",
     "designers": ["Ana Paula Megda"],
+    "category": "serif",
+    "scripts": ["Latin"],
+    "familyGroup": "lusitana",
     "description": "Lusitana by Ana Paula Megda is inspired by the type found in the 1572 first edition of \"The Lusiads\", a Portuguese epic poem by Luís Vaz de Camões. This typeface is made for long texts at small sizes.",
     "specimenFamily": "lusitanaregular",
     "links": [
@@ -2289,6 +2627,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2299,6 +2638,9 @@
     "sourceSlug": "marvel",
     "name": "Marvel",
     "designers": ["Carolina Trebol"],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "marvel",
     "description": "Marvel by Carolina Trebol is a contemporary and multipurpose sans serif typeface family. It was designed to look sharp, modern and even technical while keeping a unique personality.",
     "specimenFamily": "marvelregular",
     "links": [
@@ -2333,6 +2675,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2343,6 +2686,9 @@
     "sourceSlug": "monhugo-in",
     "name": "Mon Hugo In & Out",
     "designers": ["Vika Usmanova"],
+    "category": "display",
+    "scripts": ["Latin", "Cyrillic"],
+    "familyGroup": "monhugo-in",
     "description": "Mon Hugo In & Mon Hugo Out by Vika Usmanova is a Latin and Cyrillic font family. It is an heavy techno font without capitals.",
     "specimenFamily": "monhugo-in",
     "links": [
@@ -2365,6 +2711,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2375,6 +2722,9 @@
     "sourceSlug": "montrappist",
     "name": "Mon Trappist",
     "designers": ["Vika Usmanova"],
+    "category": "sans",
+    "scripts": ["Latin", "Cyrillic"],
+    "familyGroup": "montrappist",
     "description": "Mon Trappist by Vika Usmanova is a Latin and Cyrillic font family. It is a generous sans dedicated to all the Belgian beers. It will help you to express deep love and genuine respect for your favourite breweries in more than 70 languages even with cyrillic letters.",
     "specimenFamily": "montrappist",
     "links": [
@@ -2391,6 +2741,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2401,6 +2752,9 @@
     "sourceSlug": "montaga",
     "name": "Montaga",
     "designers": ["Alejandra Rodriguez"],
+    "category": "serif",
+    "scripts": ["Latin"],
+    "familyGroup": "montaga",
     "description": "Montaga by Alejandra Rodriguez is an Old Style font, inspired by Venetian calligraphy. Her main feature is the strong inclination in the modulation axis, that generates shapes with marked stress. This gives her a strong personality. The uppercases are slender and arrogant, and the narrowness of shapes provide optimum performance. Montaga is evolving and will be updated. As of now there is only Regular style.",
     "specimenFamily": "montagaregular",
     "links": [
@@ -2417,6 +2771,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2427,6 +2782,9 @@
     "sourceSlug": "montserrat",
     "name": "Montserrat",
     "designers": ["Julieta Ulanovsky"],
+    "category": "sans",
+    "scripts": ["Latin", "Cyrillic"],
+    "familyGroup": "montserrat",
     "description": "Montserrat by Julieta Ulanovsky is inspired by old posters and signs in the traditional neighborhood of Buenos Aires called Montserrat from the first half of the twentieth century. As urban development changes this place, it will never return to its original form and loses forever the designs that are so special and unique. The aim of the font was to rescue and set it free, under a free, libre and open source license, the SIL Open Font License.",
     "specimenFamily": "montserratregular",
     "links": [
@@ -2545,6 +2903,14 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [
+      {
+        "tag": "wght",
+        "min": 100,
+        "max": 900,
+        "default": 400
+      }
+    ],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2560,6 +2926,9 @@
       "Juan Pablo del Peral",
       "Jacques Le Bailly"
     ],
+    "category": "sans",
+    "scripts": ["Latin", "Cyrillic"],
+    "familyGroup": "montserrat-alternates",
     "description": "Montserrat Alternates by Julieta Ulanovsky, Sol Matas, Juan Pablo del Peral, Jacques Le Bailly.",
     "specimenFamily": "montserrat_alternatesregular",
     "links": [
@@ -2678,6 +3047,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2688,6 +3058,9 @@
     "sourceSlug": "movement-direct",
     "name": "Movement Direct",
     "designers": ["María Ramos", "Noel Pretorius"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "movement",
     "description": "Movement Direct (thin) by María Ramos and Noel Pretorius is a variable font inspired by dance movements. The project began as a collaboration with Design Indaba and the contemporary dancer Andile Vellem. Dance and other art disciplines use movement as a way of expression. The body of a dancer or the hand of a painter can perfectly be seen as creative tools. Andile’s performance became a departing point for the design. By tracking his movements and using the paths as a reference the letters found their shape. Inspiration was also found in the dance theories of the historical choreographer Rudolf Laban. Laban described movement by the inner intention of the dancer. Three main characteristics were considered when studying Andile’s movements; weight, space and time. The typeface represent direct movement with bound straight strokes, and indirect movement with flexible curved shapes.",
     "specimenFamily": "movement-direct",
     "links": [
@@ -2710,6 +3083,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2720,6 +3094,9 @@
     "sourceSlug": "movement-indirect",
     "name": "Movement Indirect",
     "designers": ["María Ramos", "Noel Pretorius"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "movement",
     "description": "Movement Indirect (black) by María Ramos and Noel Pretorius is a variable font inspired by dance movements. The project began as a collaboration with Design Indaba and the contemporary dancer Andile Vellem. Dance and other art disciplines use movement as a way of expression. The body of a dancer or the hand of a painter can perfectly be seen as creative tools. Andile’s performance became a departing point for the design. By tracking his movements and using the paths as a reference the letters found their shape. Inspiration was also found in the dance theories of the historical choreographer Rudolf Laban. Laban described movement by the inner intention of the dancer. Three main characteristics were considered when studying Andile’s movements; weight, space and time. The typeface represent direct movement with bound straight strokes, and indirect movement with flexible curved shapes.",
     "specimenFamily": "movement-indirect",
     "links": [
@@ -2742,6 +3119,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2752,6 +3130,9 @@
     "sourceSlug": "nadia-serif",
     "name": "Nadia Serif",
     "designers": ["Nadia Knechtle"],
+    "category": "slab",
+    "scripts": ["Latin"],
+    "familyGroup": "nadia-serif",
     "description": "Nadia Serif by Nadia Knechtle is a slab serif.",
     "specimenFamily": "nadia_serifnormal",
     "links": [
@@ -2768,6 +3149,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2778,6 +3160,9 @@
     "sourceSlug": "notcouriersans",
     "name": "NotCourierSans",
     "designers": ["Ludivine Loiseau", "OSP"],
+    "category": "mono",
+    "scripts": ["Latin"],
+    "familyGroup": "notcouriersans",
     "description": "NotCourierSans by Ludivine Loiseau and OSP is a re-interpretation of Nimbus Mono whose design began in Wroclaw at the occasion of the Libre Graphics Meeting 2008: We proceeded to remove the serifs with raw cuts. We did not soften the edges. We are not here to be polite.",
     "specimenFamily": "notcouriersansregular",
     "links": [
@@ -2800,6 +3185,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2810,6 +3196,9 @@
     "sourceSlug": "ovo",
     "name": "Ovo",
     "designers": ["Nicole Fally"],
+    "category": "serif",
+    "scripts": ["Latin"],
+    "familyGroup": "ovo",
     "description": "Ovo by Nicole Fally was inspired by a set of hand lettered caps seen in a 1930’s lettering guide. The capitals suggested the time in which they were made because of the soft serif treatment used. This detail and a subtle casual feeling creeping into the otherwise classical forms led to the soft genial lowercase and the whimsical numbers now seen in Ovo. Ovo is a medium contrast serif font. Because of the old style variable letter widths and subtle detail it will work best at medium to large sizes.",
     "specimenFamily": "ovoregular",
     "links": [
@@ -2826,6 +3215,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2836,6 +3226,9 @@
     "sourceSlug": "oleo",
     "name": "Oleo Script",
     "designers": ["Lea Ágreda", "Mariela Monsalve", "Angelina Sánchez"],
+    "category": "script",
+    "scripts": ["Latin"],
+    "familyGroup": "oleo-script",
     "description": "Oleo, by Lea Ágreda, Mariela Monsalve and Angelina Sánchez, is a flowy yet legible non-connected script typeface. It is perfect for situations where a quaint and casual lettering effect is desired. Suitable for various typography contexts including captions, headlines, packaging, invitations, cards, posters, advertising, greeting cards, and book jackets. Oleo Script is currently available in two weights, Regular and Bold. It also has a Swash Caps sister family, also available in Regular and Bold.",
     "specimenFamily": "oleo_scriptregular",
     "links": [
@@ -2858,6 +3251,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2868,6 +3262,9 @@
     "sourceSlug": "oleo-swash",
     "name": "Oleo Script Swash Caps",
     "designers": ["Lea Ágreda", "Mariela Monsalve", "Angelina Sánchez"],
+    "category": "script",
+    "scripts": ["Latin"],
+    "familyGroup": "oleo-script",
     "description": "Oleo Script Swash Caps, by Lea Ágreda, Mariela Monsalve and Angelina Sánchez, is a flowy script typeface. It also has a Oleo Script sister family, also available in Regular and Bold.",
     "specimenFamily": "oleo_script_swash_capsregular",
     "links": [
@@ -2890,6 +3287,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2900,6 +3298,9 @@
     "sourceSlug": "ortica-light",
     "name": "Ortica",
     "designers": ["Benedetta Bovani"],
+    "category": "serif",
+    "scripts": ["Latin"],
+    "familyGroup": "ortica-light",
     "description": "Ortica Light and Bold, by Benedetta Bovani, is a calligraphic serif with two contrasting but matching personalities. Ortica Bold takes inspiration from the work of Czech designer Vojtech Preissig: like his Preissig Antiqua it’s made just of straight segments. Ortica Light has an apparently smoother personality: it has curves but it also has sharp and spiky serifs. Used big, Ortica fully shows its construction and character; in smaller sizes it still keeps its elegance and functionality.",
     "specimenFamily": "ortica-light",
     "links": [
@@ -2922,6 +3323,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -2932,6 +3334,9 @@
     "sourceSlug": "palanquin",
     "name": "Palanquin & Palanquin Dark",
     "designers": ["Pria Ravichandran"],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "palanquin",
     "description": "Palanquin & Palanquin Dark by Pria Ravichandran is a Latin and Devangari font superfamily. It is versatile and strikes a balance between typographic conventions and that bit of sparkle.",
     "specimenFamily": "palanquinregular",
     "links": [
@@ -3008,6 +3413,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3018,6 +3424,9 @@
     "sourceSlug": "pinyon-script",
     "name": "Pinyon Script",
     "designers": ["Nicolle Fally"],
+    "category": "script",
+    "scripts": ["Latin"],
+    "familyGroup": "pinyon-script",
     "description": "Pinyon Script by Nicolle Fally is a romantic round hand script style font. It also sports swashes which are confident and showy somehow giving the type a feeling suggestive of the American west. Perhaps this is why, despite refinement and aristocratic style; Pinyon Script manages to feel so friendly.",
     "specimenFamily": "pinyon_scriptregular",
     "links": [
@@ -3034,6 +3443,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3044,6 +3454,9 @@
     "sourceSlug": "pleasureABC",
     "name": "PLEASURE ABC",
     "designers": ["Wondering Woman AKA Maximiliane Schmid"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "pleasure-abc",
     "description": "PLEASURE ABC by Wondering Woman AKA Maximiliane Schmid is a font made of sex toys. »Choose your Weapon« — »Dump Him«... these just hit differently when written with Dildos ¨̮.",
     "specimenFamily": "pleasureABC",
     "links": [
@@ -3064,6 +3477,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3074,6 +3488,9 @@
     "sourceSlug": "poller-one",
     "name": "Poller One",
     "designers": ["Yvonne Schüttler"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "poller-one",
     "description": "Poller One by Yvonne Schüttler is a high contrast semi-extended style Sans Serif. Poller is both readable and full of personality. Because of the higher contrast it is best used from medium sizes to larger display settings. Poller was inspired by hand lettering on early 20th century German posters.",
     "specimenFamily": "poller_oneregular",
     "links": [
@@ -3090,6 +3507,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3100,6 +3518,9 @@
     "sourceSlug": "pompiere",
     "name": "Pompiere",
     "designers": ["Karolina Lach"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "pompiere",
     "description": "Pompiere by Karolina Lach was inspired by a handmade sign seen outside of NYC firefighters Squad Co. 18 in the West Village of Manhattan.",
     "specimenFamily": "pompiere_regular",
     "links": [
@@ -3116,6 +3537,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3126,6 +3548,9 @@
     "sourceSlug": "pt-sans",
     "name": "PT Sans",
     "designers": ["Alexandra Korolkova", "Olga Umpeleva", "Vladimir Yefimov"],
+    "category": "sans",
+    "scripts": ["Latin", "Cyrillic"],
+    "familyGroup": "pt-sans",
     "description": "PT Sans by Alexandra Korolkova, Olga Umpeleva and Vladimir Yefimov was developed for the project “Public Types of Russian Federation”. The project is dedicated to the 300 year anniversary of the civil type invented by Peter the Great in 1708–1710. It was given financial support from the Russian Federal Agency for Press and Mass Communications.",
     "specimenFamily": "pt_sansregular",
     "links": [
@@ -3172,6 +3597,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3182,6 +3608,9 @@
     "sourceSlug": "pt-serif",
     "name": "PT Serif",
     "designers": ["Alexandra Korolkova", "Olga Umpeleva", "Vladimir Yefimov"],
+    "category": "serif",
+    "scripts": ["Latin", "Cyrillic"],
+    "familyGroup": "pt-serif",
     "description": "PT Serif by Alexandra Korolkova, Olga Umpeleva and Vladimir Yefimov was developed for the project “Public Types of Russian Federation”. The project is dedicated to the 300 year anniversary of the civil type invented by Peter the Great in 1708–1710. It was given financial support from the Russian Federal Agency for Press and Mass Communications.",
     "specimenFamily": "pt_serifregular",
     "links": [
@@ -3216,6 +3645,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3226,6 +3656,9 @@
     "sourceSlug": "quando",
     "name": "Quando",
     "designers": ["Joana Correira"],
+    "category": "serif",
+    "scripts": ["Latin"],
+    "familyGroup": "quando",
     "description": "Quando by Joana Correira is a serifed text typeface inspired by brushy handwritten letters seen on an italian poster from the second world war. Quando is a flexible text typeface made for the web whose personality consistently shows in both small and large sizes. Quando's low contrast design helps it work better on screens and smaller sizes.",
     "specimenFamily": "quandoregular",
     "links": [
@@ -3242,6 +3675,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3252,6 +3686,9 @@
     "sourceSlug": "rasa",
     "name": "Rasa",
     "designers": ["Anna Giedryś", "David Březina"],
+    "category": "serif",
+    "scripts": ["Latin", "Gujarati"],
+    "familyGroup": "rasa",
     "description": "Rasa by Anna Giedryś and David Březina is a Latin, Gujarati and Kachchi script.",
     "specimenFamily": "rasaregular",
     "links": [
@@ -3292,6 +3729,14 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [
+      {
+        "tag": "wght",
+        "min": 300,
+        "max": 700,
+        "default": 400
+      }
+    ],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3302,6 +3747,9 @@
     "sourceSlug": "ruda",
     "name": "Ruda",
     "designers": ["Mariela Monsalve", "Angelina Sánchez"],
+    "category": "sans",
+    "scripts": ["Latin", "Cyrillic"],
+    "familyGroup": "ruda",
     "description": "Ruda by Mariela Monsalve and Angelina Sánchez is a sans serif typeface originally developed for a specific context of use, product labels. Designed by Mariela Monsalve and Angelina S‡nchez, Ruda features a very large x-height, low cap-height and open forms.",
     "specimenFamily": "rudaregular",
     "links": [
@@ -3330,6 +3778,14 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [
+      {
+        "tag": "wght",
+        "min": 400,
+        "max": 900,
+        "default": 400
+      }
+    ],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3340,6 +3796,9 @@
     "sourceSlug": "signika",
     "name": "Signika",
     "designers": ["Anna Giedryś"],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "signika",
     "description": "Signika by Anna Giedryś is a sans-serif with a gentle character, developed for wayfinding, signage, and other media where clarity of information is required.",
     "specimenFamily": "signikaregular",
     "links": [
@@ -3374,6 +3833,20 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [
+      {
+        "tag": "GRAD",
+        "min": -30,
+        "max": 0,
+        "default": 0
+      },
+      {
+        "tag": "wght",
+        "min": 300,
+        "max": 700,
+        "default": 400
+      }
+    ],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3384,6 +3857,9 @@
     "sourceSlug": "sniglet",
     "name": "Sniglet",
     "designers": ["Haley Fiege"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "sniglet",
     "description": "Sniglet by Haley Fiege is a rounded display face that’s great for headlines.",
     "specimenFamily": "snigletregular",
     "links": [
@@ -3406,6 +3882,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3416,6 +3893,9 @@
     "sourceSlug": "spinnaker",
     "name": "Spinnaker",
     "designers": ["Elena Albertoni"],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "spinnaker",
     "description": "Spinnaker by Elena Albertoni is based on French and UK lettering found on posters for travel by ship.",
     "specimenFamily": "spinnakerregular",
     "links": [
@@ -3432,6 +3912,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3442,6 +3923,9 @@
     "sourceSlug": "squatina",
     "name": "Squatina",
     "designers": ["Louise Sansoldi", "Anaelle Turc", "Julia Veljkovic"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "squatina",
     "description": "Squatina by Louise Sansoldi, Anaelle Turc, Julia Veljkovic is a revival made from an incomplete set of wooden characters from the wooden type collection of the design school ESAD in Valence, France. The name squatina means angelshark.",
     "specimenFamily": "squatina",
     "links": [
@@ -3462,6 +3946,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3472,6 +3957,9 @@
     "sourceSlug": "tauri",
     "name": "Tauri",
     "designers": ["Yvonne Schüttler"],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "tauri",
     "description": "Tauri by Yvonne Schüttler is a semi condensed sans typeface with a sense of restraint, clarity and rigor.",
     "specimenFamily": "tauriregular",
     "links": [
@@ -3488,6 +3976,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3498,6 +3987,9 @@
     "sourceSlug": "torrefarfan",
     "name": "TorreFarfan",
     "designers": ["Estefanía González Sánchez"],
+    "category": "serif",
+    "scripts": ["Latin"],
+    "familyGroup": "torrefarfan",
     "description": "TorreFarfan, por Estefanía González Sánchez, es una remasterización digital tipográfica, que tiene su origen en la ti­pografía barroca del siglo XVII empleada en la impresión del libro realizado con motivo de la canonización de San Fernando, escrito por Fernan­do de la Torre Farfán del que procede el nombre de la fuente, e impreso en Sevilla en 1671 por la Viuda de Nicolás Rodríguez de Ábrego. The revival brings to light the figure of an unrecognized female printer in Spain in the sixteenth Century, the Widow of Nicolás Rodríguez de Ábrego.",
     "specimenFamily": "torrefarfan",
     "links": [
@@ -3518,6 +4010,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3528,6 +4021,9 @@
     "sourceSlug": "trueno",
     "name": "Trueno",
     "designers": ["Julieta Ulanovsky"],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "trueno",
     "description": "Trueno by Julieta Ulanovsky is a fork of the font Montserrat.",
     "specimenFamily": "truenoregular",
     "links": [
@@ -3658,6 +4154,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3668,6 +4165,9 @@
     "sourceSlug": "tulpen",
     "name": "Tulpen One",
     "designers": ["Naima Ben Ayed"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "tulpen",
     "description": "Tulpen One by Naima Ben Ayed is a tall sans serif type, suitable for display uses in headlines and other large text.",
     "specimenFamily": "tulpen_oneregular",
     "links": [
@@ -3684,6 +4184,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3694,6 +4195,9 @@
     "sourceSlug": "typefesse",
     "name": "Typefesse",
     "designers": ["Océane Juvin"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "typefesse",
     "description": "Typefesse by Océane Juvin is a playful butt-shaped typeface in which the letters are rendered in such a way that the reading is done through the folds of the body. The design of Typefesse is motivated by the surprising combination of two vocabularies, that of the body and that of the alphabet.",
     "specimenFamily": "typefesse_claire-obscure",
     "links": [
@@ -3716,6 +4220,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3726,6 +4231,9 @@
     "sourceSlug": "vast-shadow",
     "name": "Vast Shadow",
     "designers": ["Nicole Fally"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "vast-shadow",
     "description": "Vast Shadow by Nicole Fally is a Victorian slab serif advertising type.",
     "specimenFamily": "vast_shadowregular",
     "links": [
@@ -3742,6 +4250,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3752,6 +4261,9 @@
     "sourceSlug": "voltaire",
     "name": "Voltaire",
     "designers": ["Yvonne Schüttler"],
+    "category": "sans",
+    "scripts": ["Latin"],
+    "familyGroup": "voltaire",
     "description": "Voltaire by Yvonne Schüttler was inspired by 20th century Swedish posters whose letters have similar forms.",
     "specimenFamily": "voltaireregular",
     "links": [
@@ -3768,6 +4280,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3778,6 +4291,9 @@
     "sourceSlug": "yaldevi",
     "name": "Yaldevi",
     "designers": ["Sol Matas", "Mooniak"],
+    "category": "sans",
+    "scripts": ["Latin", "Sinhala"],
+    "familyGroup": "yaldevi",
     "description": "Yaldevi by Sol Matas and Mooniak is a narrow font intended for titles and short texts in the web, with support for Sinhala, Tamil, and Latin. The name ‘Yaldevi’ is taken from the name of a major intercity train in Sri Lanka that run from Colombo to northern city Jaffna.",
     "specimenFamily": "yaldevi_jaffnaregular",
     "links": [
@@ -3860,6 +4376,14 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [
+      {
+        "tag": "wght",
+        "min": 200,
+        "max": 700,
+        "default": 400
+      }
+    ],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3870,6 +4394,9 @@
     "sourceSlug": "yatra-one",
     "name": "Yatra One",
     "designers": ["Catherine Leigh Schmidt"],
+    "category": "display",
+    "scripts": ["Latin", "Devanagari"],
+    "familyGroup": "yatra-one",
     "description": "Yatra One by Catherine Leigh Schmidt is a Devanagari and Latin libre font inspired by the hand-painted signage of the Mumbai local railway. This heavy weight high-contrast display face preserves the idiosyncratic character of brush-painted signage by featuring angular cuts and open knots. Notably, the Latin adopts a Devanagari brush angle. A Mumbai native, Yatra offers basic Marathi alternates.",
     "specimenFamily": "yatra_oneregular",
     "links": [
@@ -3886,6 +4413,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,
@@ -3896,6 +4424,9 @@
     "sourceSlug": "zarathustra",
     "name": "Zarathustra",
     "designers": ["Lorène Ceccon"],
+    "category": "display",
+    "scripts": ["Latin"],
+    "familyGroup": "zarathustra",
     "description": "Zarathustra by Lorène Ceccon is a revival from a typeface designed brussel painter Georges Lemmen at the beggining of the 20th century. It was specifically designed for the 1908 version of the Friedrich Nietzsche's book Thus Spoke Zarathustra, published by the Insel Verlag, based in Leipzig.",
     "specimenFamily": "zarathustraregular",
     "links": [
@@ -3912,6 +4443,7 @@
         "style": "normal"
       }
     ],
+    "variableAxes": [],
     "license": null,
     "status": "published",
     "assetsPending": false,

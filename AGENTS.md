@@ -26,7 +26,8 @@ Next.js 16 App Router (`output: 'export'`), Tailwind v4, driven by
 ## Rules
 
 - `src/data/fonts.json` and `src/styles/font-faces.css` are generated. Edit
-  `scripts/font-overrides.json` or the importer, then run `npm run data:import`.
+  `scripts/font-overrides.json`, `scripts/font-enrichment.json`, or the
+  importer, then run `npm run data:import`.
 - Keep the attribution verbatim: "Libre Fonts by Women is based on _Badass Libre
   Fonts by Womxn_ (2018), a collection by Loraine Furter." Never change "Womxn"
   in the source title.

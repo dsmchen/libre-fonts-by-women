@@ -15,6 +15,15 @@ const DATA_FILE = join(ROOT, 'src/data/fonts.json')
 const FONT_DIR = join(ROOT, 'public/fonts')
 const SKIP_ASSETS = process.argv.includes('--skip-assets')
 const EXPECTED_RECORDS = 101
+const CATEGORIES = new Set([
+  'serif',
+  'sans',
+  'display',
+  'script',
+  'slab',
+  'mono',
+])
+const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
 
 const errors = []
 const warn = (message) => console.warn(`  warning: ${message}`)
@@ -32,8 +41,7 @@ let faceCount = 0
 
 for (const font of data) {
   const label = font.id ?? '(missing id)'
-  if (!font.id || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(font.id))
-    fail(`${label}: invalid id`)
+  if (!font.id || !SLUG.test(font.id)) fail(`${label}: invalid id`)
   if (ids.has(font.id)) fail(`${label}: duplicate id`)
   ids.add(font.id)
 
@@ -43,6 +51,34 @@ for (const font of data) {
   if (!font.description?.trim()) fail(`${label}: empty description`)
   if (font.status !== 'published' && font.status !== 'placeholder')
     fail(`${label}: invalid status`)
+
+  if (!CATEGORIES.has(font.category))
+    fail(`${label}: invalid category ${font.category}`)
+  if (!Array.isArray(font.scripts) || font.scripts.length === 0) {
+    fail(`${label}: no scripts`)
+  } else {
+    if (new Set(font.scripts).size !== font.scripts.length)
+      fail(`${label}: duplicate scripts`)
+    for (const script of font.scripts) {
+      if (!/^[A-Z][A-Za-z]+$/.test(script))
+        fail(`${label}: invalid script ${script}`)
+    }
+  }
+  if (!font.familyGroup || !SLUG.test(font.familyGroup))
+    fail(`${label}: invalid familyGroup ${font.familyGroup}`)
+
+  if (!Array.isArray(font.variableAxes)) {
+    fail(`${label}: variableAxes must be an array`)
+  } else {
+    for (const axis of font.variableAxes) {
+      if (!/^[a-z]{4}$/i.test(axis.tag))
+        fail(`${label}: invalid axis tag ${axis.tag}`)
+      if (![axis.min, axis.max, axis.default].every(Number.isFinite))
+        fail(`${label}: invalid axis values for ${axis.tag}`)
+      else if (axis.min > axis.default || axis.default > axis.max)
+        fail(`${label}: axis ${axis.tag} default outside range`)
+    }
+  }
 
   for (const link of font.links ?? []) {
     try {
@@ -106,7 +142,18 @@ for (const font of data.filter((record) => record.assetsPending)) {
   warn(`${font.id}: assets pending`)
 }
 
-console.log(`Records: ${data.length}`)
+const familyGroups = new Set(data.map((font) => font.familyGroup))
+const categoryCounts = {}
+for (const font of data) {
+  categoryCounts[font.category] = (categoryCounts[font.category] ?? 0) + 1
+}
+
+console.log(`Records: ${data.length} (${familyGroups.size} families)`)
+console.log(
+  `Categories: ${Object.entries(categoryCounts)
+    .map(([category, count]) => `${category} ${count}`)
+    .join(', ')}`,
+)
 console.log(`Faces: ${faceCount} (${files.size} unique files)`)
 console.log(`Assets: ${SKIP_ASSETS ? 'not checked' : 'checked'}`)
 

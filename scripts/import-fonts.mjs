@@ -10,6 +10,7 @@
  *   npm run data:import          # metadata + generated @font-face CSS
  *   npm run data:import -- --refresh   # ignore the local .cache
  */
+import { execFileSync } from 'node:child_process'
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -20,6 +21,7 @@ const CACHE = join(ROOT, '.cache/fonts-import')
 const DATA_FILE = join(ROOT, 'src/data/fonts.json')
 const CSS_FILE = join(ROOT, 'src/styles/font-faces.css')
 const OVERRIDES_FILE = join(ROOT, 'scripts/font-overrides.json')
+const ENRICHMENT_FILE = join(ROOT, 'scripts/font-enrichment.json')
 
 const SITE = 'https://www.design-research.be/by-womxn/'
 const WAYBACK = 'https://web.archive.org/web/20260106162833id_/'
@@ -109,6 +111,62 @@ function familyStem(family) {
     }
   }
   return stem
+}
+
+const GOOGLE_CATEGORIES = {
+  Serif: 'serif',
+  'Sans Serif': 'sans',
+  Display: 'display',
+  Handwriting: 'script',
+  Monospace: 'mono',
+}
+
+const SUBSET_SCRIPTS = {
+  arabic: 'Arabic',
+  bengali: 'Bengali',
+  cyrillic: 'Cyrillic',
+  'cyrillic-ext': 'Cyrillic',
+  devanagari: 'Devanagari',
+  greek: 'Greek',
+  'greek-ext': 'Greek',
+  gujarati: 'Gujarati',
+  gurmukhi: 'Gurmukhi',
+  hebrew: 'Hebrew',
+  kannada: 'Kannada',
+  khmer: 'Khmer',
+  lao: 'Lao',
+  latin: 'Latin',
+  'latin-ext': 'Latin',
+  malayalam: 'Malayalam',
+  myanmar: 'Myanmar',
+  oriya: 'Odia',
+  sinhala: 'Sinhala',
+  tamil: 'Tamil',
+  telugu: 'Telugu',
+  thai: 'Thai',
+  tibetan: 'Tibetan',
+  vietnamese: 'Latin',
+}
+
+function scriptsFromSubsets(subsets = []) {
+  const scripts = new Set()
+  for (const subset of subsets) {
+    const script = SUBSET_SCRIPTS[subset]
+    if (script) scripts.add(script)
+  }
+  if (scripts.size === 0) scripts.add('Latin')
+  return [...scripts].sort((a, b) =>
+    a === 'Latin' ? -1 : b === 'Latin' ? 1 : a.localeCompare(b),
+  )
+}
+
+function axesFromGoogle(axes = []) {
+  return axes.map((axis) => ({
+    tag: axis.tag,
+    min: axis.min,
+    max: axis.max,
+    default: axis.defaultValue,
+  }))
 }
 
 function inferWeight(...values) {
@@ -319,12 +377,25 @@ function main() {
     fetchText(`${GITLAB_RAW}index.html`, 'gitlab-index.html'),
     fetchText(`${GITLAB_RAW}fonts/fonts.css`, 'gitlab-fonts.css'),
     fetchText(`${GITLAB_RAW}site-base.css`, 'gitlab-site-base.css'),
-  ]).then(([archiveHtml, archiveFontsCss, archiveBaseCss, gitlabHtml]) => {
+  ]).then(async (responses) => {
+    const [archiveHtml, archiveFontsCss, archiveBaseCss, gitlabHtml] = responses
+    const googleMetadataJson = await fetchText(
+      'https://fonts.google.com/metadata/fonts',
+      'google-fonts-metadata.json',
+    )
     const archive = parseEntries(archiveHtml)
     const gitlab = parseEntries(gitlabHtml)
     const overrides = existsSync(OVERRIDES_FILE)
       ? JSON.parse(readFileSync(OVERRIDES_FILE, 'utf8'))
       : {}
+    const enrichment = existsSync(ENRICHMENT_FILE)
+      ? JSON.parse(readFileSync(ENRICHMENT_FILE, 'utf8'))
+      : {}
+    const googleFamilies = new Map(
+      (JSON.parse(googleMetadataJson).familyMetadataList ?? []).map(
+        (family) => [family.family.toLowerCase(), family],
+      ),
+    )
     const skip = new Set(overrides.skipSlugs ?? [])
 
     // The archived page is newer; GitLab only fills entries it still has.
@@ -348,20 +419,31 @@ function main() {
       const id = idFromSlug(slug)
       const override = overridesById[id] ?? {}
       const credits = parseCredits(entry.description)
+      const name = override.name ?? credits.name
+      const google = googleFamilies.get(name.toLowerCase())
       const specimenFamily =
         override.specimenFamily ?? familyMap.get(slug) ?? null
 
       const record = {
         id,
         sourceSlug: slug,
-        name: override.name ?? credits.name,
+        name,
         project: override.project,
         designers: override.designers ?? credits.designers,
+        category:
+          enrichment.categories?.[id] ??
+          GOOGLE_CATEGORIES[google?.category] ??
+          null,
+        scripts:
+          enrichment.scripts?.[id] ?? scriptsFromSubsets(google?.subsets),
+        familyGroup: enrichment.familyGroups?.[id] ?? id,
         description: entry.description,
         stylesNote: override.stylesNote ?? archive.notes.get(slug),
         specimenFamily: specimenFamily ?? undefined,
         links: entry.links,
         faces: [],
+        variableAxes:
+          enrichment.variableAxes?.[id] ?? axesFromGoogle(google?.axes),
         license: override.license ?? null,
         status: override.status ?? 'published',
         assetsPending: override.assetsPending ?? false,
@@ -417,7 +499,18 @@ function main() {
     }
 
     // Report for curation.
-    console.log(`Entries: ${records.length}`)
+    const familyGroups = new Set(records.map((record) => record.familyGroup))
+    const categoryCounts = {}
+    for (const record of records) {
+      const category = record.category ?? '(missing)'
+      categoryCounts[category] = (categoryCounts[category] ?? 0) + 1
+    }
+    console.log(`Entries: ${records.length} (${familyGroups.size} families)`)
+    console.log(
+      `Categories: ${Object.entries(categoryCounts)
+        .map(([category, count]) => `${category} ${count}`)
+        .join(', ')}`,
+    )
     const noDesigners = records.filter(
       (record) => record.designers.length === 0,
     )
@@ -427,6 +520,10 @@ function main() {
     )
     console.log(
       `Without faces (${noFaces.length}): ${noFaces.map((r) => r.id).join(', ')}`,
+    )
+    const noCategory = records.filter((record) => !record.category)
+    console.log(
+      `Without category (${noCategory.length}): ${noCategory.map((r) => r.id).join(', ')}`,
     )
     console.log(
       `Unmatched @font-face families (${unmatchedFaces.length}): ${unmatchedFaces
@@ -449,6 +546,18 @@ function main() {
         )
         .join('\n\n')}\n`,
     )
+    try {
+      execFileSync(
+        'npx',
+        ['--no-install', 'prettier', '--write', DATA_FILE, CSS_FILE],
+        { cwd: ROOT, stdio: 'ignore' },
+      )
+    } catch {
+      console.warn(
+        'Prettier unavailable; generated files were left unformatted.',
+      )
+    }
+
     console.log(`Wrote ${DATA_FILE}`)
     console.log(`Wrote ${CSS_FILE}`)
   })

@@ -2,6 +2,18 @@ export type FontFaceStyle = 'normal' | 'italic'
 
 export type FontLinkKind = 'download' | 'info'
 
+export type FontCategory =
+  'serif' | 'sans' | 'display' | 'script' | 'slab' | 'mono'
+
+export type FontAxis = {
+  /** OpenType axis tag, e.g. "wght". */
+  tag: string
+  min: number
+  max: number
+  /** Default value declared by the font. */
+  default: number
+}
+
 export type FontLicense = {
   /** SPDX identifier when known, e.g. "OFL-1.1". */
   id: string
@@ -32,6 +44,11 @@ export type FontRecord = {
   /** Shared project for split entries such as Degheest. */
   project?: string
   designers: string[]
+  category: FontCategory
+  /** Writing systems supported by the family, e.g. ["Latin", "Devanagari"]. */
+  scripts: string[]
+  /** Groups records that belong to one family, e.g. the six Degheest entries. */
+  familyGroup: string
   /** Verbatim description from the source, whitespace-normalised. */
   description: string
   /** Style/weight note shown separately by the original site. */
@@ -40,6 +57,7 @@ export type FontRecord = {
   specimenFamily?: string
   links: FontLink[]
   faces: FontFace[]
+  variableAxes: FontAxis[]
   license: FontLicense | null
   status: 'published' | 'placeholder'
   /** True when the font file could not be sourced locally yet. */

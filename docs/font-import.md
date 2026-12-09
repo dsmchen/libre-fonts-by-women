@@ -6,10 +6,11 @@ by this project.
 
 ## Sources
 
-| Source                                                                                                                 | Role                                                           |
-| ---------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
-| [GitLab `lfurter/by-womxn`](https://gitlab.com/lfurter/by-womxn)                                                       | Text and font files from the last repository commit (2023)     |
-| [Wayback snapshot 20260106162833](https://web.archive.org/web/20260106162833/https://www.design-research.be/by-womxn/) | Newer entries added after 2023, plus files missing from GitLab |
+| Source                                                                                                                 | Role                                                                            |
+| ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| [GitLab `lfurter/by-womxn`](https://gitlab.com/lfurter/by-womxn)                                                       | Text and font files from the last repository commit (2023)                      |
+| [Wayback snapshot 20260106162833](https://web.archive.org/web/20260106162833/https://www.design-research.be/by-womxn/) | Newer entries added after 2023, plus files missing from GitLab                  |
+| [Google Fonts metadata](https://fonts.google.com/metadata/fonts)                                                       | Categories, writing systems and variable axes for families also on Google Fonts |
 
 The live site is protected by an Anubis bot challenge, so the importer reads the
 archived page and the public repository instead. The snapshot is newer than the
@@ -38,10 +39,30 @@ resumed; existing valid files are skipped. Use `--force` to refetch.
   when the source provides no woff2).
 - `scripts/font-overrides.json` — manual corrections for names, designers,
   shared projects, specimen families and face matching.
+- `scripts/font-enrichment.json` — manual categories, scripts and family groups
+  for entries Google Fonts does not cover.
 
 The dataset keeps the original description verbatim. `name` and `designers` are
 parsed from that text and reviewed against `font-overrides.json`; overrides win.
 `stylesNote` contains the site's separate weight/style note.
+
+### Enrichment
+
+Each record also carries fields used for filtering and grouping:
+
+- `category` — `serif`, `sans`, `display`, `script`, `slab` or `mono`. Google's
+  category is mapped automatically; independent and non-Google families are set
+  in `scripts/font-enrichment.json`, along with slab/script refinements.
+- `scripts` — writing systems derived from Google subsets (`latin` → Latin,
+  `devanagari` → Devanagari, …), with manual overrides when a font is absent
+  from Google.
+- `familyGroup` — defaults to the record id; split entries share a group
+  (Compagnon, Degheest, Authentic Sans, Movement, Almendra, Oleo Script), so
+  the dataset currently represents 101 entries and 91 families.
+- `variableAxes` — OpenType axes (`tag`, `min`, `max`, `default`) from Google
+  metadata, e.g. `wght`, `opsz`, `SOFT`, `WONK`.
+
+Licenses are still `null`; they need a separate review pass.
 
 ### Records with special handling
 
