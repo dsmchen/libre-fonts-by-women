@@ -1,32 +1,28 @@
-# React + TypeScript + Vite
+# Libre Fonts by Women
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A catalogue of libre fonts by women designers, built with Next.js (App Router,
+static export) and Tailwind CSS. It is based on
+[_Badass Libre Fonts by Womxn_](https://www.design-research.be/by-womxn/) (2018),
+a collection by Loraine Furter.
 
-Currently, two official plugins are available:
+## Commands
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```sh
+npm install
+npm run dev              # local development
+npm run build            # static export to out/
+npm run preview          # serve the exported site
+npm run lint
+npm run format:check
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+npm run data:import      # rebuild src/data/fonts.json + font-faces.css
+npm run data:download    # fetch font files into public/fonts
+npm run data:validate    # check the dataset and vendored files
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+`npm run build` writes a fully static site to `out/`, including a pre-rendered
+page for every font. Set `NEXT_PUBLIC_SITE_URL` for absolute canonical URLs and
+the generated `sitemap.xml` / `robots.txt`.
+
+See [`docs/font-import.md`](docs/font-import.md) for how the catalogue is
+imported and [`src/data/ATTRIBUTION.md`](src/data/ATTRIBUTION.md) for credits.
