@@ -5,13 +5,17 @@ static export) and Tailwind CSS. It is based on
 [_Badass Libre Fonts by Womxn_](https://www.design-research.be/by-womxn/) (2018),
 a collection by Loraine Furter.
 
+## Requirements
+
+Node.js 20.9+ (required by Next.js 16).
+
 ## Commands
 
 ```sh
 npm install
 npm run dev              # local development
 npm run build            # static export to out/
-npm run preview          # serve the exported site
+npm run preview          # serve out/ (npx serve, downloaded on demand)
 npm run lint
 npm run format:check
 
@@ -20,9 +24,18 @@ npm run data:download    # fetch font files into public/fonts
 npm run data:validate    # check the dataset and vendored files
 ```
 
-`npm run build` writes a fully static site to `out/`, including a pre-rendered
-page for every font. Set `NEXT_PUBLIC_SITE_URL` for absolute canonical URLs and
-the generated `sitemap.xml` / `robots.txt`.
+Set `NEXT_PUBLIC_SITE_URL` at build time so canonical URLs and the generated
+`sitemap.xml` / `robots.txt` use the production domain.
+
+## Structure
+
+- `app/` — routes: `/`, `/fonts/[id]/`, `/about/`
+- `src/data/fonts.json` — generated catalogue (101 records)
+- `src/styles/font-faces.css` — generated `@font-face` manifest
+- `public/fonts/` — vendored font files and license notes
+- `scripts/` — import, download, validation, and sitemap generation
+
+## Documentation
 
 See [`docs/font-import.md`](docs/font-import.md) for how the catalogue is
 imported and [`src/data/ATTRIBUTION.md`](src/data/ATTRIBUTION.md) for credits.
