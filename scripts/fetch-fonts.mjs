@@ -2,13 +2,16 @@
 /**
  * Fetch the .woff2/.woff/.otf files referenced by src/data/fonts.json.
  *
- * GitLab is the preferred source; files added after the repository's last
- * commit (2023) fall back to the Wayback Machine snapshot of the live site.
+ * The Wayback snapshot is the primary source because it contains the newer
+ * entries; GitLab fills anything the archive lacks. curl is used instead of
+ * fetch so downloads can force IPv6 (the archive throttles busy IPv4 ranges)
+ * and retry on 429/5xx.
  *
  * Usage:
  *   npm run data:download           # resume: skips valid existing files
  *   npm run data:download -- --force
  */
+import { execFile } from 'node:child_process'
 import {
   existsSync,
   mkdirSync,
@@ -18,15 +21,19 @@ import {
 } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { promisify } from 'node:util'
+
+const run = promisify(execFile)
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const DATA_FILE = join(ROOT, 'src/data/fonts.json')
 const FONT_DIR = join(ROOT, 'public/fonts')
 const CACHE = join(ROOT, '.cache/fonts-import')
 const CDX_CACHE = join(CACHE, 'cdx')
+const TMP_DIR = join(CACHE, 'tmp')
 const GITLAB_RAW = 'https://gitlab.com/lfurter/by-womxn/-/raw/master/fonts/'
 const LIVE = 'https://www.design-research.be/by-womxn/fonts/'
-const USER_AGENT = 'libre-fonts-by-women-data-import/1.0'
+const WAYBACK_TS = '20230513143705'
 
 const FORCE = process.argv.includes('--force')
 const CONCURRENCY = 3
@@ -40,18 +47,19 @@ const files = [
   ),
 ].sort()
 
-function isFontFile(path) {
-  if (!existsSync(path)) return false
-  const buffer = readFileSync(path)
+const MAGIC = ['wOF2', 'wOFF', 'OTTO', 'true']
+
+function isFontBuffer(buffer) {
   if (buffer.length < 4) return false
   const magic = buffer.subarray(0, 4).toString('latin1')
   return (
-    magic === 'wOF2' ||
-    magic === 'wOFF' ||
-    magic === 'OTTO' ||
-    magic === 'true' ||
-    magic === '\u0000\u0001\u0000\u0000'
+    MAGIC.includes(magic) ||
+    buffer.subarray(0, 4).equals(Buffer.from([0, 1, 0, 0]))
   )
+}
+
+function isFontFile(path) {
+  return existsSync(path) && isFontBuffer(readFileSync(path))
 }
 
 function writeFont(file, buffer) {
@@ -64,69 +72,113 @@ async function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms))
 }
 
-async function fetchBinary(url, attempts = 3) {
-  for (let attempt = 1; attempt <= attempts; attempt += 1) {
-    try {
-      const response = await fetch(url, {
-        headers: { 'user-agent': USER_AGENT },
-        redirect: 'follow',
-      })
-      if (response.status === 404) return null
-      if (!response.ok) throw new Error(`${response.status}`)
-      const buffer = Buffer.from(await response.arrayBuffer())
-      const magic = buffer.subarray(0, 4).toString('latin1')
-      if (
-        !['wOF2', 'wOFF', 'OTTO', 'true', '\u0000\u0001\u0000\u0000'].includes(
-          magic,
-        )
-      ) {
-        throw new Error(`unexpected content (${buffer.length} bytes)`)
+async function curlBuffer(url, cacheFile) {
+  mkdirSync(TMP_DIR, { recursive: true })
+  const tmp = join(
+    TMP_DIR,
+    `${process.pid}-${Math.random().toString(36).slice(2)}.bin`,
+  )
+  const args = [
+    '-6',
+    '-sL',
+    '--compressed',
+    '--retry',
+    '5',
+    '--retry-delay',
+    '3',
+    '--retry-all-errors',
+    '--max-time',
+    '120',
+    '-o',
+    tmp,
+    '-w',
+    '%{http_code}',
+    url,
+  ]
+  try {
+    const { stdout } = await run('curl', args, { maxBuffer: 1024 * 1024 })
+    const status = Number(stdout.trim())
+    if (status !== 200 || !existsSync(tmp)) return null
+    const buffer = readFileSync(tmp)
+    if (!isFontBuffer(buffer)) return null
+    if (cacheFile) {
+      mkdirSync(dirname(cacheFile), { recursive: true })
+      writeFileSync(cacheFile, buffer)
+    }
+    return buffer
+  } finally {
+    if (existsSync(tmp)) {
+      try {
+        await run('rm', ['-f', tmp])
+      } catch {
+        // ignore cleanup failures
       }
-      return buffer
-    } catch (error) {
-      if (attempt === attempts) throw error
-      await sleep(500 * attempt)
     }
   }
-  return null
 }
 
 async function waybackTimestamp(file) {
   mkdirSync(CDX_CACHE, { recursive: true })
-  const cacheName = file.replace(/[^a-z0-9.-]+/gi, '_')
-  const cacheFile = join(CDX_CACHE, `${cacheName}.json`)
+  const cacheFile = join(
+    CDX_CACHE,
+    `${file.replace(/[^a-z0-9.-]+/gi, '_')}.json`,
+  )
   if (!FORCE && existsSync(cacheFile)) {
     return JSON.parse(readFileSync(cacheFile, 'utf8'))
   }
   const target = `design-research.be/by-womxn/fonts/${file}`
   const url = `https://web.archive.org/cdx/search/cdx?url=${encodeURIComponent(target)}&output=json&filter=statuscode:200&fl=timestamp&limit=-1`
-  const response = await fetch(url, { headers: { 'user-agent': USER_AGENT } })
-  if (!response.ok) throw new Error(`CDX ${response.status}`)
-  const rows = await response.json().catch(() => [])
-  const timestamps = rows.slice(1).map((row) => row[0])
-  const latest = timestamps.sort().at(-1) ?? null
-  writeFileSync(cacheFile, JSON.stringify(latest))
-  return latest
+  const { stdout } = await run('curl', [
+    '-6',
+    '-sL',
+    '--compressed',
+    '--retry',
+    '5',
+    '--retry-delay',
+    '3',
+    '-w',
+    '\n%{http_code}',
+    url,
+  ])
+  const [body, status] = stdout.split(/\n(?=\d{3}$)/)
+  if (status?.trim() !== '200') return null
+  const rows = JSON.parse(body)
+  const latest = rows
+    .slice(1)
+    .map((row) => row[0])
+    .sort()
+    .at(-1)
+  writeFileSync(cacheFile, JSON.stringify(latest ?? null))
+  return latest ?? null
 }
 
 async function download(file) {
   const target = join(FONT_DIR, file)
   if (!FORCE && isFontFile(target)) return { file, source: 'cached' }
 
-  const fromGitLab = await fetchBinary(GITLAB_RAW + file).catch(() => null)
-  if (fromGitLab) {
-    writeFont(file, fromGitLab)
-    return { file, source: 'gitlab' }
+  const direct = await curlBuffer(
+    `https://web.archive.org/web/${WAYBACK_TS}id_/${LIVE}${file}`,
+  ).catch(() => null)
+  if (direct) {
+    writeFont(file, direct)
+    return { file, source: `wayback@${WAYBACK_TS}` }
   }
 
   const timestamp = await waybackTimestamp(file)
   if (timestamp) {
-    const url = `https://web.archive.org/web/${timestamp}id_/${LIVE}${file}`
-    const fromArchive = await fetchBinary(url).catch(() => null)
+    const fromArchive = await curlBuffer(
+      `https://web.archive.org/web/${timestamp}id_/${LIVE}${file}`,
+    ).catch(() => null)
     if (fromArchive) {
       writeFont(file, fromArchive)
       return { file, source: `wayback@${timestamp}` }
     }
+  }
+
+  const fromGitLab = await curlBuffer(GITLAB_RAW + file).catch(() => null)
+  if (fromGitLab) {
+    writeFont(file, fromGitLab)
+    return { file, source: 'gitlab' }
   }
 
   return { file, source: 'missing' }
@@ -155,7 +207,7 @@ async function main() {
           `[${results.length}/${files.length}] ERROR ${file}: ${error.message}`,
         )
       }
-      await sleep(150)
+      await sleep(200)
     }
   }
 
