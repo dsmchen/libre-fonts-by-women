@@ -15,3 +15,36 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## Project
+
+Libre Fonts by Women — a static catalogue of 101 libre font families by women
+designers. A re-edition of _Badass Libre Fonts by Womxn_ (2018) by Loraine Furter.
+Next.js 16 App Router (`output: 'export'`), Tailwind v4, driven by
+`src/data/fonts.json`.
+
+## Rules
+
+- `src/data/fonts.json` and `src/styles/font-faces.css` are generated. Edit
+  `scripts/font-overrides.json` or the importer, then run `npm run data:import`.
+- Keep the attribution verbatim: "Libre Fonts by Women is based on _Badass Libre
+  Fonts by Womxn_ (2018), a collection by Loraine Furter." Never change "Womxn"
+  in the source title.
+- Fonts in `public/fonts/` keep their upstream licenses; do not relicense or
+  reorganise them. Do not run `npm run data:download` unless needed — it hits
+  rate-limited archives.
+- Static export only: no route handlers, server actions, ISR, or force-dynamic.
+  Dynamic routes need `generateStaticParams`; keep `trailingSlash: true`.
+- 290 `@font-face` rules exist but load only when used. Lazy-load index
+  specimens and apply `font.specimenFamily` for specimens.
+- Expected data: 101 records; `literata` is `assetsPending`; Infini and empty
+  placeholders are excluded. Sitemap/robots are generated and gitignored; set
+  `NEXT_PUBLIC_SITE_URL`.
+- Use conventional commits. Never commit `out/`, `.next/`, `.cache/`, or the
+  generated sitemap files.
+
+Verify before committing:
+
+```sh
+npm run lint && npm run format:check && npm run data:validate && npm run build
+```
