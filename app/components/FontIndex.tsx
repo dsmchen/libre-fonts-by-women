@@ -3,8 +3,13 @@
 import { useEffect, useMemo, useState } from 'react'
 import { FontFilters } from './FontFilters'
 import { FontRow } from './FontRow'
-import { SORTS, compareFonts, getScriptOptions, searchText } from './font-index'
-import type { FontIndexEntry, SortKey } from './font-index'
+import {
+  SORTS,
+  compareFonts,
+  getScriptOptions,
+  searchText,
+} from '../lib/font-index'
+import type { FontIndexEntry, SortKey } from '../lib/font-index'
 
 export function FontIndex({ fonts }: { fonts: FontIndexEntry[] }) {
   const [query, setQuery] = useState('')

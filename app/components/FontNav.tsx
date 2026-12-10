@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { useEffect } from 'react'
-import { isTypingTarget } from './keyboard'
+import { isTypingTarget } from '../lib/keyboard'
 
 export type NavFont = {
   id: string

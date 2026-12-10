@@ -3,8 +3,8 @@
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
 import type { ReactNode } from 'react'
-import { INDEX_URL_KEY } from './font-index'
-import type { FontIndexEntry } from './font-index'
+import { INDEX_URL_KEY } from '../lib/font-index'
+import type { FontIndexEntry } from '../lib/font-index'
 
 function rememberIndexUrl() {
   try {
