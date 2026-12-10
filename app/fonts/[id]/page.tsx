@@ -40,15 +40,15 @@ export default async function FontPage({ params }: FontPageProps) {
   if (!font) notFound()
 
   return (
-    <main className="mx-auto max-w-3xl px-6 py-16">
+    <main id="main" className="mx-auto max-w-3xl px-6 py-16 sm:py-24">
       <Link
-        className="text-sm text-stone-500 underline-offset-4 hover:underline"
+        className="text-sm text-muted underline decoration-rule underline-offset-4 hover:text-accent hover:decoration-accent"
         href="/"
       >
         ← All fonts
       </Link>
 
-      <header className="mt-8 border-b border-stone-200 pb-8">
+      <header className="mt-8 border-b border-rule pb-8">
         <h1
           className="text-5xl leading-none tracking-tight"
           style={
@@ -59,9 +59,13 @@ export default async function FontPage({ params }: FontPageProps) {
         >
           {font.name}
         </h1>
-        <p className="mt-4 text-stone-600">{font.designers.join(', ')}</p>
+        <p className="mt-4 text-muted">{font.designers.join(', ')}</p>
+        <p className="mt-2 text-[0.7rem] uppercase tracking-[0.18em] text-muted">
+          <span className="capitalize">{font.category}</span> ·{' '}
+          {font.scripts.join(', ')}
+        </p>
         {font.stylesNote ? (
-          <p className="mt-1 text-sm text-stone-500">{font.stylesNote}</p>
+          <p className="mt-1 text-sm text-muted">{font.stylesNote}</p>
         ) : null}
       </header>
 
@@ -70,15 +74,15 @@ export default async function FontPage({ params }: FontPageProps) {
       </section>
 
       {font.faces.length > 0 ? (
-        <section className="border-t border-stone-200 py-8">
-          <h2 className="text-xs font-semibold uppercase tracking-widest text-stone-500">
+        <section className="border-t border-rule py-8">
+          <h2 className="text-xs font-semibold uppercase tracking-widest text-muted">
             Styles
           </h2>
           <ul className="mt-4 grid gap-3 sm:grid-cols-2">
             {font.faces.map((face) => (
               <li
                 key={face.file}
-                className="rounded border border-stone-200 px-4 py-3 text-xl"
+                className="border border-rule px-4 py-3 text-xl"
                 style={{
                   fontFamily: `'${face.family}'`,
                   fontWeight: face.weight,
@@ -86,7 +90,7 @@ export default async function FontPage({ params }: FontPageProps) {
                 }}
               >
                 Aa
-                <span className="ml-3 align-middle text-xs tracking-normal text-stone-500">
+                <span className="ml-3 align-middle text-xs tracking-normal text-muted">
                   {face.weight} {face.style}
                 </span>
               </li>
@@ -96,14 +100,17 @@ export default async function FontPage({ params }: FontPageProps) {
       ) : null}
 
       {font.links.length > 0 ? (
-        <section className="border-t border-stone-200 py-8">
-          <h2 className="text-xs font-semibold uppercase tracking-widest text-stone-500">
+        <section className="border-t border-rule py-8">
+          <h2 className="text-xs font-semibold uppercase tracking-widest text-muted">
             Links
           </h2>
           <ul className="mt-4 space-y-2 text-sm">
             {font.links.map((link) => (
               <li key={link.url}>
-                <a className="underline underline-offset-4" href={link.url}>
+                <a
+                  className="underline decoration-rule underline-offset-4 hover:text-accent hover:decoration-accent"
+                  href={link.url}
+                >
                   {link.kind === 'download'
                     ? 'Download / source'
                     : 'More information'}
@@ -115,8 +122,8 @@ export default async function FontPage({ params }: FontPageProps) {
       ) : null}
 
       {font.license ? (
-        <section className="border-t border-stone-200 py-8 text-sm">
-          <h2 className="text-xs font-semibold uppercase tracking-widest text-stone-500">
+        <section className="border-t border-rule py-8 text-sm">
+          <h2 className="text-xs font-semibold uppercase tracking-widest text-muted">
             License
           </h2>
           <p className="mt-4">{font.license.name}</p>
@@ -124,7 +131,7 @@ export default async function FontPage({ params }: FontPageProps) {
       ) : null}
 
       {font.assetsPending ? (
-        <p className="border-t border-stone-200 py-8 text-sm text-stone-500">
+        <p className="border-t border-rule py-8 text-sm text-muted">
           This family is loaded from an external source; no local font file is
           vendored yet.
         </p>

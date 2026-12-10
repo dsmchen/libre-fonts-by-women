@@ -1,2 +1,32 @@
 @import 'tailwindcss';
 @import '../src/styles/font-faces.css';
+
+@theme {
+  --color-paper: #f6f2ea;
+  --color-ink: #151412;
+  --color-accent: #c8451f;
+  --color-muted: #6e655a;
+  --color-rule: #d9d1c3;
+  --font-ui: 'inclusive-sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  body {
+    font-family: var(--font-ui);
+  }
+
+  ::selection {
+    background-color: var(--color-accent);
+    color: var(--color-paper);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}

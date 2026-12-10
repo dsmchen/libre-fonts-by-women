@@ -1,5 +1,7 @@
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
+import { SiteFooter } from './components/SiteFooter'
+import { SiteHeader } from './components/SiteHeader'
 import './globals.css'
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'
@@ -17,20 +19,16 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en">
-      <body className="min-h-svh bg-stone-50 text-stone-900 antialiased">
+      <body className="min-h-svh bg-paper font-ui text-ink antialiased">
+        <a
+          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-ink focus:px-4 focus:py-2 focus:text-paper"
+          href="#main"
+        >
+          Skip to content
+        </a>
+        <SiteHeader />
         {children}
-        <footer className="border-t border-stone-200 px-6 py-8 text-sm text-stone-600">
-          <p className="mx-auto max-w-3xl">
-            Libre Fonts by Women is based on{' '}
-            <a
-              className="underline underline-offset-4 hover:text-stone-900"
-              href="https://www.design-research.be/by-womxn/"
-            >
-              <em>Badass Libre Fonts by Womxn</em>
-            </a>{' '}
-            (2018), a collection by Loraine Furter.
-          </p>
-        </footer>
+        <SiteFooter />
       </body>
     </html>
   )

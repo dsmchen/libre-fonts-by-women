@@ -37,7 +37,7 @@ const urls = [
   ...fonts
     .filter((font) => font.status === 'published')
     .map((font) => ({ loc: `${SITE_URL}/fonts/${font.id}/`, priority: '0.8' })),
-  { loc: `${SITE_URL}/about/`, priority: '0.4' },
+  { loc: `${SITE_URL}/credits/`, priority: '0.4' },
 ]
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
