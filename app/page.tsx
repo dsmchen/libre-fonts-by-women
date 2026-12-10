@@ -20,7 +20,7 @@ const entries: FontIndexEntry[] = fonts.map((font) => ({
 export default function HomePage() {
   return (
     <main id="main" className="mx-auto max-w-5xl px-6">
-      <section className="border-b border-rule py-16 sm:py-24">
+      <section className="py-16 sm:py-24">
         <h1 className="max-w-3xl text-4xl leading-[1.05] tracking-tight sm:text-6xl">
           Libre fonts by women designers.
         </h1>

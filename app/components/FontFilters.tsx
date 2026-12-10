@@ -40,7 +40,7 @@ export function FontFilters({
     <div className="sticky top-0 z-10 -mx-6 border-b border-rule bg-paper px-6 py-4">
       <div className="flex flex-col gap-4">
         <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
-          <label className="flex min-w-0 flex-1 items-center gap-2 border-b border-rule pb-2 focus-within:border-ink">
+          <label className="flex min-w-0 flex-1 items-center gap-2 border border-rule bg-paper px-3 py-2 transition-colors focus-within:border-ink has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-accent">
             <span className="sr-only">Search fonts</span>
             <svg
               aria-hidden="true"

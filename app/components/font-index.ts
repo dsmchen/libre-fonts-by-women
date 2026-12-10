@@ -19,6 +19,9 @@ export const SORTS = {
 
 export type SortKey = keyof typeof SORTS
 
+/** Session key remembering the last index URL so detail pages can return to it. */
+export const INDEX_URL_KEY = 'lfbw:font-index-url'
+
 export function searchText(font: FontIndexEntry) {
   return [
     font.name,
