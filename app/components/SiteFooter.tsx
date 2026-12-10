@@ -1,5 +1,3 @@
-import Link from 'next/link'
-
 export function SiteFooter() {
   return (
     <footer className="mt-24 border-t border-rule">
