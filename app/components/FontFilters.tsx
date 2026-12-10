@@ -1,7 +1,9 @@
 'use client'
 
+import { useEffect, useRef, useState } from 'react'
 import { CATEGORIES, SORTS } from './font-index'
 import type { SortKey } from './font-index'
+import { isTypingTarget } from './keyboard'
 
 const PILL =
   'border border-rule px-2.5 py-1 text-[0.65rem] uppercase tracking-[0.14em] text-muted transition-colors hover:border-ink hover:text-ink aria-pressed:border-ink aria-pressed:bg-ink aria-pressed:text-paper'
@@ -36,6 +38,45 @@ export function FontFilters({
   onScriptChange,
   onSortChange,
 }: FontFiltersProps) {
+  const searchRef = useRef<HTMLInputElement>(null)
+  const [isMac, setIsMac] = useState<boolean | null>(null)
+
+  useEffect(() => {
+    // oxlint-disable-next-line react/set-state-in-effect -- detect platform after mount
+    setIsMac(/mac/i.test(navigator.platform))
+  }, [])
+
+  useEffect(() => {
+    function onKeyDown(event: KeyboardEvent) {
+      if (event.altKey || event.repeat) return
+
+      if (
+        event.key.toLowerCase() === 'k' &&
+        (event.metaKey || event.ctrlKey) &&
+        !event.shiftKey
+      ) {
+        event.preventDefault()
+        searchRef.current?.focus()
+        searchRef.current?.select()
+        return
+      }
+
+      if (
+        event.key === '/' &&
+        !event.metaKey &&
+        !event.ctrlKey &&
+        !event.altKey &&
+        !isTypingTarget(event.target)
+      ) {
+        event.preventDefault()
+        searchRef.current?.focus()
+      }
+    }
+
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  }, [])
+
   return (
     <div className="sticky top-0 z-10 -mx-6 border-b border-rule bg-paper px-6 py-4">
       <div className="flex flex-col gap-4">
@@ -55,12 +96,31 @@ export function FontFilters({
               <path d="m16 16 4 4" />
             </svg>
             <input
-              className="w-full min-w-0 bg-transparent text-sm placeholder:text-muted focus:outline-none min-[400px]:text-base sm:text-lg"
+              aria-keyshortcuts="Meta+K Control+K / Escape"
+              className="min-w-0 flex-1 bg-transparent text-sm placeholder:text-muted focus:outline-none min-[400px]:text-base lg:text-lg"
               onChange={(event) => onQueryChange(event.target.value)}
+              onKeyDown={(event) => {
+                if (event.key !== 'Escape') return
+                event.preventDefault()
+                if (query) {
+                  onQueryChange('')
+                } else {
+                  event.currentTarget.blur()
+                }
+              }}
               placeholder="Search name, designer or description…"
+              ref={searchRef}
               type="search"
               value={query}
             />
+            {isMac === null ? null : (
+              <kbd
+                aria-hidden="true"
+                className="hidden shrink-0 border border-rule px-1.5 py-0.5 text-[0.6rem] uppercase tracking-[0.14em] text-muted sm:inline-block"
+              >
+                {isMac ? '⌘K' : 'Ctrl K'}
+              </kbd>
+            )}
           </label>
 
           <div className="flex flex-wrap items-center gap-2">

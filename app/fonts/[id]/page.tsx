@@ -1,10 +1,10 @@
 import type { Metadata } from 'next'
-import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import type { ReactNode } from 'react'
 import fontData from '../../../src/data/fonts.json'
 import type { FontLink, FontRecord } from '../../../src/types/font'
 import { BackToIndex } from '../../components/BackToIndex'
+import { FontNav } from '../../components/FontNav'
 import { FontSpecimen } from '../../components/FontSpecimen'
 
 const fonts = fontData as unknown as FontRecord[]
@@ -249,17 +249,26 @@ export default async function FontPage({ params }: FontPageProps) {
       </section>
 
       {previous || next ? (
-        <nav
-          aria-label="Font navigation"
-          className="grid gap-4 border-t border-rule pt-8 sm:grid-cols-2"
-        >
-          {previous ? (
-            <NavLink direction="Previous" font={previous} />
-          ) : (
-            <span aria-hidden="true" />
-          )}
-          {next ? <NavLink align="right" direction="Next" font={next} /> : null}
-        </nav>
+        <FontNav
+          next={
+            next
+              ? {
+                  id: next.id,
+                  name: next.name,
+                  specimenFamily: next.specimenFamily,
+                }
+              : undefined
+          }
+          previous={
+            previous
+              ? {
+                  id: previous.id,
+                  name: previous.name,
+                  specimenFamily: previous.specimenFamily,
+                }
+              : undefined
+          }
+        />
       ) : null}
     </main>
   )
@@ -273,38 +282,5 @@ function Meta({ label, children }: { label: string; children: ReactNode }) {
       </dt>
       <dd className="mt-1">{children}</dd>
     </div>
-  )
-}
-
-function NavLink({
-  direction,
-  font,
-  align,
-}: {
-  direction: string
-  font: FontRecord
-  align?: 'right'
-}) {
-  return (
-    <Link
-      className={`group block border border-rule px-4 py-4 transition-colors hover:border-ink ${
-        align === 'right' ? 'sm:text-right' : ''
-      }`}
-      href={`/fonts/${font.id}/`}
-    >
-      <span className="text-[0.65rem] uppercase tracking-[0.14em] text-muted">
-        {direction}
-      </span>
-      <span
-        className="mt-2 block wrap-break-word text-2xl leading-tight transition-colors group-hover:text-accent"
-        style={
-          font.specimenFamily
-            ? { fontFamily: `'${font.specimenFamily}'` }
-            : undefined
-        }
-      >
-        {font.name}
-      </span>
-    </Link>
   )
 }
