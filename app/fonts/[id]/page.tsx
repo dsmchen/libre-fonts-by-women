@@ -2,27 +2,15 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import type { ReactNode } from 'react'
 import fontData from '../../../src/data/fonts.json'
-import type { FontLink, FontRecord } from '../../../src/types/font'
+import type { FontRecord } from '../../../src/types/font'
 import { BackToIndex } from '../../components/BackToIndex'
 import { FontNav } from '../../components/FontNav'
+import type { NavFont } from '../../components/FontNav'
 import { FontSpecimen } from '../../components/FontSpecimen'
+import { linkLabel, truncate } from '../../lib/font-links'
 
 const fonts = fontData as unknown as FontRecord[]
 const fontsByName = [...fonts].sort((a, b) => a.name.localeCompare(b.name))
-
-const HOST_LABELS: Record<string, string> = {
-  'fonts.google.com': 'Google Fonts',
-  'velvetyne.fr': 'Velvetyne',
-  'github.com': 'GitHub',
-  'gitlab.com': 'GitLab',
-  'behance.net': 'Behance',
-  'fontsquirrel.com': 'Font Squirrel',
-  'theleagueofmoveabletype.com': 'The League of Moveable Type',
-  'design-research.be': 'Design Research',
-  'dropbox.com': 'Dropbox',
-  'fontlibrary.org': 'Font Library',
-  'esad-gv.fr': 'ÉSAD·GV',
-}
 
 export const dynamicParams = false
 
@@ -38,33 +26,13 @@ function getFont(id: string) {
   return fonts.find((font) => font.id === id)
 }
 
-function hostLabel(url: string) {
-  try {
-    const host = new URL(url).hostname.replace(/^www\./, '')
-    return HOST_LABELS[host] ?? host
-  } catch {
-    return 'Link'
+function toNavFont(font?: FontRecord): NavFont | undefined {
+  if (!font) return undefined
+  return {
+    id: font.id,
+    name: font.name,
+    specimenFamily: font.specimenFamily,
   }
-}
-
-function linkLabel(link: FontLink, links: FontLink[]) {
-  const label = hostLabel(link.url)
-  const duplicated = links.some(
-    (item) => item.url !== link.url && hostLabel(item.url) === label,
-  )
-
-  if (!duplicated) return label
-  return link.kind === 'download'
-    ? `Download from ${label}`
-    : `More on ${label}`
-}
-
-function truncate(text: string, max = 158) {
-  if (text.length <= max) return text
-  const slice = text.slice(0, max)
-  const lastSpace = slice.lastIndexOf(' ')
-  const cut = lastSpace > 0 ? slice.slice(0, lastSpace) : slice
-  return `${cut.replace(/[,;:.\s]+$/, '')}…`
 }
 
 export async function generateMetadata({
@@ -249,26 +217,7 @@ export default async function FontPage({ params }: FontPageProps) {
       </section>
 
       {previous || next ? (
-        <FontNav
-          next={
-            next
-              ? {
-                  id: next.id,
-                  name: next.name,
-                  specimenFamily: next.specimenFamily,
-                }
-              : undefined
-          }
-          previous={
-            previous
-              ? {
-                  id: previous.id,
-                  name: previous.name,
-                  specimenFamily: previous.specimenFamily,
-                }
-              : undefined
-          }
-        />
+        <FontNav next={toNavFont(next)} previous={toNavFont(previous)} />
       ) : null}
     </main>
   )
