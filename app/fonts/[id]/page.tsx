@@ -9,7 +9,7 @@ import type { NavFont } from '../../components/FontNav'
 import { FontSpecimen } from '../../components/FontSpecimen'
 import { RelatedFonts } from '../../components/RelatedFonts'
 import { linkLabel, truncate } from '../../lib/font-links'
-import { getFamilySiblings } from '../../lib/related-fonts'
+import { getDesignerSiblings, getFamilySiblings } from '../../lib/related-fonts'
 
 const fonts = fontData as unknown as FontRecord[]
 const fontsByName = [...fonts].sort((a, b) => a.name.localeCompare(b.name))
@@ -76,6 +76,11 @@ export default async function FontPage({ params }: FontPageProps) {
     .join(', ')
 
   const familySiblings = getFamilySiblings(font, fonts)
+  const designerSiblings = getDesignerSiblings(font, fonts)
+  const designerTitle =
+    font.designers.length === 1
+      ? `More by ${font.designers[0]}`
+      : 'More by these designers'
 
   return (
     <main id="main" className="mx-auto max-w-5xl px-6 pb-12 pt-10 sm:pt-16">
@@ -224,6 +229,12 @@ export default async function FontPage({ params }: FontPageProps) {
         fonts={familySiblings}
         id="family"
         title="More in this family"
+      />
+
+      <RelatedFonts
+        fonts={designerSiblings}
+        id="designers"
+        title={designerTitle}
       />
 
       {previous || next ? (
