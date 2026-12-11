@@ -7,7 +7,9 @@ import { BackToIndex } from '../../components/BackToIndex'
 import { FontNav } from '../../components/FontNav'
 import type { NavFont } from '../../components/FontNav'
 import { FontSpecimen } from '../../components/FontSpecimen'
+import { RelatedFonts } from '../../components/RelatedFonts'
 import { linkLabel, truncate } from '../../lib/font-links'
+import { getFamilySiblings } from '../../lib/related-fonts'
 
 const fonts = fontData as unknown as FontRecord[]
 const fontsByName = [...fonts].sort((a, b) => a.name.localeCompare(b.name))
@@ -72,6 +74,8 @@ export default async function FontPage({ params }: FontPageProps) {
   const axisSummary = font.variableAxes
     .map((axis) => `${axis.tag} ${axis.min}–${axis.max}`)
     .join(', ')
+
+  const familySiblings = getFamilySiblings(font, fonts)
 
   return (
     <main id="main" className="mx-auto max-w-5xl px-6 pb-12 pt-10 sm:pt-16">
@@ -215,6 +219,12 @@ export default async function FontPage({ params }: FontPageProps) {
           ))}
         </ul>
       </section>
+
+      <RelatedFonts
+        fonts={familySiblings}
+        id="family"
+        title="More in this family"
+      />
 
       {previous || next ? (
         <FontNav next={toNavFont(next)} previous={toNavFont(previous)} />
