@@ -14,7 +14,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const DATA_FILE = join(ROOT, 'src/data/fonts.json')
 const FONT_DIR = join(ROOT, 'public/fonts')
 const SKIP_ASSETS = process.argv.includes('--skip-assets')
-const EXPECTED_RECORDS = 101
+const EXPECTED_RECORDS = 93
 const CATEGORIES = new Set([
   'serif',
   'sans',

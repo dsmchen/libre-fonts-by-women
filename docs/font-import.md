@@ -15,7 +15,7 @@ by this project.
 The live site is protected by an Anubis bot challenge, so the importer reads the
 archived page and the public repository instead. The snapshot is newer than the
 repository: it adds Ácrata, Asadera, Degheest (6 entries), Fraunces, Inclusive
-Sans, Pleasure ABC and Squatina.
+Sans and Pleasure ABC.
 
 ## Commands
 
@@ -32,7 +32,7 @@ resumed; existing valid files are skipped. Use `--force` to refetch.
 
 ## Output
 
-- `src/data/fonts.json` — 101 records, one per catalogue entry.
+- `src/data/fonts.json` — 93 records, one per catalogue entry.
 - `src/styles/font-faces.css` — generated `@font-face` rules for every face
   referenced by the dataset.
 - `public/fonts/**` — vendored font files (woff2 preferred, other formats only
@@ -57,19 +57,19 @@ Each record also carries fields used for filtering and grouping:
   `devanagari` → Devanagari, …), with manual overrides when a font is absent
   from Google.
 - `familyGroup` — defaults to the record id; split entries share a group
-  (Compagnon, Degheest, Authentic Sans, Movement, Almendra, Oleo Script), so
-  the dataset currently represents 101 entries and 91 families.
+  (Compagnon, Degheest, Almendra, Oleo Script), so the dataset currently
+  represents 93 entries and 85 families.
 - `variableAxes` — OpenType axes (`tag`, `min`, `max`, `default`) from Google
   metadata, e.g. `wght`, `opsz`, `SOFT`, `WONK`.
 
-Licenses are still `null`; they need a separate review pass.
+All 93 records are licensed under the SIL Open Font License 1.1.
 
 ### Records with special handling
 
 - **Degheest**: six records share the `Degheest` project and the same designers.
-- **Compagnon**, **Almendra**, **Oleo**, **Authentic Sans**, **Lexend**,
-  **Mon Hugo** and **Yaldevi**: split entries or styles grouped through
-  `facePrefixes` / `specimenFamily` overrides.
+- **Compagnon**, **Almendra**, **Oleo**, **Lexend**, **Mon Hugo** and
+  **Yaldevi**: split entries or styles grouped through `facePrefixes` /
+  `specimenFamily` overrides.
 - **Infini** and the empty Universe Else / Yamantrav placeholders are commented
   out on the live page and therefore excluded.
 - **Literata** is loaded from Google Fonts by the original site and has no local
@@ -78,9 +78,10 @@ Licenses are still `null`; they need a separate review pass.
 ## Licensing
 
 The font files keep the licenses set by their designers and foundries. This
-import does not relicense them. Many link to Google Fonts, Velvetyne, Collletttivo
-or the designer's own site; check the linked source before redistributing or
-modifying a face. `src/data/ATTRIBUTION.md` lists the credits and sources.
+import does not relicense them. Every remaining record is under the SIL Open
+Font License 1.1. Records whose upstream terms were non-commercial,
+no-derivatives, freeware or unstated were removed from this edition.
+`src/data/ATTRIBUTION.md` lists the credits and sources.
 
 The original site's text and design are by Loraine Furter and contributors. The
 descriptions are imported for this project with attribution; they are not

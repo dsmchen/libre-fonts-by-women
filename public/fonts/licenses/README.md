@@ -7,14 +7,16 @@ License metadata lives in `scripts/font-overrides.json` and is copied into
 `src/data/fonts.json` by `npm run data:import`. `npm run data:validate` requires
 a license entry on every record.
 
-Most records are under the SIL Open Font License 1.1. Some upstream projects use
-different terms, recorded as found:
+All 93 records in this edition are under the SIL Open Font License 1.1. Records
+whose upstream terms were non-commercial, no-derivatives, freeware or could not
+be confirmed were removed:
 
-- Movement Direct / Indirect — CC BY-ND 4.0 (no derivatives).
+- Authentic Sans / Condensed — WTFPL for non-commercial use only.
+- Combine — no license statement found upstream.
 - Euripides — free for personal use only.
-- Authentic Sans / Condensed — WTFPL offered for non-commercial use.
+- Movement Direct / Indirect — CC BY-ND 4.0 (no derivatives).
 - Nadia Serif — freeware EULA (no redistribution).
-- Combine and Squatina — no license statement found upstream (`NOASSERTION`).
+- Squatina — no license statement found upstream.
 
 Before redistributing a font outside this project, check the source linked in
 `src/data/ATTRIBUTION.md`:

@@ -272,70 +272,6 @@
 }
 
 @font-face {
-  font-family: 'authenticsans60';
-  src: url('/fonts/AUTHENTICSans-60.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'authenticsans90';
-  src: url('/fonts/AUTHENTICSans-90.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'authenticsans130';
-  src: url('/fonts/AUTHENTICSans-130.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'authenticsans150';
-  src: url('/fonts/AUTHENTICSans-150.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'authenticsanscondensed60';
-  src: url('/fonts/AUTHENTICSans-Condensed-60.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'authenticsanscondensed90';
-  src: url('/fonts/AUTHENTICSans-Condensed-90.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'authenticsanscondensed130';
-  src: url('/fonts/AUTHENTICSans-Condensed-130.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'authenticsanscondensed150';
-  src: url('/fonts/AUTHENTICSans-Condensed-150.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
   font-family: 'bitterbold';
   src: url('/fonts/bitter-bold-webfont.woff2') format('woff2');
   font-weight: 700;
@@ -560,14 +496,6 @@
 }
 
 @font-face {
-  font-family: 'combine';
-  src: url('/fonts/Combine.otf') format('opentype');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
   font-family: 'compagnon-light';
   src: url('/fonts/compagnon-light.woff2') format('woff2');
   font-weight: 300;
@@ -723,14 +651,6 @@
   font-family: 'delius_unicaseregular';
   src: url('/fonts/deliusunicase-regular-webfont.woff2') format('woff2');
   font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'euripides_semibold';
-  src: url('/fonts/Euripides-SemiBold_web.woff2') format('woff2');
-  font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
@@ -1554,46 +1474,6 @@
 }
 
 @font-face {
-  font-family: 'movement-direct';
-  src: url('/fonts/Movement-DirectThin.woff2') format('woff2');
-  font-weight: 100;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'movement-direct';
-  src: url('/fonts/Movement-DirectBlack.woff2') format('woff2');
-  font-weight: 900;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'movement-indirect';
-  src: url('/fonts/Movement-IndirectThin.woff2') format('woff2');
-  font-weight: 100;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'movement-indirect';
-  src: url('/fonts/Movement-IndirectBlack.woff2') format('woff2');
-  font-weight: 900;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'nadia_serifnormal';
-  src: url('/fonts/nadia_serif-webfont.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
   font-family: 'notcouriersansbold';
   src: url('/fonts/notcouriersans-bold-webfont.woff2') format('woff2');
   font-weight: 700;
@@ -1988,14 +1868,6 @@
 @font-face {
   font-family: 'spinnakerregular';
   src: url('/fonts/spinnaker-regular-webfont.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'squatina';
-  src: url('/fonts/Squatina-Regular.woff') format('woff');
   font-weight: 400;
   font-style: normal;
   font-display: swap;

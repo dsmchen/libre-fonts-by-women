@@ -18,7 +18,7 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 
 ## Project
 
-Libre Fonts by Women — a static catalogue of 101 libre font families by women
+Libre Fonts by Women — a static catalogue of 93 libre font records by women
 designers. A re-edition of _Badass Libre Fonts by Womxn_ (2018) by Loraine Furter.
 Next.js 16 App Router (`output: 'export'`), Tailwind v4, driven by
 `src/data/fonts.json`.
@@ -34,13 +34,15 @@ Next.js 16 App Router (`output: 'export'`), Tailwind v4, driven by
 - Fonts in `public/fonts/` keep their upstream licenses; do not relicense or
   reorganise them. Do not run `npm run data:download` unless needed — it hits
   rate-limited archives.
+- Only include fonts whose upstream license is libre. Do not add records under
+  non-commercial, no-derivatives, freeware or unstated licenses.
 - Static export only: no route handlers, server actions, ISR, or force-dynamic.
   Dynamic routes need `generateStaticParams`; keep `trailingSlash: true`.
-- 290 `@font-face` rules exist but load only when used. Lazy-load index
+- 274 `@font-face` rules exist but load only when used. Lazy-load index
   specimens and apply `font.specimenFamily` for specimens.
-- Expected data: 101 records; `literata` is `assetsPending`; Infini and empty
-  placeholders are excluded. Sitemap/robots are generated and gitignored; set
-  `NEXT_PUBLIC_SITE_URL`.
+- Expected data: 93 records; `literata` is `assetsPending`; Infini, empty
+  placeholders and non-libre records are excluded. Sitemap/robots are generated
+  and gitignored; set `NEXT_PUBLIC_SITE_URL`.
 - Use conventional commits. Never commit `out/`, `.next/`, `.cache/`, or the
   generated sitemap files.
 

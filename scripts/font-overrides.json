@@ -1,5 +1,17 @@
 {
-  "skipSlugs": ["styles", "universe-else", "yamantrav"],
+  "skipSlugs": [
+    "authenticsans90",
+    "authenticsanscondensed90",
+    "combine",
+    "euripides",
+    "movement-direct",
+    "movement-indirect",
+    "nadia-serif",
+    "squatina",
+    "styles",
+    "universe-else",
+    "yamantrav"
+  ],
   "fonts": {
     "acrata": {
       "name": "Ácrata",
@@ -10,38 +22,12 @@
         "url": "https://openfontlicense.org/open-font-license-official-text/"
       }
     },
-    "authenticsans90": {
-      "name": "Authentic Sans",
-      "facePrefixes": ["authenticsans"],
-      "license": {
-        "id": "LicenseRef-Authentic-Sans",
-        "name": "WTFPL for non-commercial use",
-        "url": "https://authentic.website/license"
-      }
-    },
-    "authenticsanscondensed90": {
-      "name": "Authentic Sans Condensed",
-      "facePrefixes": ["authenticsanscondensed"],
-      "license": {
-        "id": "LicenseRef-Authentic-Sans",
-        "name": "WTFPL for non-commercial use",
-        "url": "https://authentic.website/license"
-      }
-    },
     "coconat-regular": {
       "name": "Coconat",
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
         "url": "https://openfontlicense.org/open-font-license-official-text/"
-      }
-    },
-    "combine": {
-      "specimenFamily": "combine",
-      "license": {
-        "id": "NOASSERTION",
-        "name": "License not stated upstream",
-        "url": "https://www.design-research.be/by-womxn/"
       }
     },
     "compagnon-light": {
@@ -181,22 +167,6 @@
         "url": "https://openfontlicense.org/open-font-license-official-text/"
       }
     },
-    "movement-direct": {
-      "name": "Movement Direct",
-      "license": {
-        "id": "CC-BY-ND-4.0",
-        "name": "Creative Commons Attribution-NoDerivatives 4.0 International",
-        "url": "https://creativecommons.org/licenses/by-nd/4.0/"
-      }
-    },
-    "movement-indirect": {
-      "name": "Movement Indirect",
-      "license": {
-        "id": "CC-BY-ND-4.0",
-        "name": "Creative Commons Attribution-NoDerivatives 4.0 International",
-        "url": "https://creativecommons.org/licenses/by-nd/4.0/"
-      }
-    },
     "oleo": {
       "name": "Oleo Script",
       "license": {
@@ -219,14 +189,6 @@
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
         "url": "https://openfontlicense.org/open-font-license-official-text/"
-      }
-    },
-    "squatina": {
-      "specimenFamily": "squatina",
-      "license": {
-        "id": "NOASSERTION",
-        "name": "License not stated upstream",
-        "url": "https://www.design-research.be/by-womxn/"
       }
     },
     "typefesse": {
@@ -668,13 +630,6 @@
         "url": "https://openfontlicense.org/open-font-license-official-text/"
       }
     },
-    "euripides": {
-      "license": {
-        "id": "LicenseRef-Euripides-Personal-Use",
-        "name": "Free for personal use",
-        "url": "https://tanvi.network/projects/euripides"
-      }
-    },
     "fjord": {
       "license": {
         "id": "OFL-1.1",
@@ -722,13 +677,6 @@
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
         "url": "https://openfontlicense.org/open-font-license-official-text/"
-      }
-    },
-    "nadia-serif": {
-      "license": {
-        "id": "LicenseRef-Nadia-Serif-EULA",
-        "name": "Nadia Serif EULA (freeware)",
-        "url": "https://www.fontsquirrel.com/license/Nadia-Serif"
       }
     },
     "notcouriersans": {

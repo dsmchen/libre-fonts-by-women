@@ -30,7 +30,7 @@ Set `NEXT_PUBLIC_SITE_URL` at build time so canonical URLs and the generated
 ## Structure
 
 - `app/` — routes: `/`, `/fonts/[id]/`, `/credits/`
-- `src/data/fonts.json` — generated catalogue (101 records)
+- `src/data/fonts.json` — generated catalogue (93 records)
 - `src/styles/font-faces.css` — generated `@font-face` manifest
 - `public/fonts/` — vendored font files and license notes
 - `scripts/` — import, download, validation, and sitemap generation
