@@ -6,6 +6,7 @@ import { FontRow } from './FontRow'
 import {
   SORTS,
   compareFonts,
+  fold,
   getScriptOptions,
   searchText,
 } from '@/lib/font-index'
@@ -61,7 +62,7 @@ export function FontIndex({ fonts }: { fonts: FontIndexEntry[] }) {
   }, [ready, query, category, script, sort])
 
   const filtered = useMemo(() => {
-    const needle = query.trim().toLowerCase()
+    const needle = fold(query.trim())
     return fonts
       .filter((font) => {
         if (category && font.category !== category) return false

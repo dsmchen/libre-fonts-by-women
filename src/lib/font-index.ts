@@ -22,17 +22,25 @@ export type SortKey = keyof typeof SORTS
 /** Session key remembering the last index URL so detail pages can return to it. */
 export const INDEX_URL_KEY = 'lfbw:font-index-url'
 
-export function searchText(font: FontIndexEntry) {
-  return [
-    font.name,
-    font.designers.join(' '),
-    font.description,
-    font.project ?? '',
-    font.category,
-    font.scripts.join(' '),
-  ]
-    .join(' ')
+/** Lowercase and strip diacritics so `acrata` matches `Ácrata`. */
+export function fold(value: string) {
+  return value
+    .normalize('NFD')
+    .replace(/\p{Diacritic}/gu, '')
     .toLowerCase()
+}
+
+export function searchText(font: FontIndexEntry) {
+  return fold(
+    [
+      font.name,
+      font.designers.join(' '),
+      font.description,
+      font.project ?? '',
+      font.category,
+      font.scripts.join(' '),
+    ].join(' '),
+  )
 }
 
 export function compareFonts(
