@@ -3,76 +3,156 @@
   "fonts": {
     "acrata": {
       "name": "Ácrata",
-      "specimenFamily": "acrata"
+      "specimenFamily": "acrata",
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "authenticsans90": {
       "name": "Authentic Sans",
-      "facePrefixes": ["authenticsans"]
+      "facePrefixes": ["authenticsans"],
+      "license": {
+        "id": "LicenseRef-Authentic-Sans",
+        "name": "WTFPL for non-commercial use",
+        "url": "https://authentic.website/license"
+      }
     },
     "authenticsanscondensed90": {
       "name": "Authentic Sans Condensed",
-      "facePrefixes": ["authenticsanscondensed"]
+      "facePrefixes": ["authenticsanscondensed"],
+      "license": {
+        "id": "LicenseRef-Authentic-Sans",
+        "name": "WTFPL for non-commercial use",
+        "url": "https://authentic.website/license"
+      }
     },
     "coconat-regular": {
-      "name": "Coconat"
+      "name": "Coconat",
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "combine": {
-      "specimenFamily": "combine"
+      "specimenFamily": "combine",
+      "license": {
+        "id": "NOASSERTION",
+        "name": "License not stated upstream",
+        "url": "https://www.design-research.be/by-womxn/"
+      }
     },
     "compagnon-light": {
       "name": "Compagnon Light & Roman",
       "project": "Compagnon",
-      "facePrefixes": ["compagnon-light", "compagnon-roman"]
+      "facePrefixes": ["compagnon-light", "compagnon-roman"],
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "compagnon-bold": {
       "name": "Compagnon Bold",
       "project": "Compagnon",
-      "facePrefixes": ["compagnon-bold"]
+      "facePrefixes": ["compagnon-bold"],
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "dauphine": {
-      "name": "Dauphine"
+      "name": "Dauphine",
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "degheest-abordage": {
       "name": "Degheest Abordage",
       "project": "Degheest",
       "facePrefixes": ["abordage"],
-      "specimenFamily": "Abordage"
+      "specimenFamily": "Abordage",
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "degheest-basalte-fond": {
       "name": "Degheest Basalte",
       "project": "Degheest",
       "facePrefixes": ["basalte"],
-      "specimenFamily": "Basalte-Fond"
+      "specimenFamily": "Basalte-Fond",
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "degheest-director": {
       "name": "Degheest Director",
       "project": "Degheest",
       "facePrefixes": ["director"],
-      "specimenFamily": "Director"
+      "specimenFamily": "Director",
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "degheest-ft88-regular": {
       "name": "Degheest FT88",
       "project": "Degheest",
       "facePrefixes": ["ft88"],
-      "specimenFamily": "FT88-Regular"
+      "specimenFamily": "FT88-Regular",
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "degheest-latitude": {
       "name": "Degheest Latitude",
       "project": "Degheest",
       "facePrefixes": ["latitude"],
-      "specimenFamily": "Latitude"
+      "specimenFamily": "Latitude",
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "degheest-louise": {
       "name": "Degheest Louise",
       "project": "Degheest",
       "facePrefixes": ["louise"],
-      "specimenFamily": "Louise"
+      "specimenFamily": "Louise",
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "fraunces": {
-      "specimenFamily": "fraunces"
+      "specimenFamily": "fraunces",
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "inclusive-sans": {
-      "specimenFamily": "inclusive-sans"
+      "specimenFamily": "inclusive-sans",
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "lexend-deca": {
       "name": "Lexend",
@@ -94,13 +174,28 @@
     },
     "monhugo-in": {
       "name": "Mon Hugo In & Out",
-      "facePrefixes": ["monhugo"]
+      "facePrefixes": ["monhugo"],
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "movement-direct": {
-      "name": "Movement Direct"
+      "name": "Movement Direct",
+      "license": {
+        "id": "CC-BY-ND-4.0",
+        "name": "Creative Commons Attribution-NoDerivatives 4.0 International",
+        "url": "https://creativecommons.org/licenses/by-nd/4.0/"
+      }
     },
     "movement-indirect": {
-      "name": "Movement Indirect"
+      "name": "Movement Indirect",
+      "license": {
+        "id": "CC-BY-ND-4.0",
+        "name": "Creative Commons Attribution-NoDerivatives 4.0 International",
+        "url": "https://creativecommons.org/licenses/by-nd/4.0/"
+      }
     },
     "oleo": {
       "name": "Oleo Script",
@@ -111,7 +206,12 @@
       }
     },
     "ortica-light": {
-      "name": "Ortica"
+      "name": "Ortica",
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "palanquin": {
       "name": "Palanquin & Palanquin Dark",
@@ -122,18 +222,38 @@
       }
     },
     "squatina": {
-      "specimenFamily": "squatina"
+      "specimenFamily": "squatina",
+      "license": {
+        "id": "NOASSERTION",
+        "name": "License not stated upstream",
+        "url": "https://www.design-research.be/by-womxn/"
+      }
     },
     "typefesse": {
-      "facePrefixes": ["typefesse"]
+      "facePrefixes": ["typefesse"],
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "yaldevi": {
-      "facePrefixes": ["yaldevi"]
+      "facePrefixes": ["yaldevi"],
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "pleasure-abc": {
       "name": "PLEASURE ABC",
       "specimenFamily": "pleasureABC",
-      "facePrefixes": ["pleasureabc"]
+      "facePrefixes": ["pleasureabc"],
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "abeezee": {
       "license": {
@@ -521,6 +641,125 @@
       }
     },
     "yatra-one": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "anthony": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "asadera": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "cirruscumulus": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "euripides": {
+      "license": {
+        "id": "LicenseRef-Euripides-Personal-Use",
+        "name": "Free for personal use",
+        "url": "https://tanvi.network/projects/euripides"
+      }
+    },
+    "fjord": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "gemunu": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "junction": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "kaerukaeru": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "league-gothic": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "league-spartan": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "montrappist": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "nadia-serif": {
+      "license": {
+        "id": "LicenseRef-Nadia-Serif-EULA",
+        "name": "Nadia Serif EULA (freeware)",
+        "url": "https://www.fontsquirrel.com/license/Nadia-Serif"
+      }
+    },
+    "notcouriersans": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "torrefarfan": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "trueno": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "tulpen": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "zarathustra": {
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
