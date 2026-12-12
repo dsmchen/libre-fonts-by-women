@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import type { RelatedFont } from '../lib/related-fonts'
+import type { RelatedFont } from '@/lib/related-fonts'
 
 type RelatedFontsProps = {
   id: string

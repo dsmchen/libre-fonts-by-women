@@ -1,4 +1,4 @@
-import type { FontRecord } from '../../src/types/font'
+import type { FontRecord } from '@/types/font'
 
 export type RelatedFont = {
   id: string

@@ -1,9 +1,9 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { CATEGORIES, SORTS } from '../lib/font-index'
-import type { SortKey } from '../lib/font-index'
-import { isTypingTarget } from '../lib/keyboard'
+import { CATEGORIES, SORTS } from '@/lib/font-index'
+import type { SortKey } from '@/lib/font-index'
+import { isTypingTarget } from '@/lib/keyboard'
 
 const PILL =
   'border border-rule px-2.5 py-1 text-[0.65rem] uppercase tracking-[0.14em] text-muted transition-colors hover:border-ink hover:text-ink aria-pressed:border-ink aria-pressed:bg-ink aria-pressed:text-paper'

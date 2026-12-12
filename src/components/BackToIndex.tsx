@@ -3,7 +3,7 @@
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import type { MouseEvent } from 'react'
-import { INDEX_URL_KEY } from '../lib/font-index'
+import { INDEX_URL_KEY } from '@/lib/font-index'
 
 function isIndexReferrer() {
   try {

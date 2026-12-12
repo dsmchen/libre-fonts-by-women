@@ -1,7 +1,7 @@
-import fontData from '../src/data/fonts.json'
-import type { FontRecord } from '../src/types/font'
-import { FontIndex } from './components/FontIndex'
-import type { FontIndexEntry } from './lib/font-index'
+import fontData from '@/data/fonts.json'
+import type { FontRecord } from '@/types/font'
+import { FontIndex } from '@/components/FontIndex'
+import type { FontIndexEntry } from '@/lib/font-index'
 
 const fonts = fontData as unknown as FontRecord[]
 const familyCount = new Set(fonts.map((font) => font.familyGroup)).size

@@ -1,5 +1,5 @@
 @import 'tailwindcss';
-@import '../src/styles/font-faces.css';
+@import '../styles/font-faces.css';
 
 @theme {
   --color-paper: #f6f2ea;

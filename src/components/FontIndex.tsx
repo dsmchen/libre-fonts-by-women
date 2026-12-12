@@ -8,8 +8,8 @@ import {
   compareFonts,
   getScriptOptions,
   searchText,
-} from '../lib/font-index'
-import type { FontIndexEntry, SortKey } from '../lib/font-index'
+} from '@/lib/font-index'
+import type { FontIndexEntry, SortKey } from '@/lib/font-index'
 
 export function FontIndex({ fonts }: { fonts: FontIndexEntry[] }) {
   const [query, setQuery] = useState('')

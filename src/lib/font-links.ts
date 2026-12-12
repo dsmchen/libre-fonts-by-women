@@ -1,4 +1,4 @@
-import type { FontLink } from '../../src/types/font'
+import type { FontLink } from '@/types/font'
 
 const HOST_LABELS: Record<string, string> = {
   'fonts.google.com': 'Google Fonts',
