@@ -19,7 +19,7 @@ be confirmed were removed:
 - Squatina — no license statement found upstream.
 
 Before redistributing a font outside this project, check the source linked in
-`src/data/ATTRIBUTION.md`:
+`docs/attribution.md`:
 
 - [Google Fonts](https://fonts.google.com/) families are generally SIL Open Font
   License 1.1 or Apache 2.0; the specimen page states the exact license.

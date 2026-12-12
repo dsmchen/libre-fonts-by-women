@@ -81,7 +81,7 @@ The font files keep the licenses set by their designers and foundries. This
 import does not relicense them. Every remaining record is under the SIL Open
 Font License 1.1. Records whose upstream terms were non-commercial,
 no-derivatives, freeware or unstated were removed from this edition.
-`src/data/ATTRIBUTION.md` lists the credits and sources.
+`docs/attribution.md` lists the credits and sources.
 
 The original site's text and design are by Loraine Furter and contributors. The
 descriptions are imported for this project with attribution; they are not
