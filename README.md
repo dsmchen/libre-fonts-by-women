@@ -25,7 +25,8 @@ npm run data:validate    # check the dataset and vendored files
 ```
 
 Set `NEXT_PUBLIC_SITE_URL` at build time so canonical URLs and the generated
-`sitemap.xml` / `robots.txt` use the production domain.
+`sitemap.xml` / `robots.txt` use the production domain. CI builds fail when it
+is missing.
 
 ## Structure
 

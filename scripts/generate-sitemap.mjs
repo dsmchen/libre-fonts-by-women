@@ -10,9 +10,28 @@ import { fileURLToPath } from 'node:url'
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const DATA_FILE = join(ROOT, 'src/data/fonts.json')
 const PUBLIC_DIR = join(ROOT, 'public')
-const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'
-).replace(/\/+$/, '')
+const CONFIGURED_SITE_URL = process.env.NEXT_PUBLIC_SITE_URL?.trim()
+const IS_CI = Boolean(process.env.CI) && process.env.CI !== 'false'
+
+if (!CONFIGURED_SITE_URL && IS_CI) {
+  throw new Error(
+    'NEXT_PUBLIC_SITE_URL is required in CI, e.g. https://example.com',
+  )
+}
+
+const SITE_URL = (CONFIGURED_SITE_URL ?? 'http://localhost:3000').replace(
+  /\/+$/,
+  '',
+)
+
+try {
+  const parsed = new URL(SITE_URL)
+  if (!['http:', 'https:'].includes(parsed.protocol)) throw new Error()
+} catch {
+  throw new Error(
+    `NEXT_PUBLIC_SITE_URL must be an absolute http(s) URL, got "${SITE_URL}"`,
+  )
+}
 
 const fonts = JSON.parse(readFileSync(DATA_FILE, 'utf8'))
 
