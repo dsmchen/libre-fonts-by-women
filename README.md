@@ -25,8 +25,9 @@ npm run data:validate    # check the dataset and vendored files
 ```
 
 Set `NEXT_PUBLIC_SITE_URL` at build time so canonical URLs and the generated
-`sitemap.xml` / `robots.txt` use the production domain. CI builds fail when it
-is missing.
+`sitemap.xml` / `robots.txt` use the production domain. Vercel deployments fall
+back to the project's system URL automatically; other CI builds fail when the
+variable is missing.
 
 ## Structure
 

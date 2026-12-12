@@ -6,23 +6,19 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { resolveSiteUrl } from '../src/lib/site-url.js'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const DATA_FILE = join(ROOT, 'src/data/fonts.json')
 const PUBLIC_DIR = join(ROOT, 'public')
-const CONFIGURED_SITE_URL = process.env.NEXT_PUBLIC_SITE_URL?.trim()
+const SITE_URL = resolveSiteUrl()
 const IS_CI = Boolean(process.env.CI) && process.env.CI !== 'false'
 
-if (!CONFIGURED_SITE_URL && IS_CI) {
+if (SITE_URL === 'http://localhost:3000' && IS_CI) {
   throw new Error(
-    'NEXT_PUBLIC_SITE_URL is required in CI, e.g. https://example.com',
+    'NEXT_PUBLIC_SITE_URL is required in CI (Vercel system URLs are detected automatically), e.g. https://example.com',
   )
 }
-
-const SITE_URL = (CONFIGURED_SITE_URL ?? 'http://localhost:3000').replace(
-  /\/+$/,
-  '',
-)
 
 try {
   const parsed = new URL(SITE_URL)
