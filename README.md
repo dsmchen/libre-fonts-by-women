@@ -5,6 +5,8 @@ static export) and Tailwind CSS. It is based on
 [_Badass Libre Fonts by Womxn_](https://www.design-research.be/by-womxn/) (2018),
 a collection by Loraine Furter.
 
+Live site: <https://libre-fonts-by-women.vercel.app/>.
+
 ## Requirements
 
 Node.js 20.9+ (required by Next.js 16).

@@ -29,3 +29,5 @@ out
 
 # Font import cache
 .cache/
+.vercel
+.env*
