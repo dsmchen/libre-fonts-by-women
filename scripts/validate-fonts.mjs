@@ -24,6 +24,7 @@ const CATEGORIES = new Set([
   'mono',
 ])
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/
+const LICENSE_ID = /^[A-Za-z0-9.+-]+$/
 
 const errors = []
 const warn = (message) => console.warn(`  warning: ${message}`)
@@ -92,6 +93,26 @@ for (const font of data) {
       fail(`${label}: unresolved Wayback link`)
   }
 
+  if (!font.license || typeof font.license !== 'object') {
+    fail(`${label}: no license`)
+  } else {
+    if (!font.license.id?.trim()) {
+      fail(`${label}: license without id`)
+    } else if (!LICENSE_ID.test(font.license.id)) {
+      fail(`${label}: invalid license id ${font.license.id}`)
+    }
+    if (!font.license.name?.trim()) fail(`${label}: license without name`)
+    if (font.license.url !== undefined) {
+      try {
+        const url = new URL(font.license.url)
+        if (!['http:', 'https:'].includes(url.protocol))
+          fail(`${label}: unsupported license protocol ${url.protocol}`)
+      } catch {
+        fail(`${label}: invalid license url ${font.license.url}`)
+      }
+    }
+  }
+
   if (
     !font.assetsPending &&
     (!Array.isArray(font.faces) || font.faces.length === 0)
@@ -144,14 +165,22 @@ for (const font of data.filter((record) => record.assetsPending)) {
 
 const familyGroups = new Set(data.map((font) => font.familyGroup))
 const categoryCounts = {}
+const licenseCounts = {}
 for (const font of data) {
   categoryCounts[font.category] = (categoryCounts[font.category] ?? 0) + 1
+  const license = font.license?.id ?? '(none)'
+  licenseCounts[license] = (licenseCounts[license] ?? 0) + 1
 }
 
 console.log(`Records: ${data.length} (${familyGroups.size} families)`)
 console.log(
   `Categories: ${Object.entries(categoryCounts)
     .map(([category, count]) => `${category} ${count}`)
+    .join(', ')}`,
+)
+console.log(
+  `Licenses: ${Object.entries(licenseCounts)
+    .map(([license, count]) => `${license} ${count}`)
     .join(', ')}`,
 )
 console.log(`Faces: ${faceCount} (${files.size} unique files)`)
