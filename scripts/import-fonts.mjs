@@ -20,8 +20,8 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const CACHE = join(ROOT, '.cache/fonts-import')
 const DATA_FILE = join(ROOT, 'src/data/fonts.json')
 const CSS_FILE = join(ROOT, 'src/styles/font-faces.css')
-const OVERRIDES_FILE = join(ROOT, 'scripts/font-overrides.json')
-const ENRICHMENT_FILE = join(ROOT, 'scripts/font-enrichment.json')
+const OVERRIDES_FILE = join(ROOT, 'scripts/data/font-overrides.json')
+const ENRICHMENT_FILE = join(ROOT, 'scripts/data/font-enrichment.json')
 
 const SITE = 'https://www.design-research.be/by-womxn/'
 const WAYBACK = 'https://web.archive.org/web/20260106162833id_/'

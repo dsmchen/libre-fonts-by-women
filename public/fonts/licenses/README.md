@@ -3,7 +3,7 @@
 The font files in `public/fonts/` are redistributed under the licenses chosen by
 their designers and foundries. This project does not relicense them.
 
-License metadata lives in `scripts/font-overrides.json` and is copied into
+License metadata lives in `scripts/data/font-overrides.json` and is copied into
 `src/data/fonts.json` by `npm run data:import`. `npm run data:validate` requires
 a license entry on every record.
 
@@ -28,7 +28,7 @@ Before redistributing a font outside this project, check the source linked in
 - [Collletttivo](http://www.collletttivo.it/) and independent designers state
   their licenses on the linked project pages.
 
-When a license is confirmed, add it to the record in `scripts/font-overrides.json`:
+When a license is confirmed, add it to the record in `scripts/data/font-overrides.json`:
 
 ```json
 {

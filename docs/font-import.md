@@ -37,13 +37,13 @@ resumed; existing valid files are skipped. Use `--force` to refetch.
   referenced by the dataset.
 - `public/fonts/**` — vendored font files (woff2 preferred, other formats only
   when the source provides no woff2).
-- `scripts/font-overrides.json` — manual corrections for names, designers,
+- `scripts/data/font-overrides.json` — manual corrections for names, designers,
   shared projects, specimen families and face matching.
-- `scripts/font-enrichment.json` — manual categories, scripts and family groups
+- `scripts/data/font-enrichment.json` — manual categories, scripts and family groups
   for entries Google Fonts does not cover.
 
 The dataset keeps the original description verbatim. `name` and `designers` are
-parsed from that text and reviewed against `font-overrides.json`; overrides win.
+parsed from that text and reviewed against `scripts/data/font-overrides.json`; overrides win.
 `stylesNote` contains the site's separate weight/style note.
 
 ### Enrichment
@@ -52,7 +52,7 @@ Each record also carries fields used for filtering and grouping:
 
 - `category` — `serif`, `sans`, `display`, `script`, `slab` or `mono`. Google's
   category is mapped automatically; independent and non-Google families are set
-  in `scripts/font-enrichment.json`, along with slab/script refinements.
+  in `scripts/data/font-enrichment.json`, along with slab/script refinements.
 - `scripts` — writing systems derived from Google subsets (`latin` → Latin,
   `devanagari` → Devanagari, …), with manual overrides when a font is absent
   from Google.
