@@ -76,11 +76,21 @@
     },
     "lexend-deca": {
       "name": "Lexend",
-      "facePrefixes": ["lexend"]
+      "facePrefixes": ["lexend"],
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "literata": {
       "name": "Literata",
-      "assetsPending": true
+      "assetsPending": true,
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "monhugo-in": {
       "name": "Mon Hugo In & Out",
@@ -93,13 +103,23 @@
       "name": "Movement Indirect"
     },
     "oleo": {
-      "name": "Oleo Script"
+      "name": "Oleo Script",
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "ortica-light": {
       "name": "Ortica"
     },
     "palanquin": {
-      "name": "Palanquin & Palanquin Dark"
+      "name": "Palanquin & Palanquin Dark",
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     },
     "squatina": {
       "specimenFamily": "squatina"
@@ -114,6 +134,398 @@
       "name": "PLEASURE ABC",
       "specimenFamily": "pleasureABC",
       "facePrefixes": ["pleasureabc"]
+    },
+    "abeezee": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "abhaya": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "abril": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "almendra": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "almendra-display": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "amarante": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "amaranth": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "andada": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "arbutus": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "armata": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "asul": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "bitter": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "caladea": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "cambay": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "cambo": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "cantataone": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "capriola": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "catamaran": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "cherry-swash": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "courgette": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "delius": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "fredoka-one": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "gudea": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "happy-monkey": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "harmattan": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "hind": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "inika": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "karma": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "keania-one": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "khula": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "kotta-one": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "kreon": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "krona-one": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "lily-script": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "lusitana": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "marvel": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "montaga": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "montserrat": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "montserrat-alternates": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "ovo": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "oleo-swash": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "pinyon-script": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "poller-one": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "pompiere": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "pt-sans": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "pt-serif": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "quando": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "rasa": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "ruda": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "signika": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "sniglet": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "spinnaker": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "tauri": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "vast-shadow": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "voltaire": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
+    },
+    "yatra-one": {
+      "license": {
+        "id": "OFL-1.1",
+        "name": "SIL Open Font License 1.1",
+        "url": "https://openfontlicense.org/open-font-license-official-text/"
+      }
     }
   }
 }
