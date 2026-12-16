@@ -38,7 +38,8 @@ variable is missing.
 - `src/lib/` — search, keyboard and sibling helpers
 - `src/data/fonts.json` — generated catalogue (93 records)
 - `src/styles/font-faces.css` — generated `@font-face` manifest
-- `public/fonts/` — vendored font files
+- `public/fonts/` — vendored font files, with `OFL.txt` and
+  `NotCourierSans-GPL-2.0.txt`
 - `scripts/` — import, download, validation, and sitemap generation
 
 ## Documentation

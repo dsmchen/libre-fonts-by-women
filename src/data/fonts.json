@@ -3188,9 +3188,9 @@
     ],
     "variableAxes": [],
     "license": {
-      "id": "OFL-1.1",
-      "name": "SIL Open Font License 1.1",
-      "url": "https://openfontlicense.org/open-font-license-official-text/"
+      "id": "GPL-2.0-with-font-exception",
+      "name": "GNU General Public License v2 with font exception",
+      "url": "https://www.gnu.org/licenses/old-licenses/gpl-2.0.html"
     },
     "status": "published",
     "assetsPending": false,

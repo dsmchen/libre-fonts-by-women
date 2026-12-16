@@ -1,0 +1,390 @@
+SIL Open Font License 1.1
+Copyright notices for the fonts in this directory
+
+This file accompanies the font files in this directory. It reproduces
+the copyright notice for each font, taken from the font metadata or the
+upstream license files, and includes the text of the SIL Open Font
+License, Version 1.1. Fonts under other licenses are listed separately.
+
+========================================================================
+Fonts under the SIL Open Font License 1.1
+========================================================================
+
+ABeeZee
+  Copyright (c) 2011 by Anja Meiners, with Reserved Font Name 'ABeeZee'
+
+Abhaya Libre
+  Copyright (c) 1996-2015 Pushpananda Ekanayake (pushpanandae@gmail.com) Copyright (c) 2015 Sol Matas (sol@sonnenshine.com.ar) Copyright (c) 2015 Mooniak (hello@mooniak.com)
+
+Abril Fatface
+  Copyright (c) 2011, Copyright (c) 2011, TypeTogether (www.type-together.com), with Reserved Font Names "Abril" and "Abril Fatface"
+
+Ácrata
+  Copyright (c) 2020. Las Serifas: Aspacia Kusulas, Karla Mateos, Romina Hernandez, Sandra Morales y Tamara Segura.
+
+Almendra
+  Copyright (c) 2011-2012, Ana Sanfelippo (anasanfe@gmail.com), with Reserved Font Name 'Almendra'
+
+Almendra Display
+  Copyright (c) 2011-2012, Ana Sanfelippo (anasanfe@gmail.com), with Reserved Font Name 'Almendra'
+
+Amarante
+  Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com) with Reserved Font Name "Amarante".
+
+Amaranth
+  Copyright (c) 2011 by Gesine Todt. All rights reserved.
+
+Andada
+  Copyright (c) 2011-2012, Carolina Giovagnoli (huertatipografica.com.ar), with Reserved Font Name 'Andada'
+
+Anthony
+  Copyright (c) 2020, Sun Young Oh (hello@sunyoungoh.com).
+
+Arbutus Slab
+  Copyright (c) 2012 by Sorkin Type Co.. All rights reserved.
+
+Armata
+  Copyright (c) 2012, Sorkin Type Co (www.sorkintype.com) with Reserved Font Name "Armata"
+
+Asadera
+  Copyright (c) 2020, Las Plebes: Mónica Elizabeth Munguía Cejudo, Rebeca Anaya Martinez, Jassiel Rivera Arreola, Karla P. Pasten López and Nitzchia Elena Díaz Zazueta.
+
+Asul
+  Copyright (c) 2011, Mariela Monsalve (marmonsalve@gmail.com), with Reserved Font Name "Asul"
+
+Bitter
+  Copyright (c) 2011, Sol Matas (www.huertatipografica.com.ar), with Reserved Font Name "Bitter"
+
+Caladea
+  Copyright 2012 The Caladea Project Authors (https://github.com/huertatipografica/Caladea)
+
+Cambay
+  Copyright (c) 2014 Pooja Saxena (www.poojasaxena.in)
+
+Cambo
+  Copyright (c) 2011, Carolina Giovagnoli (caro@huertatipografica.com.ar), Copyright (c) 2011, Andres Torresi (andres@huertatipografica.com.ar), with Reserved Font Name Cambo.
+
+Cantata One
+  Copyright (c) 2011-2012, Sorkin Type Co (www.sorkintype.com) with Reserved Font Name "Cantata"
+
+Capriola
+  Copyright (c) 2012, Sorkin Type Co (www.sorkintype.com) with Reserved Font Name "Capriola".
+
+Catamaran
+  Copyright 2014 Pria Ravichandran (pria.ravichandran@gmail.com)
+
+Cherry Swash
+  Copyright (c) 2012, Natalia Kasatkina (kasatkinanataliya@gmail.com)
+
+Cirrus Cumulus
+  Copyright (c), 16/05/2020, détentrice des droits d’auteure Clara Sambot, @clara_sambot, clarasambot@gmail.com, avec nom de police réservé CirrusCumulus.
+
+Coconat
+  Copyright © 2023, Collletttivo (https://www.collletttivo.it/ | collletttivo@gmail.com)
+
+Compagnon Light & Roman
+  Copyright (c) 2018 Juliette Duhé, Léa Pradine
+
+Compagnon Bold
+  Copyright (c) 2018 Chloé Lozano
+
+Courgette
+  Copyright (c) 2012, Sorkin Type Co (www.sorkintype.com) with Reserved Font Name "Courgette".
+
+Dauphine
+  Copyright (C) Avril 2013 Charles Mazé & Coline Sunier (www.cataloged.cc), <stdin> (Alexandre Leray & Stéphanie Vilayphiou)
+
+Degheest Abordage
+  Copyright (c) 2021, Eugénie Bidaut (www.eugéniebidaut.eu | eugenie.bidaut@protonmail.com), with Reserved Font Name Latitude, Équateur, Abordage.
+
+Degheest Director
+  Copyright (c) 2021, Justine Herbel (www.justineherbel.com | justineherbel@hotmail.fr), Copyright (c) 2021, May Jolivet (mayjolivet@outlook.fr), with Reserved Font Name Director.
+
+Degheest Latitude
+  Copyright (c) 2021, Eugénie Bidaut (www.eugéniebidaut.eu | eugenie.bidaut@protonmail.com), with Reserved Font Name Latitude, Équateur, Abordage.
+
+Degheest Louise
+  Copyright (c) 2021, Luna Delabre (delabre.lou@gmail.com), Copyright (c) 2021, Camille Depalle (camille.depalle@gmail.com), with Reserved Font Name Louise.
+
+Degheest FT88
+  Copyright (c) 2021, Oriane Charvieux (www.orianecharvieux.fr | oriane.charvieux@gmail.com), Copyright (c) 2021, Mandy Elbé (mdy.elbe@gmail.com), with Reserved Font Name FT88.
+
+Degheest Basalte
+  Copyright (c) 2021, Benjamin Gomez (www.depli-ds.com | b.gomez@depli-ds.com), with Reserved Font Name Basalte.
+
+Delius
+  Copyright (c) 2010 by Natalia Raices. All rights reserved.
+  Copyright (c) 2010, 2011, Natalia Raices<nraices@gmail.com>, with Reserved Font Name "Delius" "Delius Unicase" "Delius Swash Caps".
+
+Fjord One
+  Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com) with Reserved Font Names "Fjord" and "Fjord One"
+
+Fraunces
+  Copyright 2020 The Fraunces Project Authors (github.com/undercasetype/Fraunces)
+
+Fredoka One
+  Copyright (c) 2011 Milena B Brandao (milenabbrandao@gmail.com), with Reserved Font Name "Fredoka"
+
+Gemunu Libre ෴
+  Copyright (c) 1996-2015 Pushpananda Ekanayake (pushpanandae@gmail.com) Copyright (c) 2015 Sol Matas (sol@sonnenshine.com.ar) Copyright (c) 2015 Mooniak (hello@mooniak.com)
+
+Gudea
+  Copyright (c) 2012, Agustina Mingote (agustinamingote@gmail.com), with Reserved Font Names "Gudea"
+
+Happy Monkey
+  Copyright (c) 2011 by Brenda Gallo (gbrenda1987@gmail.com), with Reserved Font Name "Happy Monkey".
+
+Harmattan
+  Copyright (c) 2007-2008, The C&MA Guinea Fulbe Team; Copyright renewed 2011-2012, George W. Nuss (http://www.fulbefouta.com), with the Reserved Font Name "Fouta". Copyright (c) 2004-2015, SIL International (http://scripts.sil.org), with Reserved Font Names 'Andika' and 'SIL'. Copyright (c) 2014-2015, SIL International (http://www.sil.org/). with Reserved Font Names "Harmattan" and "SIL".
+
+Hind
+  Copyright (c) 2014 Indian Type Foundry (info@indiantypefoundry.com)
+
+Inclusive Sans
+  Copyright 2024 The Inclusive Sans Project Authors (https://github.com/LivKing/Inclusive-Sans)
+
+Inika
+  Copyright (c) 2011 by Constanza Artigas Preller. All rights reserved.
+
+Junction
+  Copyright (c) 2010 by Caroline Hadilaksono. All rights reserved.
+
+Kaeru Kaeru
+  Copyright (c) 2019, NoFoundry, Velvetyne Type Foundry.
+
+Karma
+  Copyright 2014 Indian Type Foundry. All rights reserved.
+
+Keania One
+  Copyright (c) 2012, Julia Petretta (julia.petretta@googlemail.com), with Reserved Font Name 'Keania'
+
+Khula
+  Copyright (c) 2014, Erin McLaughlin (hello@erinmclaughlin.com). Digitized data copyright 2010, Google Corporation.
+
+Kotta One
+  Copyright (c) 2012 by Ania Kruk (hello@aniakruk.com), with Reserved Font Name "Kotta"
+
+Kreon
+  Copyright (c) 2010 by Julia Petretta (www.juliapetretta.com), with Reserved Font Name "Kreon".
+
+Krona One
+  Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com) with Reserved Font Name "Krona".
+
+League Gothic
+  Copyright (c) 2012 by The League of Moveable Type.
+  Copyright (c) 2009-2011, The League of Moveable Type.
+
+League Spartan
+  Copyright (c) The League of Moveable Type (https://www.theleagueofmoveabletype.com/league-spartan)
+
+Lily Script One
+  Copyright (c) 2012, Julia Petretta (www.juliapetretta.com julia.petretta@googlemail.com), with Reserved Font Name 'Lily'
+
+Literata
+  Copyright 2017 The Literata Project Authors (https://github.com/googlefonts/literata)
+
+Lexend
+  Copyright 2019 The Lexend Project Authors (https://github.com/ThomasJockin/lexend)
+
+Lusitana
+  Copyright (c) 2011 by Ana Paula Megda (www.anamegda.com|anapbm@gmail.com), with Reserved Font Name Lusitana.
+
+Marvel
+  Copyright (c) 2011, Carolina Trebol <ca@fromzero.org>, with Reserved Font Name "Marvel".
+
+Mon Hugo In & Out
+  Copyright (c) Vika Usmanova (MontiFonti), http://montifonti.tilda.ws/.
+  Note: the upstream font and license file carry no copyright notice; this
+  line records the designer and foundry named in the font metadata.
+
+Mon Trappist
+  Copyright (c) 2020 by Vika Usmanova.
+
+Montaga
+  Copyright (c) 2011, Alejandra Rodriguez (ale_guez@yahoo.com.ar http://twitter.com/ale_guez), with Reserved Font Name "Montaga"
+
+Montserrat
+  Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)
+
+Montserrat Alternates
+  Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)
+
+Ovo
+  Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com) with Reserved Font Name "Ovo".
+
+Oleo Script
+  Copyright (c) 2012, Soytutype (contact@soytutype.com.ar|soytutype@gmail.com), with reserved fontname 'Oleo'
+
+Oleo Script Swash Caps
+  Copyright (c) 2012, Soytutype (contact@soytutype.com.ar|soytutype@gmail.com), with reserved fontname 'Oleo'
+
+Ortica
+  Copyright © 2023, Collletttivo (https://www.collletttivo.it/ | collletttivo@gmail.com)
+
+Palanquin & Palanquin Dark
+  Copyright 2014 Pria Ravichandran (pria.ravichandran@gmail.com)
+
+Pinyon Script
+  Copyright (c) 2010 by Sorkin Type Co with Reserved Font Name Pinyon Script.
+
+PLEASURE ABC
+  Copyright 2023 Wondering Woman AKA Maximiliane Schmid www.maximilianeschmid.de
+
+Poller One
+  Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com) with Reserved Font Names "Poller" and "Poller One".
+
+Pompiere
+  Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com) with Reserved Font Name "Pompiere".
+
+PT Sans
+  Copyright © 2009 ParaType Ltd. All rights reserved.
+
+PT Serif
+  Copyright © 2010 ParaType Ltd. All rights reserved.
+
+Quando
+  Copyright (c) 2011-2012, Sorkin Type Co (www.sorkintype.com) with Reserved Font Name "Quando"
+
+Rasa
+  Copyright (c) 2015 by Rosetta Type Foundry s.r.o. (info@rosettatype.com).
+
+Ruda
+  Copyright (c) 2011, Mariela Monsalve (marmonsalve@gmail.com), Copyright (c) 2011, Angelina Sanchez (ange_dg@yahoo.com.ar), With Reserved Font Name "Ruda"
+
+Signika
+  Copyright (c) 2011 by Anna Giedrys (http://ancymonic.com), with Reserved Font Names "Signika".
+
+Sniglet
+  Copyright (c) 2008, Haley Fiege (haley@kingdomofawesome.com), Copyright (c) 2012, Brenda Gallo (gbrenda1987@gmail.com) Copyright (c) 2013, Pablo Impallari (www.impallari.com|impallari@gmail.com), with no Reserved Font Name.
+
+Spinnaker
+  Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com) with Reserved Font Name "Spinnaker".
+
+Tauri
+  Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com) with Reserved Font Name 'Tauri'.
+
+TorreFarfan
+  Copyright (c) 2019 by Estefanía González Sánchez. All rights reserved.
+
+Trueno
+  Copyright (c) 2011-2015, Julieta Ulanovsky (julieta.ulanovsky@gmail.com), Design Modifications and new Weights 2015, Jasper @ Cannot Into Space Fonts (cannotintospacefonts@gmail.com).
+  Copyright © 2014 by Julieta Ulanovsky. All rights reserved.
+
+Tulpen One
+  Copyright (c) 2011, Naima Ben Ayed, with Reserved Font Names "Tulpen" and "Tulpen One".
+
+Typefesse
+  Copyright © 2019, Océane Juvin <oceane-j@laposte.net>, Velvetyne Type Foundry
+
+Vast Shadow
+  Copyright (c) 2010 by Sorkin Type Co with Reserved Font Name Vast and Vast Shadow.
+
+Voltaire
+  Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com) with Reserved Font Names "Voltaire" and "Voltaire One".
+
+Yaldevi
+  Copyright (c) 2015-2016 Mooniak (hello@mooniak.com) Copyright (c) 2015 Sol Matas (sol@sonnenshine.com.ar)
+
+Yatra One
+  Copyright 2014 The Yatra Project Authors.
+
+Zarathustra
+  Copyright (c) 2016, Lorene Ceccon <http://movable.space> with Reserved Font Name "Zarathustra".
+
+========================================================================
+Other licenses
+========================================================================
+
+NotCourierSans
+  Copyright (C) 2008 OSP (Ludivine Loiseau). Copyright (URW)++, Copyright 1999 by (URW)++ Design & Development; Cyrillic glyphs added by Valek Filippov (C) 2001-2005.
+  License: GNU General Public License v2 with a font exception. See NotCourierSans-GPL-2.0.txt in this directory.
+
+========================================================================
+SIL Open Font License 1.1
+========================================================================
+
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.

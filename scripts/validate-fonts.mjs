@@ -163,6 +163,37 @@ for (const font of data.filter((record) => record.assetsPending)) {
   warn(`${font.id}: assets pending`)
 }
 
+if (!SKIP_ASSETS) {
+  const oflPath = join(FONT_DIR, 'OFL.txt')
+  const oflText = existsSync(oflPath) ? readFileSync(oflPath, 'utf8') : ''
+  if (!oflText) {
+    fail('missing public/fonts/OFL.txt')
+  } else {
+    if (!oflText.includes('SIL OPEN FONT LICENSE Version 1.1')) {
+      fail('public/fonts/OFL.txt: missing the OFL text')
+    }
+    for (const font of data.filter(
+      (record) => record.license?.id === 'OFL-1.1',
+    )) {
+      if (!oflText.includes(font.name)) {
+        fail(`${font.id}: missing copyright notice in public/fonts/OFL.txt`)
+      }
+    }
+  }
+
+  if (
+    data.some((record) => record.license?.id === 'GPL-2.0-with-font-exception')
+  ) {
+    const gplPath = join(FONT_DIR, 'NotCourierSans-GPL-2.0.txt')
+    const gplText = existsSync(gplPath) ? readFileSync(gplPath, 'utf8') : ''
+    if (!gplText) {
+      fail('missing public/fonts/NotCourierSans-GPL-2.0.txt')
+    } else if (!gplText.includes('GNU GENERAL PUBLIC LICENSE')) {
+      fail('public/fonts/NotCourierSans-GPL-2.0.txt: missing the GPL text')
+    }
+  }
+}
+
 const familyGroups = new Set(data.map((font) => font.familyGroup))
 const categoryCounts = {}
 const licenseCounts = {}

@@ -29,6 +29,24 @@ export default function AboutPage() {
           covered by the fonts&apos; licenses.
         </p>
         <p className="text-muted">
+          The copyright notices and the full{' '}
+          <a
+            className="underline decoration-rule underline-offset-4 hover:text-accent hover:decoration-accent"
+            href="/fonts/OFL.txt"
+          >
+            SIL Open Font License 1.1
+          </a>{' '}
+          text ship with the fonts. NotCourierSans is licensed under the GPL v2
+          with a font exception; its notice and the{' '}
+          <a
+            className="underline decoration-rule underline-offset-4 hover:text-accent hover:decoration-accent"
+            href="/fonts/NotCourierSans-GPL-2.0.txt"
+          >
+            GPL v2 text
+          </a>{' '}
+          ship alongside them.
+        </p>
+        <p className="text-muted">
           The catalogue data and the fonts are imported from the original site
           and the public{' '}
           <a
