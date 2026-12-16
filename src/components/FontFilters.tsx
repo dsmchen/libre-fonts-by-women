@@ -96,7 +96,7 @@ export function FontFilters({
               <path d="m16 16 4 4" />
             </svg>
             <input
-              aria-keyshortcuts="Meta+K Control+K / Escape"
+              aria-keyshortcuts="Meta+K Control+K Escape"
               className="min-w-0 flex-1 bg-transparent text-sm placeholder:text-muted focus:outline-none min-[400px]:text-base lg:text-lg"
               onChange={(event) => onQueryChange(event.target.value)}
               onKeyDown={(event) => {
