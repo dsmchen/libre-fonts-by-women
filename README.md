@@ -44,8 +44,8 @@ variable is missing.
   `NotCourierSans-GPL-2.0.txt`
 - `scripts/` — import, download, validation, export checks, and sitemap
   generation
-- `tests/` — Vitest tests for search, related fonts, metadata helpers and the
-  search field shortcuts
+- `tests/` — Vitest tests for search, related fonts, metadata helpers,
+  keyboard shortcuts and interactive components
 
 ## License
 
