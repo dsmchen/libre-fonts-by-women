@@ -9,6 +9,7 @@ import type { NavFont } from '@/components/FontNav'
 import { FontSpecimen } from '@/components/FontSpecimen'
 import { RelatedFonts } from '@/components/RelatedFonts'
 import { linkLabel, truncate } from '@/lib/font-links'
+import { OG_IMAGE } from '@/lib/og'
 import { getDesignerSiblings, getFamilySiblings } from '@/lib/related-fonts'
 
 const fonts = fontData as unknown as FontRecord[]
@@ -56,8 +57,14 @@ export async function generateMetadata({
       siteName: 'Libre Fonts by Women',
       type: 'article',
       url: `/fonts/${font.id}/`,
+      images: [OG_IMAGE],
     },
-    twitter: { card: 'summary', title: font.name, description },
+    twitter: {
+      card: 'summary_large_image',
+      title: font.name,
+      description,
+      images: [OG_IMAGE],
+    },
   }
 }
 

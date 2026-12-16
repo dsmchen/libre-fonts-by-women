@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
 import { SiteFooter } from '@/components/SiteFooter'
 import { SiteHeader } from '@/components/SiteHeader'
+import { OG_IMAGE } from '@/lib/og'
 import { resolveSiteUrl } from '@/lib/site-url'
 import './globals.css'
 
@@ -15,6 +16,15 @@ export const metadata: Metadata = {
   },
   description:
     'A catalogue of libre fonts by women designers, based on Badass Libre Fonts by Womxn (2018).',
+  openGraph: {
+    type: 'website',
+    siteName: 'Libre Fonts by Women',
+    images: [OG_IMAGE],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    images: [OG_IMAGE],
+  },
 }
 
 export default function RootLayout({ children }: { children: ReactNode }) {

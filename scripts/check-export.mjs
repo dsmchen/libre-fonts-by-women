@@ -66,12 +66,29 @@ for (const page of [
   '404.html',
   'sitemap.xml',
   'robots.txt',
+  'og.png',
 ]) {
   if (!exists(join(OUT_DIR, page))) fail(`missing out/${page}`)
 }
 for (const font of data) {
   if (!exists(join(OUT_DIR, 'fonts', font.id, 'index.html'))) {
     fail(`missing page out/fonts/${font.id}/index.html`)
+  }
+}
+
+// The Open Graph image is a 1200×630 PNG.
+const ogPath = join(OUT_DIR, 'og.png')
+if (exists(ogPath)) {
+  const png = readFileSync(ogPath)
+  const signature = png.subarray(0, 8).toString('hex')
+  if (signature !== '89504e470d0a1a0a') {
+    fail('out/og.png: not a PNG')
+  } else {
+    const width = png.readUInt32BE(16)
+    const height = png.readUInt32BE(20)
+    if (width !== 1200 || height !== 630) {
+      fail(`out/og.png: expected 1200x630, found ${width}x${height}`)
+    }
   }
 }
 
@@ -159,6 +176,9 @@ for (const file of htmlFiles) {
 
   if (!html.includes(ATTRIBUTION)) {
     fail(`out/${file}: missing the attribution "${ATTRIBUTION}"`)
+  }
+  if (!html.includes('property="og:image"') || !html.includes('/og.png')) {
+    fail(`out/${file}: missing the Open Graph image`)
   }
 
   const links = [
