@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from 'react'
 import type { ReactNode } from 'react'
 import { INDEX_URL_KEY } from '@/lib/font-index'
 import type { FontIndexEntry } from '@/lib/font-index'
+import { FontDescription } from './FontDescription'
 
 function rememberIndexUrl() {
   try {
@@ -74,7 +75,10 @@ export function FontRow({
             {font.designers.join(', ')}
           </span>
           <span className="mt-2 line-clamp-2 block max-w-2xl text-sm leading-relaxed text-muted">
-            {font.description}
+            <FontDescription
+              parts={font.descriptionParts}
+              text={font.description}
+            />
           </span>
         </span>
 

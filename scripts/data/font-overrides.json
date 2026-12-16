@@ -52,6 +52,10 @@
     },
     "dauphine": {
       "name": "Dauphine",
+      "descriptionLanguage": {
+        "lang": "fr",
+        "through": "plusieurs niveaux de lecture."
+      },
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
@@ -624,6 +628,10 @@
       }
     },
     "cirruscumulus": {
+      "descriptionLanguage": {
+        "lang": "fr",
+        "through": "glyphes inclusifs et non-binaires."
+      },
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",

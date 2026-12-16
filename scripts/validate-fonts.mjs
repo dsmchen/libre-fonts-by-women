@@ -50,6 +50,30 @@ for (const font of data) {
   if (!Array.isArray(font.designers) || font.designers.length === 0)
     fail(`${label}: no designers`)
   if (!font.description?.trim()) fail(`${label}: empty description`)
+  if (font.descriptionParts !== undefined) {
+    if (
+      !Array.isArray(font.descriptionParts) ||
+      font.descriptionParts.length === 0
+    ) {
+      fail(`${label}: descriptionParts must be a non-empty array`)
+    } else {
+      if (
+        font.descriptionParts.map((part) => part.text).join('') !==
+        font.description
+      ) {
+        fail(`${label}: descriptionParts do not concatenate to description`)
+      }
+      for (const part of font.descriptionParts) {
+        if (typeof part.text !== 'string' || !part.text)
+          fail(`${label}: empty description part`)
+        if (
+          part.lang !== undefined &&
+          !/^[a-z]{2,3}(-[A-Za-z0-9]+)*$/.test(part.lang)
+        )
+          fail(`${label}: invalid description language ${part.lang}`)
+      }
+    }
+  }
   if (font.status !== 'published' && font.status !== 'placeholder')
     fail(`${label}: invalid status`)
 

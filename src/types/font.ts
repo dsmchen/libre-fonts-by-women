@@ -35,6 +35,13 @@ export type FontFace = {
   style: FontFaceStyle
 }
 
+export type DescriptionPart = {
+  /** Verbatim slice of the description. */
+  text: string
+  /** BCP 47 language tag for this slice, e.g. "fr". */
+  lang?: string
+}
+
 export type FontRecord = {
   /** Stable kebab-case identifier derived from the source slug. */
   id: string
@@ -51,6 +58,8 @@ export type FontRecord = {
   familyGroup: string
   /** Verbatim description from the source, whitespace-normalised. */
   description: string
+  /** Description split by language so mixed-language text can be marked up. */
+  descriptionParts?: DescriptionPart[]
   /** Style/weight note shown separately by the original site. */
   stylesNote?: string
   /** Font family used to render the specimen. */

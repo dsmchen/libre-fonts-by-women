@@ -1,8 +1,11 @@
+import type { DescriptionPart } from '@/types/font'
+
 export type FontIndexEntry = {
   id: string
   name: string
   designers: string[]
   description: string
+  descriptionParts?: DescriptionPart[]
   category: string
   scripts: string[]
   project?: string

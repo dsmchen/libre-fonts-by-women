@@ -11,6 +11,7 @@ const entries: FontIndexEntry[] = fonts.map((font) => ({
   name: font.name,
   designers: font.designers,
   description: font.description,
+  descriptionParts: font.descriptionParts,
   category: font.category,
   scripts: font.scripts,
   project: font.project,

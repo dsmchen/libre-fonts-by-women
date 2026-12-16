@@ -46,6 +46,13 @@ The dataset keeps the original description verbatim. `name` and `designers` are
 parsed from that text and reviewed against `scripts/data/font-overrides.json`; overrides win.
 `stylesNote` contains the site's separate weight/style note.
 
+Descriptions that start in another language keep their verbatim text and gain a
+`descriptionParts` array so the site can mark those passages with `lang`. The
+split is declared in `scripts/data/font-overrides.json` as
+`descriptionLanguage: { lang, through }`, where `through` is the last fragment
+of the foreign-language passage; the importer fails if that fragment is missing
+from the source description.
+
 ### Enrichment
 
 Each record also carries fields used for filtering and grouping:

@@ -364,6 +364,20 @@ function parseFaces(css) {
   return faces
 }
 
+function splitDescription(description, spec, id) {
+  if (!spec) return undefined
+  const index = description.indexOf(spec.through)
+  if (index === -1) {
+    throw new Error(
+      `${id}: descriptionLanguage marker not found in description: ${spec.through}`,
+    )
+  }
+  const cut = index + spec.through.length
+  const parts = [{ text: description.slice(0, cut), lang: spec.lang }]
+  if (cut < description.length) parts.push({ text: description.slice(cut) })
+  return parts
+}
+
 function main() {
   console.log('Reading archived sources…')
   if (!existsSync(CACHE)) mkdirSync(CACHE, { recursive: true })
@@ -438,6 +452,11 @@ function main() {
           enrichment.scripts?.[id] ?? scriptsFromSubsets(google?.subsets),
         familyGroup: enrichment.familyGroups?.[id] ?? id,
         description: entry.description,
+        descriptionParts: splitDescription(
+          entry.description,
+          override.descriptionLanguage,
+          id,
+        ),
         stylesNote: override.stylesNote ?? archive.notes.get(slug),
         specimenFamily: specimenFamily ?? undefined,
         links: entry.links,

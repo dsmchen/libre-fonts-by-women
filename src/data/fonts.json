@@ -1014,6 +1014,15 @@
     "scripts": ["Latin"],
     "familyGroup": "cirruscumulus",
     "description": "Cirrus Cumulus, dessinée par Clara Sambot, est une typographie sans courbes mais avec plusieurs alternatives au point médian et des glyphes inclusifs et non-binaires. CirrusCumulus by Clara Sambot was designed without using curves and is a hybridization of two styles: it has a lineal-style lowercase set, as well as a script-like uppercase set, while some glyphs adopt italic forms which produce unusual combinations, arabesques and ligatures. CirrusCumulus includes a large panel of characters that can be used to draw figures, shapes or patterns, a variable ligature system, and many non-binary and inclusive glyphs.",
+    "descriptionParts": [
+      {
+        "text": "Cirrus Cumulus, dessinée par Clara Sambot, est une typographie sans courbes mais avec plusieurs alternatives au point médian et des glyphes inclusifs et non-binaires.",
+        "lang": "fr"
+      },
+      {
+        "text": " CirrusCumulus by Clara Sambot was designed without using curves and is a hybridization of two styles: it has a lineal-style lowercase set, as well as a script-like uppercase set, while some glyphs adopt italic forms which produce unusual combinations, arabesques and ligatures. CirrusCumulus includes a large panel of characters that can be used to draw figures, shapes or patterns, a variable ligature system, and many non-binary and inclusive glyphs."
+      }
+    ],
     "specimenFamily": "cirruscumulus",
     "links": [
       {
@@ -1207,6 +1216,15 @@
     "scripts": ["Latin"],
     "familyGroup": "dauphine",
     "description": "Dauphine regular et italic (et Dingbats, …), dessinée par Coline Sunier, Stéphanie Vilayphiou, Alexandre Leray et Charles Mazé dans le contexte de la nouvelle identité de l'ÉSAD Valence, est une typographie sans sérif basée sur des lettrages relevés sur des cartographies de la fin du XIXe siècle jusqu’au milieu du XXe siècle, et conçue d’après des modèles pour dessinateurs industriels ou cartographes français et américains. La graisse et les formes de la Dauphine se rapprochent des signes mono-linéaires utilisés en cartographie tout en faisant référence aux modèles destinés à l’apprentissage de l’écriture par le squelette des lettres. La Dauphine est l’unique typographie de l’identité visuelle et est utilisée sur l’ensemble des supports. Elle se compose d’un romain, d’une italique (romain penché) et de dingbats dans une graisse moyenne. Afin de créer différents niveaux de lecture en référence à la cartographie, la Dauphine possède un set de caractères en exposant. Ainsi, à partir d’un même dessin, d’une même graisse et d’un même corps, il est possible d'obtenir plusieurs niveaux de lecture. Regular, Italic, Dingbats, Superior.",
+    "descriptionParts": [
+      {
+        "text": "Dauphine regular et italic (et Dingbats, …), dessinée par Coline Sunier, Stéphanie Vilayphiou, Alexandre Leray et Charles Mazé dans le contexte de la nouvelle identité de l'ÉSAD Valence, est une typographie sans sérif basée sur des lettrages relevés sur des cartographies de la fin du XIXe siècle jusqu’au milieu du XXe siècle, et conçue d’après des modèles pour dessinateurs industriels ou cartographes français et américains. La graisse et les formes de la Dauphine se rapprochent des signes mono-linéaires utilisés en cartographie tout en faisant référence aux modèles destinés à l’apprentissage de l’écriture par le squelette des lettres. La Dauphine est l’unique typographie de l’identité visuelle et est utilisée sur l’ensemble des supports. Elle se compose d’un romain, d’une italique (romain penché) et de dingbats dans une graisse moyenne. Afin de créer différents niveaux de lecture en référence à la cartographie, la Dauphine possède un set de caractères en exposant. Ainsi, à partir d’un même dessin, d’une même graisse et d’un même corps, il est possible d'obtenir plusieurs niveaux de lecture.",
+        "lang": "fr"
+      },
+      {
+        "text": " Regular, Italic, Dingbats, Superior."
+      }
+    ],
     "specimenFamily": "dauphine",
     "links": [
       {

@@ -7,6 +7,7 @@ import { BackToIndex } from '@/components/BackToIndex'
 import { FontNav } from '@/components/FontNav'
 import type { NavFont } from '@/components/FontNav'
 import { FontSpecimen } from '@/components/FontSpecimen'
+import { FontDescription } from '@/components/FontDescription'
 import { RelatedFonts } from '@/components/RelatedFonts'
 import { linkLabel, truncate } from '@/lib/font-links'
 import { OG_IMAGE } from '@/lib/og'
@@ -204,7 +205,10 @@ export default async function FontPage({ params }: FontPageProps) {
           About
         </h2>
         <p className="mt-4 max-w-2xl text-lg leading-relaxed">
-          {font.description}
+          <FontDescription
+            parts={font.descriptionParts}
+            text={font.description}
+          />
         </p>
       </section>
 
