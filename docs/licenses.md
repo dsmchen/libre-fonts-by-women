@@ -1,7 +1,9 @@
 # Font licenses
 
 The font files in `public/fonts/` are redistributed under the licenses chosen by
-their designers and foundries. This project does not relicense them.
+their designers and foundries. This project does not relicense them. The site's
+own source code is separate: it is released under the MIT License in
+[`LICENSE`](../LICENSE), which does not apply to the fonts.
 
 License metadata lives in `scripts/data/font-overrides.json` and is copied into
 `src/data/fonts.json` by `npm run data:import`. `npm run data:validate` requires

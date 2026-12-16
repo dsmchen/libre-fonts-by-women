@@ -44,6 +44,13 @@ variable is missing.
 - `scripts/` — import, download, validation, export checks, and sitemap
   generation
 
+## License
+
+The site's code is released under the [MIT License](LICENSE). That license does
+not cover the vendored fonts in `public/fonts/`, which stay under the licenses
+chosen by their designers and foundries; see
+[`docs/licenses.md`](docs/licenses.md).
+
 ## Documentation
 
 See [`docs/font-import.md`](docs/font-import.md) for how the catalogue is
