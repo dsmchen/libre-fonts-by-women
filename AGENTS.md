@@ -50,4 +50,5 @@ Verify before committing:
 
 ```sh
 npm run lint && npm run format:check && npm run data:validate && npm run build
+npm run check:export
 ```

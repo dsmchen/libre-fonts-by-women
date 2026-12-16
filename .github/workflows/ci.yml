@@ -31,3 +31,5 @@ jobs:
         run: npm run data:validate
       - name: Build
         run: npm run build
+      - name: Check the export
+        run: npm run check:export

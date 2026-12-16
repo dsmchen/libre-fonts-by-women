@@ -18,6 +18,7 @@ npm install
 npm run dev              # local development
 npm run build            # static export to out/
 npm run preview          # serve out/ (npx serve, downloaded on demand)
+npm run check:export     # QA the exported out/ after a build
 npm run lint
 npm run format:check
 
@@ -40,7 +41,8 @@ variable is missing.
 - `src/styles/font-faces.css` — generated `@font-face` manifest
 - `public/fonts/` — vendored font files, with `OFL.txt` and
   `NotCourierSans-GPL-2.0.txt`
-- `scripts/` — import, download, validation, and sitemap generation
+- `scripts/` — import, download, validation, export checks, and sitemap
+  generation
 
 ## Documentation
 
