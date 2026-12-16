@@ -70,14 +70,14 @@
         "style": "normal"
       },
       {
-        "family": "abhaya_librebold",
-        "file": "abhayalibre-bold-webfont.woff2",
-        "weight": 700,
+        "family": "abhaya_libresemibold",
+        "file": "abhayalibre-semibold-webfont.woff2",
+        "weight": 600,
         "style": "normal"
       },
       {
-        "family": "abhaya_libresemibold",
-        "file": "abhayalibre-semibold-webfont.woff2",
+        "family": "abhaya_librebold",
+        "file": "abhayalibre-bold-webfont.woff2",
         "weight": 700,
         "style": "normal"
       },
@@ -924,14 +924,14 @@
         "style": "normal"
       },
       {
-        "family": "catamaranbold",
-        "file": "catamaran-bold-webfont.woff2",
-        "weight": 700,
+        "family": "catamaransemibold",
+        "file": "catamaran-semibold-webfont.woff2",
+        "weight": 600,
         "style": "normal"
       },
       {
-        "family": "catamaransemibold",
-        "file": "catamaran-semibold-webfont.woff2",
+        "family": "catamaranbold",
+        "file": "catamaran-bold-webfont.woff2",
         "weight": 700,
         "style": "normal"
       },
@@ -1969,14 +1969,14 @@
         "style": "normal"
       },
       {
-        "family": "hindbold",
-        "file": "hind-bold-webfont.woff2",
-        "weight": 700,
+        "family": "hindsemibold",
+        "file": "hind-semibold-webfont.woff2",
+        "weight": 600,
         "style": "normal"
       },
       {
-        "family": "hindsemibold",
-        "file": "hind-semibold-webfont.woff2",
+        "family": "hindbold",
+        "file": "hind-bold-webfont.woff2",
         "weight": 700,
         "style": "normal"
       }
@@ -2018,7 +2018,7 @@
       {
         "family": "inclusive-sans",
         "file": "InclusiveSans-SemiBoldItalic.woff2",
-        "weight": 700,
+        "weight": 600,
         "style": "italic"
       }
     ],
@@ -2195,14 +2195,14 @@
         "style": "normal"
       },
       {
-        "family": "karmabold",
-        "file": "karma-bold-webfont.woff2",
-        "weight": 700,
+        "family": "karmasemibold",
+        "file": "karma-semibold-webfont.woff2",
+        "weight": 600,
         "style": "normal"
       },
       {
-        "family": "karmasemibold",
-        "file": "karma-semibold-webfont.woff2",
+        "family": "karmabold",
+        "file": "karma-bold-webfont.woff2",
         "weight": 700,
         "style": "normal"
       }
@@ -2281,14 +2281,14 @@
         "style": "normal"
       },
       {
-        "family": "khulabold",
-        "file": "khula-bold-webfont.woff2",
-        "weight": 700,
+        "family": "khulasemibold",
+        "file": "khula-semibold-webfont.woff2",
+        "weight": 600,
         "style": "normal"
       },
       {
-        "family": "khulasemibold",
-        "file": "khula-semibold-webfont.woff2",
+        "family": "khulabold",
+        "file": "khula-bold-webfont.woff2",
         "weight": 700,
         "style": "normal"
       },
@@ -2968,26 +2968,26 @@
         "style": "normal"
       },
       {
+        "family": "montserratsemibold_italic",
+        "file": "montserrat-semibolditalic-webfont.woff2",
+        "weight": 600,
+        "style": "italic"
+      },
+      {
+        "family": "montserratsemibold",
+        "file": "montserrat-semibold-webfont.woff2",
+        "weight": 600,
+        "style": "normal"
+      },
+      {
         "family": "montserratbold_italic",
         "file": "montserrat-bolditalic-webfont.woff2",
         "weight": 700,
         "style": "italic"
       },
       {
-        "family": "montserratsemibold_italic",
-        "file": "montserrat-semibolditalic-webfont.woff2",
-        "weight": 700,
-        "style": "italic"
-      },
-      {
         "family": "montserratbold",
         "file": "montserrat-bold-webfont.woff2",
-        "weight": 700,
-        "style": "normal"
-      },
-      {
-        "family": "montserratsemibold",
-        "file": "montserrat-semibold-webfont.woff2",
         "weight": 700,
         "style": "normal"
       },
@@ -3116,26 +3116,26 @@
         "style": "normal"
       },
       {
+        "family": "montserrat_alternatesSBdIt",
+        "file": "montserratalternates-semibolditalic-webfont.woff2",
+        "weight": 600,
+        "style": "italic"
+      },
+      {
+        "family": "montserrat_alternatessemibold",
+        "file": "montserratalternates-semibold-webfont.woff2",
+        "weight": 600,
+        "style": "normal"
+      },
+      {
         "family": "montserrat_alternatesBdIt",
         "file": "montserratalternates-bolditalic-webfont.woff2",
         "weight": 700,
         "style": "italic"
       },
       {
-        "family": "montserrat_alternatesSBdIt",
-        "file": "montserratalternates-semibolditalic-webfont.woff2",
-        "weight": 700,
-        "style": "italic"
-      },
-      {
         "family": "montserrat_alternatesbold",
         "file": "montserratalternates-bold-webfont.woff2",
-        "weight": 700,
-        "style": "normal"
-      },
-      {
-        "family": "montserrat_alternatessemibold",
-        "file": "montserratalternates-semibold-webfont.woff2",
         "weight": 700,
         "style": "normal"
       },
@@ -3428,26 +3428,26 @@
         "style": "normal"
       },
       {
+        "family": "palanquinsemibold",
+        "file": "palanquin-semibold-webfont.woff2",
+        "weight": 600,
+        "style": "normal"
+      },
+      {
+        "family": "palanquin_darksemibold",
+        "file": "palanquindark-semibold-webfont.woff2",
+        "weight": 600,
+        "style": "normal"
+      },
+      {
         "family": "palanquinbold",
         "file": "palanquin-bold-webfont.woff2",
         "weight": 700,
         "style": "normal"
       },
       {
-        "family": "palanquinsemibold",
-        "file": "palanquin-semibold-webfont.woff2",
-        "weight": 700,
-        "style": "normal"
-      },
-      {
         "family": "palanquin_darkbold",
         "file": "palanquindark-bold-webfont.woff2",
-        "weight": 700,
-        "style": "normal"
-      },
-      {
-        "family": "palanquin_darksemibold",
-        "file": "palanquindark-semibold-webfont.woff2",
         "weight": 700,
         "style": "normal"
       }
@@ -3788,14 +3788,14 @@
         "style": "normal"
       },
       {
-        "family": "rasabold",
-        "file": "rasa-bold-webfont.woff2",
-        "weight": 700,
+        "family": "rasasemibold",
+        "file": "rasa-semibold-webfont.woff2",
+        "weight": 600,
         "style": "normal"
       },
       {
-        "family": "rasasemibold",
-        "file": "rasa-semibold-webfont.woff2",
+        "family": "rasabold",
+        "file": "rasa-bold-webfont.woff2",
         "weight": 700,
         "style": "normal"
       }
@@ -3900,14 +3900,14 @@
         "style": "normal"
       },
       {
-        "family": "signikabold",
-        "file": "signika-bold-webfont.woff2",
-        "weight": 700,
+        "family": "signikasemibold",
+        "file": "signika-semibold-webfont.woff2",
+        "weight": 600,
         "style": "normal"
       },
       {
-        "family": "signikasemibold",
-        "file": "signika-semibold-webfont.woff2",
+        "family": "signikabold",
+        "file": "signika-bold-webfont.woff2",
         "weight": 700,
         "style": "normal"
       }
@@ -4135,6 +4135,18 @@
         "style": "normal"
       },
       {
+        "family": "truenosemibold_italic",
+        "file": "truenosbdit-webfont.woff2",
+        "weight": 600,
+        "style": "italic"
+      },
+      {
+        "family": "truenosemibold",
+        "file": "truenosbd-webfont.woff2",
+        "weight": 600,
+        "style": "normal"
+      },
+      {
         "family": "truenobold_italic",
         "file": "truenobdit-webfont.woff2",
         "weight": 700,
@@ -4147,12 +4159,6 @@
         "style": "italic"
       },
       {
-        "family": "truenosemibold_italic",
-        "file": "truenosbdit-webfont.woff2",
-        "weight": 700,
-        "style": "italic"
-      },
-      {
         "family": "truenobold",
         "file": "truenobd-webfont.woff2",
         "weight": 700,
@@ -4161,12 +4167,6 @@
       {
         "family": "truenobold_outline",
         "file": "truenobdol-webfont.woff2",
-        "weight": 700,
-        "style": "normal"
-      },
-      {
-        "family": "truenosemibold",
-        "file": "truenosbd-webfont.woff2",
         "weight": 700,
         "style": "normal"
       },
@@ -4437,26 +4437,26 @@
         "style": "normal"
       },
       {
+        "family": "yaldevi_colombosemibold",
+        "file": "yaldevicolombo-semibold-webfont.woff2",
+        "weight": 600,
+        "style": "normal"
+      },
+      {
+        "family": "yaldevi_jaffnasemibold",
+        "file": "yaldevijaffna-semibold-webfont.woff2",
+        "weight": 600,
+        "style": "normal"
+      },
+      {
         "family": "yaldevi_colombobold1",
         "file": "yaldevicolombo-bold-webfont.woff2",
         "weight": 700,
         "style": "normal"
       },
       {
-        "family": "yaldevi_colombosemibold",
-        "file": "yaldevicolombo-semibold-webfont.woff2",
-        "weight": 700,
-        "style": "normal"
-      },
-      {
         "family": "yaldevi_jaffnabold",
         "file": "yaldevijaffna-bold-webfont.woff2",
-        "weight": 700,
-        "style": "normal"
-      },
-      {
-        "family": "yaldevi_jaffnasemibold",
-        "file": "yaldevijaffna-semibold-webfont.woff2",
         "weight": 700,
         "style": "normal"
       }

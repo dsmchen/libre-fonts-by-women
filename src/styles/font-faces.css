@@ -50,7 +50,7 @@
 @font-face {
   font-family: 'abhaya_libresemibold';
   src: url('/fonts/abhayalibre-semibold-webfont.woff2') format('woff2');
-  font-weight: 700;
+  font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
@@ -442,7 +442,7 @@
 @font-face {
   font-family: 'catamaransemibold';
   src: url('/fonts/catamaran-semibold-webfont.woff2') format('woff2');
-  font-weight: 700;
+  font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
@@ -794,7 +794,7 @@
 @font-face {
   font-family: 'hindsemibold';
   src: url('/fonts/hind-semibold-webfont.woff2') format('woff2');
-  font-weight: 700;
+  font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
@@ -810,7 +810,7 @@
 @font-face {
   font-family: 'inclusive-sans';
   src: url('/fonts/InclusiveSans-SemiBoldItalic.woff2') format('woff2');
-  font-weight: 700;
+  font-weight: 600;
   font-style: italic;
   font-display: swap;
 }
@@ -898,7 +898,7 @@
 @font-face {
   font-family: 'karmasemibold';
   src: url('/fonts/karma-semibold-webfont.woff2') format('woff2');
-  font-weight: 700;
+  font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
@@ -946,7 +946,7 @@
 @font-face {
   font-family: 'khulasemibold';
   src: url('/fonts/khula-semibold-webfont.woff2') format('woff2');
-  font-weight: 700;
+  font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
@@ -1290,7 +1290,7 @@
 @font-face {
   font-family: 'montserratsemibold';
   src: url('/fonts/montserrat-semibold-webfont.woff2') format('woff2');
-  font-weight: 700;
+  font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
@@ -1298,7 +1298,7 @@
 @font-face {
   font-family: 'montserratsemibold_italic';
   src: url('/fonts/montserrat-semibolditalic-webfont.woff2') format('woff2');
-  font-weight: 700;
+  font-weight: 600;
   font-style: italic;
   font-display: swap;
 }
@@ -1442,7 +1442,7 @@
 @font-face {
   font-family: 'montserrat_alternatessemibold';
   src: url('/fonts/montserratalternates-semibold-webfont.woff2') format('woff2');
-  font-weight: 700;
+  font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
@@ -1451,7 +1451,7 @@
   font-family: 'montserrat_alternatesSBdIt';
   src: url('/fonts/montserratalternates-semibolditalic-webfont.woff2')
     format('woff2');
-  font-weight: 700;
+  font-weight: 600;
   font-style: italic;
   font-display: swap;
 }
@@ -1588,7 +1588,7 @@
 @font-face {
   font-family: 'palanquinsemibold';
   src: url('/fonts/palanquin-semibold-webfont.woff2') format('woff2');
-  font-weight: 700;
+  font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
@@ -1628,7 +1628,7 @@
 @font-face {
   font-family: 'palanquin_darksemibold';
   src: url('/fonts/palanquindark-semibold-webfont.woff2') format('woff2');
-  font-weight: 700;
+  font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
@@ -1788,7 +1788,7 @@
 @font-face {
   font-family: 'rasasemibold';
   src: url('/fonts/rasa-semibold-webfont.woff2') format('woff2');
-  font-weight: 700;
+  font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
@@ -1844,7 +1844,7 @@
 @font-face {
   font-family: 'signikasemibold';
   src: url('/fonts/signika-semibold-webfont.woff2') format('woff2');
-  font-weight: 700;
+  font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
@@ -2020,7 +2020,7 @@
 @font-face {
   font-family: 'truenosemibold';
   src: url('/fonts/truenosbd-webfont.woff2') format('woff2');
-  font-weight: 700;
+  font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
@@ -2028,7 +2028,7 @@
 @font-face {
   font-family: 'truenosemibold_italic';
   src: url('/fonts/truenosbdit-webfont.woff2') format('woff2');
-  font-weight: 700;
+  font-weight: 600;
   font-style: italic;
   font-display: swap;
 }
@@ -2132,7 +2132,7 @@
 @font-face {
   font-family: 'yaldevi_colombosemibold';
   src: url('/fonts/yaldevicolombo-semibold-webfont.woff2') format('woff2');
-  font-weight: 700;
+  font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
@@ -2180,7 +2180,7 @@
 @font-face {
   font-family: 'yaldevi_jaffnasemibold';
   src: url('/fonts/yaldevijaffna-semibold-webfont.woff2') format('woff2');
-  font-weight: 700;
+  font-weight: 600;
   font-style: normal;
   font-display: swap;
 }

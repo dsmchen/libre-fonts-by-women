@@ -15,6 +15,14 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { parse } from 'node-html-parser'
+import {
+  familyStem,
+  idFromSlug,
+  inferStyle,
+  inferWeight,
+  normaliseFamily,
+  parseCredits,
+} from './lib/import-helpers.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const CACHE = join(ROOT, '.cache/fonts-import')
@@ -56,61 +64,6 @@ function clean(text) {
     .replace(/\s+/g, ' ')
     .replace(/\s+([,.;:!?])/g, '$1')
     .trim()
-}
-
-function idFromSlug(slug) {
-  return slug
-    .normalize('NFKD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .replace(/([a-z0-9])([A-Z])/g, '$1-$2')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-|-$/g, '')
-}
-
-function normaliseFamily(family) {
-  return family
-    .normalize('NFKD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase()
-    .replace(/[^a-z0-9]/g, '')
-}
-
-const STYLE_SUFFIXES = [
-  'regular',
-  'italic',
-  'oblique',
-  'bold',
-  'black',
-  'thin',
-  'light',
-  'medium',
-  'semibold',
-  'extrabold',
-  'ultralight',
-  'extralight',
-  'heavy',
-  'book',
-  'roman',
-  'outline',
-  'condensed',
-  'expanded',
-  'normal',
-]
-
-function familyStem(family) {
-  let stem = normaliseFamily(family)
-  let changed = true
-  while (changed) {
-    changed = false
-    for (const suffix of STYLE_SUFFIXES) {
-      if (stem.length > suffix.length && stem.endsWith(suffix)) {
-        stem = stem.slice(0, -suffix.length)
-        changed = true
-      }
-    }
-  }
-  return stem
 }
 
 const GOOGLE_CATEGORIES = {
@@ -169,25 +122,6 @@ function axesFromGoogle(axes = []) {
   }))
 }
 
-function inferWeight(...values) {
-  const haystack = values.join(' ').toLowerCase()
-  if (/black|blk/.test(haystack)) return 900
-  if (/extrabold|xbdo?|xbd/.test(haystack)) return 800
-  if (/bold|bdit|bd\b/.test(haystack)) return 700
-  if (/semibold|sbdl|sbd/.test(haystack)) return 600
-  if (/medium|mdit/.test(haystack)) return 500
-  if (/extralight|ultralight|ultlt|ultra|xlt|xl/.test(haystack)) return 200
-  if (/light|lt\b|ltit/.test(haystack)) return 300
-  if (/thin/.test(haystack)) return 100
-  return 400
-}
-
-function inferStyle(...values) {
-  return /italic|oblique|it\b|it$/.test(values.join(' ').toLowerCase())
-    ? 'italic'
-    : 'normal'
-}
-
 function parseEntries(html) {
   const root = parse(html)
   const blocks = root.querySelectorAll('.font')
@@ -237,94 +171,6 @@ function parseEntries(html) {
   }
 
   return { entries, notes }
-}
-
-function stripNameDecorations(name) {
-  return name
-    .replace(/\s*[,;]\s*$/, '')
-    .replace(/\s*\.\s*$/, '')
-    .replace(/\s+/g, ' ')
-    .trim()
-}
-
-function splitDesigners(value) {
-  const parts = []
-  let current = ''
-  let depth = 0
-  for (let index = 0; index < value.length; index += 1) {
-    const char = value[index]
-    if (char === '(') depth += 1
-    if (char === ')') depth = Math.max(0, depth - 1)
-    const rest = value.slice(index)
-    const separator =
-      depth === 0
-        ? [/^,\s*/, /^\s+and\s+/i, /^\s+y\s+/i, /^\s+et\s+/i, /^\s+&\s+/i].find(
-            (pattern) => pattern.test(rest),
-          )
-        : undefined
-    if (separator) {
-      parts.push(current)
-      current = ''
-      index += rest.match(separator)[0].length - 1
-      continue
-    }
-    current += char
-  }
-  parts.push(current)
-  return parts
-    .map((part) => part.replace(/^(and|y|et|&)\s+/i, '').trim())
-    .filter(Boolean)
-}
-
-function parseCredits(description) {
-  if (/^Degheest/.test(description)) {
-    const name = description.match(/^Degheest\s*👻?\s*(.+?)\s+is part of/)?.[1]
-    const creators = description.match(/\bby\s+(.+?),\s+a sort of/)?.[1]
-    return {
-      name: stripNameDecorations(name ?? 'Degheest'),
-      designers: creators ? splitDesigners(creators) : [],
-    }
-  }
-
-  const markers = [
-    {
-      pattern: /dessin[ée]\.?e?\s+par\s+/i,
-      stop: /,\s*(?:est|combine|contient|se compose|utilise|s['’]inspire)\b|\s+dans\s+le\s+contexte/i,
-    },
-    { pattern: /,\s*por\s+/i, stop: /,\s*es\b/i },
-    {
-      pattern: /\s+by\s+/i,
-      stop: /\s+(?:is|was|uses|finds|combines|targets|can|draws|takes|features|brings|inspired|remains|has|comes|serves|works|celebrates|offers|explores|reinterprets|revives|Latin\s+and)\b/i,
-    },
-  ]
-
-  let name = description
-  let creatorStart = -1
-  let stopPattern = null
-  for (const marker of markers) {
-    const match = marker.pattern.exec(description)
-    if (match && (!stopPattern || match.index < creatorStart - 1)) {
-      creatorStart = match.index + match[0].length
-      stopPattern = marker.stop
-      name = description.slice(0, match.index)
-    }
-  }
-
-  if (creatorStart === -1) {
-    return { name: stripNameDecorations(name), designers: [] }
-  }
-
-  const tail = description.slice(creatorStart)
-  const stop = stopPattern?.exec(tail)
-  const creators = (stop ? tail.slice(0, stop.index) : tail).replace(
-    /[.\s]+$/,
-    '',
-  )
-
-  return {
-    name: stripNameDecorations(name),
-    designers: splitDesigners(creators),
-  }
 }
 
 function parseCssFamilyMap(css) {
