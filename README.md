@@ -19,6 +19,7 @@ npm run dev              # local development
 npm run build            # static export to out/
 npm run preview          # serve out/ (npx serve, downloaded on demand)
 npm run check:export     # QA the exported out/ after a build
+npm test                 # unit tests (node:test)
 npm run lint
 npm run format:check
 
@@ -43,6 +44,7 @@ variable is missing.
   `NotCourierSans-GPL-2.0.txt`
 - `scripts/` — import, download, validation, export checks, and sitemap
   generation
+- `tests/` — unit tests for the search and related-font helpers
 
 ## License
 

@@ -49,6 +49,6 @@ Next.js 16 App Router (`output: 'export'`), Tailwind v4, driven by
 Verify before committing:
 
 ```sh
-npm run lint && npm run format:check && npm run data:validate && npm run build
+npm run lint && npm run format:check && npm run data:validate && npm test && npm run build
 npm run check:export
 ```

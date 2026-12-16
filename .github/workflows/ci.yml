@@ -29,6 +29,8 @@ jobs:
         run: npm run format:check
       - name: Validate font data
         run: npm run data:validate
+      - name: Test
+        run: npm test
       - name: Build
         run: npm run build
       - name: Check the export
