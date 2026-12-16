@@ -1,5 +1,4 @@
-import assert from 'node:assert/strict'
-import test from 'node:test'
+import { expect, test } from 'vitest'
 import {
   getDesignerSiblings,
   getFamilySiblings,
@@ -35,7 +34,7 @@ test('toRelatedFont keeps only the fields a related list needs', () => {
     designers: ['Eugénie Bidaut'],
   })
 
-  assert.deepEqual(toRelatedFont(record), {
+  expect(toRelatedFont(record)).toEqual({
     id: 'degheest-louise',
     name: 'Degheest Louise',
     specimenFamily: 'degheestlouise',
@@ -60,13 +59,12 @@ test('getFamilySiblings includes the family and excludes the record itself', () 
   })
   const stranger = font({ id: 'bitter', name: 'Bitter', familyGroup: 'bitter' })
 
-  assert.deepEqual(
+  expect(
     getFamilySiblings(target, [target, sibling, cousin, stranger]),
-    [
-      { id: 'degheest-abordage', name: 'Abordage', specimenFamily: undefined },
-      { id: 'degheest-director', name: 'Director', specimenFamily: undefined },
-    ],
-  )
+  ).toEqual([
+    { id: 'degheest-abordage', name: 'Abordage', specimenFamily: undefined },
+    { id: 'degheest-director', name: 'Director', specimenFamily: undefined },
+  ])
 })
 
 test('getFamilySiblings sorts by name', () => {
@@ -74,10 +72,9 @@ test('getFamilySiblings sorts by name', () => {
   const zed = font({ id: 'b', name: 'Zed', familyGroup: 'g' })
   const alfa = font({ id: 'c', name: 'Alfa', familyGroup: 'g' })
 
-  assert.deepEqual(
+  expect(
     getFamilySiblings(target, [target, zed, alfa]).map((item) => item.name),
-    ['Alfa', 'Zed'],
-  )
+  ).toEqual(['Alfa', 'Zed'])
 })
 
 test('getDesignerSiblings matches shared designers across families', () => {
@@ -106,17 +103,16 @@ test('getDesignerSiblings matches shared designers across families', () => {
     designers: ['Zoe'],
   })
 
-  assert.deepEqual(
+  expect(
     getDesignerSiblings(target, [target, shared, sameFamily, unrelated]).map(
       (item) => item.id,
     ),
-    ['shared'],
-  )
+  ).toEqual(['shared'])
 })
 
 test('getDesignerSiblings returns an empty list without matches', () => {
   const target = font({ id: 'a', name: 'A', designers: ['Ana'] })
   const other = font({ id: 'b', name: 'B', designers: ['Bea'] })
 
-  assert.deepEqual(getDesignerSiblings(target, [target, other]), [])
+  expect(getDesignerSiblings(target, [target, other])).toEqual([])
 })

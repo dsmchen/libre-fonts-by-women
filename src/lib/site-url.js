@@ -4,7 +4,7 @@
  * Explicit configuration wins. Vercel exposes its deployment domains through
  * system environment variables, so builds work there without extra setup.
  *
- * @param {NodeJS.ProcessEnv} [env]
+ * @param {Record<string, string | undefined>} [env]
  * @returns {string}
  */
 export function resolveSiteUrl(env = process.env) {

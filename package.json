@@ -13,7 +13,7 @@
     "format:check": "prettier --check .",
     "preview": "npx serve out",
     "check:export": "node scripts/check-export.mjs",
-    "test": "node --test \"tests/**/*.test.ts\"",
+    "test": "vitest run",
     "data:import": "node scripts/import-fonts.mjs",
     "data:download": "node scripts/fetch-fonts.mjs",
     "data:validate": "node scripts/validate-fonts.mjs"
@@ -25,13 +25,18 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
     "@types/node": "^26.6.6",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^31.2.0",
     "node-html-parser": "^9.0.14",
     "oxlint": "^1.94.0",
     "prettier": "^3.10.2",
     "tailwindcss": "^4.3.5",
-    "typescript": "~7.0.2"
+    "typescript": "~7.0.2",
+    "vitest": "^5.1.2"
   }
 }
