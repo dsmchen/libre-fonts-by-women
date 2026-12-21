@@ -1,11 +1,72 @@
 # Libre Fonts by Women
 
-A catalogue of libre fonts by women designers, built with Next.js (App Router,
-static export) and Tailwind CSS. It is based on
+A catalogue of 93 libre fonts by women designers, built with Next.js (App
+Router, static export) and Tailwind CSS. It is a re-edition of
 [_Badass Libre Fonts by Womxn_](https://www.design-research.be/by-womxn/) (2018),
 a collection by Loraine Furter.
 
-Live site: <https://libre-fonts-by-women.vercel.app/>.
+[Live site](https://libre-fonts-by-women.vercel.app/) · [Source on GitHub](https://github.com/dsmchen/libre-fonts-by-women) · Built by [Doris Chen](https://github.com/dsmchen)
+
+|                          Light                          |                         Dark                          |
+| :-----------------------------------------------------: | :---------------------------------------------------: |
+| ![Index in light mode](docs/screenshots/home-light.png) | ![Index in dark mode](docs/screenshots/home-dark.png) |
+
+|                     Font detail (Literata)                     |                        Mobile index                        |
+| :------------------------------------------------------------: | :--------------------------------------------------------: |
+| ![Literata font detail page](docs/screenshots/font-detail.png) | ![Mobile index in light mode](docs/screenshots/mobile.png) |
+
+## About this project
+
+Libre Fonts by Women is based on _Badass Libre Fonts by Womxn_ (2018), a
+collection by Loraine Furter. This re-edition rebuilds the original catalogue as
+a fast, accessible static archive: every font can be previewed in the browser,
+filtered by category, script or search, and traced back to its source and
+license.
+
+I designed and built the site, including the frontend interface, the import
+and validation pipeline for the catalogue data, and the licensing and
+attribution docs.
+
+### Highlights
+
+- **A catalogue made for browsing** — search, category and script filters, and
+  sorting are synced to the URL so views can be shared. Keyboard shortcuts cover
+  search (`⌘K` / `Ctrl K`, `/`, `Escape`), dropdown navigation and previous/next
+  font browsing.
+- **Live specimens** — index specimens load lazily as rows enter the viewport,
+  and each font page has an editable sample plus a preview of every vendored
+  face. All 93 records (85 families, 282 faces) are included with their original
+  licenses and source links.
+- **Considered interface details** — system, light and dark themes persist in
+  `localStorage` and sync across tabs; custom dropdowns support full keyboard
+  use; micro-interactions respect `prefers-reduced-motion`.
+- **Data pipeline, not hand-maintained pages** — scripts import the original
+  archive, merge enrichment overrides, validate records and vendored files,
+  generate the sitemap, and check the exported site for broken internal links,
+  missing fonts, license notices and attribution.
+- **Verified before shipping** — Vitest covers search, filters, keyboard
+  navigation, theme handling and interactive components, with lint, formatting,
+  data validation, build and export checks running in CI.
+
+### Design and engineering notes
+
+- The site is a static export with no server runtime; the catalogue data is
+  compiled into the export, and the interactive index hydrates from URL
+  parameters.
+- Font files are self-hosted in `public/fonts/` with their license texts
+  alongside them. The attribution to Loraine Furter’s original collection is
+  kept verbatim on the home page, footer, about page and README.
+- The visual language is editorial and restrained, letting the type specimens
+  carry the page while still including dark mode and motion polish.
+
+Possible next steps: interactive controls for the 14 variable fonts’ axes, and
+Playwright/axe smoke tests with automated Lighthouse reporting.
+
+## Tech stack
+
+Next.js 16 (App Router, static export), React 19, TypeScript, Tailwind CSS v4,
+Vitest and Testing Library, with Node scripts for importing and validating the
+dataset.
 
 ## Requirements
 
@@ -35,7 +96,7 @@ variable is missing.
 
 ## Structure
 
-- `src/app/` — routes: `/`, `/fonts/[id]/`, `/credits/`
+- `src/app/` — routes: `/`, `/fonts/[id]/`, `/about/`
 - `src/components/` — index and specimen UI
 - `src/lib/` — search, keyboard, theme and sibling helpers
 - `src/data/fonts.json` — generated catalogue (93 records)
@@ -46,6 +107,7 @@ variable is missing.
   generation
 - `tests/` — Vitest tests for search, related fonts, metadata helpers,
   keyboard shortcuts and interactive components
+- `docs/screenshots/` — reference screenshots for this README
 
 ## License
 
