@@ -2,8 +2,30 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react'
 import { afterEach, expect, test } from 'vitest'
 import { FontSpecimen } from '@/components/FontSpecimen'
+import type { FontFace } from '@/types/font'
 
 const SAMPLE = 'The quick brown fox jumps over the lazy dog'
+
+const BITTER_FACES: FontFace[] = [
+  {
+    family: 'bitteritalic',
+    file: 'bitter-italic-webfont.woff2',
+    weight: 400,
+    style: 'italic',
+  },
+  {
+    family: 'bitterregular',
+    file: 'bitter-regular-webfont.woff2',
+    weight: 400,
+    style: 'normal',
+  },
+  {
+    family: 'bitterbold',
+    file: 'bitter-bold-webfont.woff2',
+    weight: 700,
+    style: 'normal',
+  },
+]
 
 afterEach(cleanup)
 
@@ -53,4 +75,214 @@ test('reset restores the default sample', () => {
 
   expect(input.value).toBe(SAMPLE)
   expect(container.querySelector('p')?.textContent).toBe(SAMPLE)
+})
+
+test('previews vendored weights and styles when a family has several faces', () => {
+  const { container } = render(
+    <FontSpecimen faces={BITTER_FACES} family="bitterregular" />,
+  )
+  const sample = container.querySelector('p') as HTMLParagraphElement
+
+  expect(sample.style.fontFamily).toContain('bitterregular')
+  expect(sample.style.fontWeight).toBe('400')
+  expect(sample.style.fontStyle).toBe('normal')
+  expect(
+    screen.getByRole('group', { name: 'Weight' }).querySelector('button'),
+  ).toBeTruthy()
+  expect(
+    screen.getByRole('button', { name: '400' }).getAttribute('aria-pressed'),
+  ).toBe('true')
+  expect(
+    screen.getByRole('button', { name: 'Roman' }).getAttribute('aria-pressed'),
+  ).toBe('true')
+
+  fireEvent.click(screen.getByRole('button', { name: '700' }))
+  expect(sample.style.fontFamily).toContain('bitterbold')
+  expect(sample.style.fontWeight).toBe('700')
+  expect(
+    screen.getByRole('button', { name: '700' }).getAttribute('aria-pressed'),
+  ).toBe('true')
+
+  fireEvent.click(screen.getByRole('button', { name: 'Italic' }))
+  expect(sample.style.fontFamily).toContain('bitteritalic')
+  expect(sample.style.fontWeight).toBe('400')
+  expect(sample.style.fontStyle).toBe('italic')
+  expect(
+    screen.getByRole('button', { name: 'Italic' }).getAttribute('aria-pressed'),
+  ).toBe('true')
+  expect(
+    screen.getByRole('button', { name: '400' }).getAttribute('aria-pressed'),
+  ).toBe('true')
+
+  fireEvent.click(screen.getByRole('button', { name: '700' }))
+  expect(sample.style.fontFamily).toContain('bitterbold')
+  expect(sample.style.fontStyle).toBe('normal')
+})
+
+test('keeps the specimen family variant when weights share style metadata', () => {
+  const faces: FontFace[] = [
+    {
+      family: 'yaldevi_colombomedium',
+      file: 'c.woff2',
+      weight: 500,
+      style: 'normal',
+    },
+    {
+      family: 'yaldevi_jaffnamedium',
+      file: 'j.woff2',
+      weight: 500,
+      style: 'normal',
+    },
+    {
+      family: 'yaldevi_jaffnaregular',
+      file: 'r.woff2',
+      weight: 400,
+      style: 'normal',
+    },
+  ]
+  const { container } = render(
+    <FontSpecimen faces={faces} family="yaldevi_jaffnaregular" />,
+  )
+
+  fireEvent.click(screen.getByRole('button', { name: '500' }))
+
+  expect(
+    (container.querySelector('p') as HTMLParagraphElement).style.fontFamily,
+  ).toContain('yaldevi_jaffnamedium')
+})
+
+test('omits weight and style controls when only one combination exists', () => {
+  render(
+    <FontSpecimen
+      faces={[
+        {
+          family: 'lexend-deca',
+          file: 'a.woff2',
+          weight: 400,
+          style: 'normal',
+        },
+        { family: 'lexend-exa', file: 'b.woff2', weight: 400, style: 'normal' },
+      ]}
+      family="lexend-deca"
+    />,
+  )
+
+  expect(screen.queryByRole('group', { name: 'Weight' })).toBeNull()
+  expect(screen.queryByRole('group', { name: 'Style' })).toBeNull()
+})
+
+test('drives variable font axes and defaults to the roman face', () => {
+  const faces: FontFace[] = [
+    {
+      family: 'fraunces-variable',
+      file: 'fraunces-italic-variable.woff2',
+      weight: 400,
+      weightRange: [100, 900],
+      style: 'italic',
+      variable: true,
+    },
+    {
+      family: 'fraunces-variable',
+      file: 'fraunces-variable.woff2',
+      weight: 400,
+      weightRange: [100, 900],
+      style: 'normal',
+      variable: true,
+    },
+  ]
+  const axes = [
+    { tag: 'SOFT', min: 0, max: 100, default: 0 },
+    { tag: 'wght', min: 100, max: 900, default: 400 },
+  ]
+  const { container } = render(
+    <FontSpecimen axes={axes} faces={faces} family="fraunces-variable" />,
+  )
+  const sample = container.querySelector('p') as HTMLParagraphElement
+
+  expect(sample.style.fontFamily).toContain('fraunces-variable')
+  expect(sample.style.fontStyle).toBe('normal')
+  expect(sample.style.fontWeight).toBe('400')
+  expect(sample.style.getPropertyValue('font-variation-settings')).toMatch(
+    /wght["'] 400/,
+  )
+  expect(screen.getByRole('group', { name: 'Variable axes' })).toBeTruthy()
+  expect(screen.queryByRole('group', { name: 'Weight' })).toBeNull()
+  expect(
+    screen.getByRole('button', { name: 'Roman' }).getAttribute('aria-pressed'),
+  ).toBe('true')
+
+  const weight = screen.getByRole('slider', { name: /Weight/ })
+  fireEvent.change(weight, { target: { value: '700' } })
+  expect(sample.style.fontWeight).toBe('700')
+  expect(sample.style.getPropertyValue('font-variation-settings')).toMatch(
+    /wght["'] 700/,
+  )
+
+  const softness = screen.getByRole('slider', { name: /Softness/ })
+  fireEvent.change(softness, { target: { value: '60' } })
+  expect(sample.style.getPropertyValue('font-variation-settings')).toMatch(
+    /SOFT["'] 60/,
+  )
+  expect(
+    screen.getByRole('slider', { name: /Weight/ }).getAttribute('value'),
+  ).toBe('700')
+
+  fireEvent.click(screen.getByRole('button', { name: 'Italic' }))
+  expect(sample.style.fontStyle).toBe('italic')
+  expect(sample.style.fontFamily).toContain('fraunces-variable')
+  expect(sample.style.fontWeight).toBe('700')
+})
+
+test('shows only axis sliders for a single variable face', () => {
+  render(
+    <FontSpecimen
+      axes={[{ tag: 'wght', min: 200, max: 900, default: 400 }]}
+      faces={[
+        {
+          family: 'league-spartan-variable',
+          file: 'league-spartan-variable.woff2',
+          weight: 400,
+          weightRange: [200, 900],
+          style: 'normal',
+          variable: true,
+        },
+      ]}
+      family="league-spartan-variable"
+    />,
+  )
+
+  expect(screen.getByRole('group', { name: 'Variable axes' })).toBeTruthy()
+  expect(screen.queryByRole('group', { name: 'Weight' })).toBeNull()
+  expect(screen.queryByRole('group', { name: 'Style' })).toBeNull()
+  expect(screen.getByRole('slider', { name: /Weight/ })).toBeTruthy()
+})
+
+test('supports a width-only variable face without a weight axis', () => {
+  const { container } = render(
+    <FontSpecimen
+      axes={[{ tag: 'wdth', min: 75, max: 100, default: 100 }]}
+      faces={[
+        {
+          family: 'league-gothic-variable',
+          file: 'league-gothic-variable.woff2',
+          weight: 400,
+          style: 'normal',
+          variable: true,
+        },
+      ]}
+      family="league-gothic-variable"
+    />,
+  )
+  const sample = container.querySelector('p') as HTMLParagraphElement
+
+  expect(sample.style.fontWeight).toBe('400')
+  expect(sample.style.getPropertyValue('font-variation-settings')).toMatch(
+    /wdth["'] 100/,
+  )
+
+  const width = screen.getByRole('slider', { name: /Width/ })
+  fireEvent.change(width, { target: { value: '80' } })
+  expect(sample.style.getPropertyValue('font-variation-settings')).toMatch(
+    /wdth["'] 80/,
+  )
 })

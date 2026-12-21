@@ -272,30 +272,6 @@
 }
 
 @font-face {
-  font-family: 'bitterbold';
-  src: url('/fonts/bitter-bold-webfont.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'bitteritalic';
-  src: url('/fonts/bitter-italic-webfont.woff2') format('woff2');
-  font-weight: 400;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'bitterregular';
-  src: url('/fonts/bitter-regular-webfont.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
   font-family: 'caladeabold';
   src: url('/fonts/caladea-bold-webfont.woff2') format('woff2');
   font-weight: 700;
@@ -379,78 +355,6 @@
   font-family: 'capriolaregular';
   src: url('/fonts/capriola-regular-webfont.woff2') format('woff2');
   font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'catamaranblack';
-  src: url('/fonts/catamaran-black-webfont.woff2') format('woff2');
-  font-weight: 900;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'catamaranbold';
-  src: url('/fonts/catamaran-bold-webfont.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'catamaranextrabold';
-  src: url('/fonts/catamaran-extrabold-webfont.woff2') format('woff2');
-  font-weight: 800;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'catamaranextralight';
-  src: url('/fonts/catamaran-extralight-webfont.woff2') format('woff2');
-  font-weight: 200;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'catamaranlight';
-  src: url('/fonts/catamaran-light-webfont.woff2') format('woff2');
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'catamaranmedium';
-  src: url('/fonts/catamaran-medium-webfont.woff2') format('woff2');
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'catamaranregular';
-  src: url('/fonts/catamaran-regular-webfont.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'catamaransemibold';
-  src: url('/fonts/catamaran-semibold-webfont.woff2') format('woff2');
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'catamaranthin';
-  src: url('/fonts/catamaran-thin-webfont.woff2') format('woff2');
-  font-weight: 100;
   font-style: normal;
   font-display: swap;
 }
@@ -800,22 +704,6 @@
 }
 
 @font-face {
-  font-family: 'inclusive-sans';
-  src: url('/fonts/InclusiveSans-Regular.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'inclusive-sans';
-  src: url('/fonts/InclusiveSans-SemiBoldItalic.woff2') format('woff2');
-  font-weight: 600;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
   font-family: 'inikabold';
   src: url('/fonts/inika-bold-webfont.woff2') format('woff2');
   font-weight: 700;
@@ -960,30 +848,6 @@
 }
 
 @font-face {
-  font-family: 'kreonbold';
-  src: url('/fonts/kreon-bold-webfont.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'kreonlight';
-  src: url('/fonts/kreon-light-webfont.woff2') format('woff2');
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'kreonregular';
-  src: url('/fonts/kreon-regular-webfont.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
   font-family: 'krona_oneregular';
   src: url('/fonts/kronaone-regular-webfont.woff2') format('woff2');
   font-weight: 400;
@@ -1019,14 +883,6 @@
   font-family: 'league_gothicregular';
   src: url('/fonts/leaguegothic-regular-webfont.woff2') format('woff2');
   font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'league_spartanbold';
-  src: url('/fonts/leaguespartan-bold-webfont.woff2') format('woff2');
-  font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
@@ -1172,150 +1028,6 @@
   src: url('/fonts/MonTrappist-Black.woff2') format('woff2');
   font-weight: 900;
   font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'montserratblack';
-  src: url('/fonts/montserrat-black-webfont.woff2') format('woff2');
-  font-weight: 900;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'montserratblack_italic';
-  src: url('/fonts/montserrat-blackitalic-webfont.woff2') format('woff2');
-  font-weight: 900;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'montserratbold';
-  src: url('/fonts/montserrat-bold-webfont.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'montserratbold_italic';
-  src: url('/fonts/montserrat-bolditalic-webfont.woff2') format('woff2');
-  font-weight: 700;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'montserratextrabold';
-  src: url('/fonts/montserrat-extrabold-webfont.woff2') format('woff2');
-  font-weight: 800;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'montserratextrabold_italic';
-  src: url('/fonts/montserrat-extrabolditalic-webfont.woff2') format('woff2');
-  font-weight: 800;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'montserratextralight';
-  src: url('/fonts/montserrat-extralight-webfont.woff2') format('woff2');
-  font-weight: 200;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'montserratextralight_italic';
-  src: url('/fonts/montserrat-extralightitalic-webfont.woff2') format('woff2');
-  font-weight: 200;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'montserratitalic';
-  src: url('/fonts/montserrat-italic-webfont.woff2') format('woff2');
-  font-weight: 400;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'montserratlight';
-  src: url('/fonts/montserrat-light-webfont.woff2') format('woff2');
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'montserratlight_italic';
-  src: url('/fonts/montserrat-lightitalic-webfont.woff2') format('woff2');
-  font-weight: 300;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'montserratmedium';
-  src: url('/fonts/montserrat-medium-webfont.woff2') format('woff2');
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'montserratmedium_italic';
-  src: url('/fonts/montserrat-mediumitalic-webfont.woff2') format('woff2');
-  font-weight: 500;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'montserratregular';
-  src: url('/fonts/montserrat-regular-webfont.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'montserratsemibold';
-  src: url('/fonts/montserrat-semibold-webfont.woff2') format('woff2');
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'montserratsemibold_italic';
-  src: url('/fonts/montserrat-semibolditalic-webfont.woff2') format('woff2');
-  font-weight: 600;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'montserratthin';
-  src: url('/fonts/montserrat-thin-webfont.woff2') format('woff2');
-  font-weight: 100;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'montserratthin_italic';
-  src: url('/fonts/montserrat-thinitalic-webfont.woff2') format('woff2');
-  font-weight: 100;
-  font-style: italic;
   font-display: swap;
 }
 
@@ -1754,102 +1466,6 @@
 }
 
 @font-face {
-  font-family: 'rasabold';
-  src: url('/fonts/rasa-bold-webfont.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'rasalight';
-  src: url('/fonts/rasa-light-webfont.woff2') format('woff2');
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'rasamedium';
-  src: url('/fonts/rasa-medium-webfont.woff2') format('woff2');
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'rasaregular';
-  src: url('/fonts/rasa-regular-webfont.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'rasasemibold';
-  src: url('/fonts/rasa-semibold-webfont.woff2') format('woff2');
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'rudablack';
-  src: url('/fonts/ruda-black-webfont.woff2') format('woff2');
-  font-weight: 900;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'rudabold';
-  src: url('/fonts/ruda-bold-webfont.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'rudaregular';
-  src: url('/fonts/ruda-regular-webfont.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'signikabold';
-  src: url('/fonts/signika-bold-webfont.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'signikalight';
-  src: url('/fonts/signika-light-webfont.woff2') format('woff2');
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'signikaregular';
-  src: url('/fonts/signika-regular-webfont.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'signikasemibold';
-  src: url('/fonts/signika-semibold-webfont.woff2') format('woff2');
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
   font-family: 'snigletextrabold';
   src: url('/fonts/sniglet-extrabold-webfont.woff2') format('woff2');
   font-weight: 800;
@@ -2202,65 +1818,161 @@
 }
 
 @font-face {
-  font-family: 'Literata';
-  src: url('/fonts/literata-italic-webfont.woff2') format('woff2');
+  font-family: 'bitter-variable';
+  src: url('/fonts/bitter-italic-variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'bitter-variable';
+  src: url('/fonts/bitter-variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'catamaran-variable';
+  src: url('/fonts/catamaran-variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'fraunces-variable';
+  src: url('/fonts/fraunces-italic-variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'fraunces-variable';
+  src: url('/fonts/fraunces-variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'inclusive-sans-variable';
+  src: url('/fonts/inclusive-sans-italic-variable.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'inclusive-sans-variable';
+  src: url('/fonts/inclusive-sans-variable.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'kreon-variable';
+  src: url('/fonts/kreon-variable.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'league-gothic-variable';
+  src: url('/fonts/league-gothic-variable.woff2') format('woff2');
   font-weight: 400;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Literata';
-  src: url('/fonts/literata-regular-webfont.woff2') format('woff2');
-  font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Literata';
-  src: url('/fonts/literata-mediumitalic-webfont.woff2') format('woff2');
-  font-weight: 500;
-  font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'Literata';
-  src: url('/fonts/literata-medium-webfont.woff2') format('woff2');
-  font-weight: 500;
+  font-family: 'league-spartan-variable';
+  src: url('/fonts/league-spartan-variable.woff2') format('woff2');
+  font-weight: 200 900;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Literata';
-  src: url('/fonts/literata-semibolditalic-webfont.woff2') format('woff2');
-  font-weight: 600;
+  font-family: 'literata-variable';
+  src: url('/fonts/literata-italic-variable.woff2') format('woff2');
+  font-weight: 200 900;
   font-style: italic;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Literata';
-  src: url('/fonts/literata-semibold-webfont.woff2') format('woff2');
-  font-weight: 600;
+  font-family: 'literata-variable';
+  src: url('/fonts/literata-variable.woff2') format('woff2');
+  font-weight: 200 900;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Literata';
-  src: url('/fonts/literata-bolditalic-webfont.woff2') format('woff2');
-  font-weight: 700;
+  font-family: 'lexend-deca-variable';
+  src: url('/fonts/lexend-deca-variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'montserrat-variable';
+  src: url('/fonts/montserrat-italic-variable.woff2') format('woff2');
+  font-weight: 100 900;
   font-style: italic;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Literata';
-  src: url('/fonts/literata-bold-webfont.woff2') format('woff2');
-  font-weight: 700;
+  font-family: 'montserrat-variable';
+  src: url('/fonts/montserrat-variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'rasa-variable';
+  src: url('/fonts/rasa-italic-variable.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'rasa-variable';
+  src: url('/fonts/rasa-variable.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ruda-variable';
+  src: url('/fonts/ruda-variable.woff2') format('woff2');
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'signika-variable';
+  src: url('/fonts/signika-variable.woff2') format('woff2');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'yaldevi-variable';
+  src: url('/fonts/yaldevi-variable.woff2') format('woff2');
+  font-weight: 200 700;
   font-style: normal;
   font-display: swap;
 }

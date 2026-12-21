@@ -55,7 +55,12 @@ from the source description.
 
 A `faces` array in an override adds faces that have no declaration in the
 archived stylesheet. The importer merges them with the parsed faces and includes
-them in the generated `@font-face` CSS.
+them in the generated `@font-face` CSS. `skipArchivedFaces: true` drops the
+archived static faces for a record whose override faces fully replace them, such
+as families covered by a variable font. Locally vendored variable faces set
+`variable: true`, plus `weightRange` when the file has a `wght` axis (emitted as
+a CSS `font-weight` range); the specimen uses those faces for live axis
+sliders.
 
 ### Enrichment
 
@@ -87,6 +92,19 @@ All 93 records are licensed under the SIL Open Font License 1.1.
   The roman and italic fonts were instanced at 400/500/600/700, converted to
   woff2 and declared through the `faces` override because the archived
   stylesheet has no local face for it.
+- **Variable faces** — all 14 records with recorded `variableAxes` include a
+  vendored variable face. **Fraunces** (v1.000) and **League Spartan** (v2.220)
+  come from their upstream GitHub releases; **Bitter**, **Catamaran**,
+  **Inclusive Sans**, **Kreon**, **League Gothic**, **Literata**, **Lexend**,
+  **Montserrat**, **Rasa**, **Ruda**, **Signika** and **Yaldevi** are converted
+  from the variable TTFs in `google/fonts` to WOFF2 and declared through
+  `faces` overrides. Their `variableAxes` match the vendored binaries; League
+  Spartan 2.220 starts `wght` at 200, overriding Google's 100 minimum, and
+  League Gothic varies only `wdth`. Redundant archived static faces are dropped
+  for families fully covered by the variable faces via `skipArchivedFaces`.
+  Static faces remain where the variable files do not cover the catalogue
+  variant: Lexend widths, Yaldevi Colombo/Jaffna, League Gothic italic/condensed
+  and the legacy Fraunces cut.
 
 ## Licensing
 

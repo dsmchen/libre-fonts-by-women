@@ -14,7 +14,7 @@
   ],
   "fonts": {
     "acrata": {
-      "name": "Ácrata",
+      "name": "\u00c1crata",
       "specimenFamily": "acrata",
       "license": {
         "id": "OFL-1.1",
@@ -129,7 +129,26 @@
       }
     },
     "fraunces": {
-      "specimenFamily": "fraunces",
+      "specimenFamily": "fraunces-variable",
+      "facePrefixes": ["fraunces"],
+      "faces": [
+        {
+          "family": "fraunces-variable",
+          "file": "fraunces-variable.woff2",
+          "weight": 400,
+          "weightRange": [100, 900],
+          "style": "normal",
+          "variable": true
+        },
+        {
+          "family": "fraunces-variable",
+          "file": "fraunces-italic-variable.woff2",
+          "weight": 400,
+          "weightRange": [100, 900],
+          "style": "italic",
+          "variable": true
+        }
+      ],
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
@@ -137,12 +156,32 @@
       }
     },
     "inclusive-sans": {
-      "specimenFamily": "inclusive-sans",
+      "specimenFamily": "inclusive-sans-variable",
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
         "url": "https://openfontlicense.org/open-font-license-official-text/"
-      }
+      },
+      "facePrefixes": ["inclusive-sans"],
+      "faces": [
+        {
+          "family": "inclusive-sans-variable",
+          "file": "inclusive-sans-variable.woff2",
+          "weight": 400,
+          "weightRange": [300, 700],
+          "style": "normal",
+          "variable": true
+        },
+        {
+          "family": "inclusive-sans-variable",
+          "file": "inclusive-sans-italic-variable.woff2",
+          "weight": 400,
+          "weightRange": [300, 700],
+          "style": "italic",
+          "variable": true
+        }
+      ],
+      "skipArchivedFaces": true
     },
     "lexend-deca": {
       "name": "Lexend",
@@ -151,65 +190,47 @@
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
         "url": "https://openfontlicense.org/open-font-license-official-text/"
-      }
+      },
+      "specimenFamily": "lexend-deca-variable",
+      "faces": [
+        {
+          "family": "lexend-deca-variable",
+          "file": "lexend-deca-variable.woff2",
+          "weight": 400,
+          "weightRange": [100, 900],
+          "style": "normal",
+          "variable": true
+        }
+      ]
     },
     "literata": {
       "name": "Literata",
       "faces": [
         {
-          "family": "Literata",
-          "file": "literata-regular-webfont.woff2",
+          "family": "literata-variable",
+          "file": "literata-variable.woff2",
           "weight": 400,
-          "style": "normal"
+          "weightRange": [200, 900],
+          "style": "normal",
+          "variable": true
         },
         {
-          "family": "Literata",
-          "file": "literata-italic-webfont.woff2",
+          "family": "literata-variable",
+          "file": "literata-italic-variable.woff2",
           "weight": 400,
-          "style": "italic"
-        },
-        {
-          "family": "Literata",
-          "file": "literata-medium-webfont.woff2",
-          "weight": 500,
-          "style": "normal"
-        },
-        {
-          "family": "Literata",
-          "file": "literata-mediumitalic-webfont.woff2",
-          "weight": 500,
-          "style": "italic"
-        },
-        {
-          "family": "Literata",
-          "file": "literata-semibold-webfont.woff2",
-          "weight": 600,
-          "style": "normal"
-        },
-        {
-          "family": "Literata",
-          "file": "literata-semibolditalic-webfont.woff2",
-          "weight": 600,
-          "style": "italic"
-        },
-        {
-          "family": "Literata",
-          "file": "literata-bold-webfont.woff2",
-          "weight": 700,
-          "style": "normal"
-        },
-        {
-          "family": "Literata",
-          "file": "literata-bolditalic-webfont.woff2",
-          "weight": 700,
-          "style": "italic"
+          "weightRange": [200, 900],
+          "style": "italic",
+          "variable": true
         }
       ],
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
         "url": "https://openfontlicense.org/open-font-license-official-text/"
-      }
+      },
+      "specimenFamily": "literata-variable",
+      "facePrefixes": ["literata"],
+      "skipArchivedFaces": true
     },
     "monhugo-in": {
       "name": "Mon Hugo In & Out",
@@ -258,7 +279,18 @@
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
         "url": "https://openfontlicense.org/open-font-license-official-text/"
-      }
+      },
+      "specimenFamily": "yaldevi-variable",
+      "faces": [
+        {
+          "family": "yaldevi-variable",
+          "file": "yaldevi-variable.woff2",
+          "weight": 400,
+          "weightRange": [200, 700],
+          "style": "normal",
+          "variable": true
+        }
+      ]
     },
     "pleasure-abc": {
       "name": "PLEASURE ABC",
@@ -352,7 +384,28 @@
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
         "url": "https://openfontlicense.org/open-font-license-official-text/"
-      }
+      },
+      "specimenFamily": "bitter-variable",
+      "facePrefixes": ["bitter"],
+      "faces": [
+        {
+          "family": "bitter-variable",
+          "file": "bitter-variable.woff2",
+          "weight": 400,
+          "weightRange": [100, 900],
+          "style": "normal",
+          "variable": true
+        },
+        {
+          "family": "bitter-variable",
+          "file": "bitter-italic-variable.woff2",
+          "weight": 400,
+          "weightRange": [100, 900],
+          "style": "italic",
+          "variable": true
+        }
+      ],
+      "skipArchivedFaces": true
     },
     "caladea": {
       "license": {
@@ -394,7 +447,20 @@
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
         "url": "https://openfontlicense.org/open-font-license-official-text/"
-      }
+      },
+      "specimenFamily": "catamaran-variable",
+      "facePrefixes": ["catamaran"],
+      "faces": [
+        {
+          "family": "catamaran-variable",
+          "file": "catamaran-variable.woff2",
+          "weight": 400,
+          "weightRange": [100, 900],
+          "style": "normal",
+          "variable": true
+        }
+      ],
+      "skipArchivedFaces": true
     },
     "cherry-swash": {
       "license": {
@@ -492,7 +558,20 @@
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
         "url": "https://openfontlicense.org/open-font-license-official-text/"
-      }
+      },
+      "specimenFamily": "kreon-variable",
+      "facePrefixes": ["kreon"],
+      "faces": [
+        {
+          "family": "kreon-variable",
+          "file": "kreon-variable.woff2",
+          "weight": 400,
+          "weightRange": [300, 700],
+          "style": "normal",
+          "variable": true
+        }
+      ],
+      "skipArchivedFaces": true
     },
     "krona-one": {
       "license": {
@@ -534,7 +613,28 @@
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
         "url": "https://openfontlicense.org/open-font-license-official-text/"
-      }
+      },
+      "specimenFamily": "montserrat-variable",
+      "facePrefixes": ["montserrat"],
+      "faces": [
+        {
+          "family": "montserrat-variable",
+          "file": "montserrat-variable.woff2",
+          "weight": 400,
+          "weightRange": [100, 900],
+          "style": "normal",
+          "variable": true
+        },
+        {
+          "family": "montserrat-variable",
+          "file": "montserrat-italic-variable.woff2",
+          "weight": 400,
+          "weightRange": [100, 900],
+          "style": "italic",
+          "variable": true
+        }
+      ],
+      "skipArchivedFaces": true
     },
     "montserrat-alternates": {
       "license": {
@@ -604,21 +704,68 @@
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
         "url": "https://openfontlicense.org/open-font-license-official-text/"
-      }
+      },
+      "specimenFamily": "rasa-variable",
+      "facePrefixes": ["rasa"],
+      "faces": [
+        {
+          "family": "rasa-variable",
+          "file": "rasa-variable.woff2",
+          "weight": 400,
+          "weightRange": [300, 700],
+          "style": "normal",
+          "variable": true
+        },
+        {
+          "family": "rasa-variable",
+          "file": "rasa-italic-variable.woff2",
+          "weight": 400,
+          "weightRange": [300, 700],
+          "style": "italic",
+          "variable": true
+        }
+      ],
+      "skipArchivedFaces": true
     },
     "ruda": {
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
         "url": "https://openfontlicense.org/open-font-license-official-text/"
-      }
+      },
+      "specimenFamily": "ruda-variable",
+      "facePrefixes": ["ruda"],
+      "faces": [
+        {
+          "family": "ruda-variable",
+          "file": "ruda-variable.woff2",
+          "weight": 400,
+          "weightRange": [400, 900],
+          "style": "normal",
+          "variable": true
+        }
+      ],
+      "skipArchivedFaces": true
     },
     "signika": {
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
         "url": "https://openfontlicense.org/open-font-license-official-text/"
-      }
+      },
+      "specimenFamily": "signika-variable",
+      "facePrefixes": ["signika"],
+      "faces": [
+        {
+          "family": "signika-variable",
+          "file": "signika-variable.woff2",
+          "weight": 400,
+          "weightRange": [300, 700],
+          "style": "normal",
+          "variable": true
+        }
+      ],
+      "skipArchivedFaces": true
     },
     "sniglet": {
       "license": {
@@ -720,14 +867,38 @@
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
         "url": "https://openfontlicense.org/open-font-license-official-text/"
-      }
+      },
+      "specimenFamily": "league-gothic-variable",
+      "facePrefixes": ["league-gothic"],
+      "faces": [
+        {
+          "family": "league-gothic-variable",
+          "file": "league-gothic-variable.woff2",
+          "weight": 400,
+          "style": "normal",
+          "variable": true
+        }
+      ]
     },
     "league-spartan": {
+      "specimenFamily": "league-spartan-variable",
+      "facePrefixes": ["league_spartan"],
+      "faces": [
+        {
+          "family": "league-spartan-variable",
+          "file": "league-spartan-variable.woff2",
+          "weight": 400,
+          "weightRange": [200, 900],
+          "style": "normal",
+          "variable": true
+        }
+      ],
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
         "url": "https://openfontlicense.org/open-font-license-official-text/"
-      }
+      },
+      "skipArchivedFaces": true
     },
     "montrappist": {
       "license": {

@@ -174,6 +174,135 @@ test.describe('catalogue smoke tests', () => {
     await page.keyboard.press('ArrowRight')
     await page.waitForURL((url) => url.pathname === nextHref)
   })
+
+  test('font page weight and style controls preview vendored static faces', async ({
+    page,
+  }) => {
+    await openPage(page, '/fonts/caladea/')
+
+    const sample = page.locator('section[aria-label="Specimen"] p').first()
+    const preview = () =>
+      sample.evaluate((element) => {
+        const style = getComputedStyle(element)
+        return {
+          family: style.fontFamily,
+          style: style.fontStyle,
+          weight: style.fontWeight,
+        }
+      })
+
+    expect(await preview()).toEqual({
+      family: expect.stringContaining('caladearegular'),
+      style: 'normal',
+      weight: '400',
+    })
+
+    await page.getByRole('button', { name: '700', exact: true }).click()
+    expect(await preview()).toEqual({
+      family: expect.stringContaining('caladeabold'),
+      style: 'normal',
+      weight: '700',
+    })
+
+    await page.getByRole('button', { name: 'Italic', exact: true }).click()
+    expect(await preview()).toEqual({
+      family: expect.stringContaining('caladeabold_italic'),
+      style: 'italic',
+      weight: '700',
+    })
+  })
+
+  test('every variable-axis family exposes live axis controls', async ({
+    page,
+  }) => {
+    const ids = [
+      'bitter',
+      'catamaran',
+      'fraunces',
+      'inclusive-sans',
+      'kreon',
+      'league-gothic',
+      'league-spartan',
+      'literata',
+      'lexend-deca',
+      'montserrat',
+      'rasa',
+      'ruda',
+      'signika',
+      'yaldevi',
+    ]
+
+    for (const id of ids) {
+      await openPage(page, `/fonts/${id}/`)
+      await expect(page.getByRole('heading', { level: 1 })).toBeVisible()
+      await expect(
+        page.getByRole('group', { name: 'Variable axes' }),
+      ).toBeVisible()
+      expect(await page.getByRole('slider').count()).toBeGreaterThan(0)
+      await expect(
+        page.locator('section[aria-label="Specimen"] p').first(),
+      ).toHaveCSS('font-family', /-variable/i)
+      const loaded = await page.evaluate(async () => {
+        await document.fonts.ready
+        return [...document.fonts]
+          .filter((face) => face.family.includes('-variable'))
+          .filter((face) => face.status === 'loaded').length
+      })
+      expect(loaded).toBeGreaterThan(0)
+    }
+  })
+
+  test('variable-axis sliders preview Fraunces weight and style', async ({
+    page,
+  }) => {
+    await openPage(page, '/fonts/fraunces/')
+
+    const sample = page.locator('section[aria-label="Specimen"] p').first()
+    const preview = () =>
+      sample.evaluate((element) => {
+        const style = getComputedStyle(element)
+        return {
+          family: style.fontFamily,
+          style: style.fontStyle,
+          variation: style.fontVariationSettings,
+          weight: style.fontWeight,
+        }
+      })
+
+    expect(await preview()).toMatchObject({
+      family: expect.stringContaining('fraunces-variable'),
+      style: 'normal',
+      weight: '400',
+    })
+
+    const weight = page.getByRole('slider', { name: /Weight/ })
+    await weight.focus()
+    await page.keyboard.press('End')
+    await expect(weight).toHaveValue('900')
+    await expect
+      .poll(async () => (await preview()).variation)
+      .toMatch(/wght[^0-9]+900/)
+    await expect.poll(async () => (await preview()).weight).toBe('900')
+
+    await page.getByRole('button', { name: 'Italic', exact: true }).click()
+    expect(await preview()).toMatchObject({
+      family: expect.stringContaining('fraunces-variable'),
+      style: 'italic',
+      weight: '900',
+    })
+    expect((await preview()).variation).toMatch(/wght[^0-9]+900/)
+
+    await expect
+      .poll(() =>
+        page.evaluate(async () => {
+          await document.fonts.ready
+          return [...document.fonts]
+            .filter((face) => face.family.includes('fraunces-variable'))
+            .map((face) => face.status)
+        }),
+      )
+      .toContain('loaded')
+  })
 })
 
 test.describe('375px viewport', () => {
@@ -228,5 +357,30 @@ test.describe('375px viewport', () => {
       () => document.documentElement.scrollWidth - window.innerWidth,
     )
     expect(overflowAfter).toBeLessThanOrEqual(0)
+
+    await openPage(page, '/fonts/montserrat/')
+    await expect(
+      page.getByRole('group', { name: 'Variable axes' }),
+    ).toBeVisible()
+    const weight = page.getByRole('slider', { name: /Weight/ })
+    await weight.focus()
+    await page.keyboard.press('End')
+    await expect(weight).toHaveValue('900')
+    const montserrat = page.locator('section[aria-label="Specimen"] p').first()
+    await expect(montserrat).toHaveCSS('font-weight', '900')
+    await expect(montserrat).toHaveCSS('font-family', /montserrat-variable/i)
+    const fontOverflow = await page.evaluate(
+      () => document.documentElement.scrollWidth - window.innerWidth,
+    )
+    expect(fontOverflow).toBeLessThanOrEqual(0)
+
+    await openPage(page, '/fonts/fraunces/')
+    await expect(
+      page.getByRole('group', { name: 'Variable axes' }),
+    ).toBeVisible()
+    const variableOverflow = await page.evaluate(
+      () => document.documentElement.scrollWidth - window.innerWidth,
+    )
+    expect(variableOverflow).toBeLessThanOrEqual(0)
   })
 })

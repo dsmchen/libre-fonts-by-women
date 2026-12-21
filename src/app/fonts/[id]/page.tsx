@@ -117,7 +117,11 @@ export default async function FontPage({ params }: FontPageProps) {
         className="grid gap-8 py-8 lg:grid-cols-[minmax(0,1fr)_15rem] lg:gap-12"
       >
         <div>
-          <FontSpecimen family={font.specimenFamily} />
+          <FontSpecimen
+            axes={font.variableAxes}
+            faces={font.faces}
+            family={font.specimenFamily}
+          />
           {font.assetsPending ? (
             <p className="mt-4 text-sm text-muted">
               No local font file is vendored for this family yet, so the
@@ -179,11 +183,16 @@ export default async function FontPage({ params }: FontPageProps) {
           <ul className="mt-4 divide-y divide-rule border-y border-rule">
             {font.faces.map((face) => (
               <li
-                className="grid gap-x-6 gap-y-1 py-4 sm:grid-cols-[6rem_minmax(0,1fr)] sm:items-baseline"
+                className="grid gap-x-6 gap-y-1 py-4 sm:grid-cols-[8rem_minmax(0,1fr)] sm:items-baseline"
                 key={face.file}
               >
                 <span className="text-[0.65rem] uppercase tracking-[0.14em] tabular-nums text-muted">
-                  {face.weight} {face.style === 'italic' ? 'Italic' : 'Roman'}
+                  {face.weightRange
+                    ? `${face.weightRange[0]}–${face.weightRange[1]}`
+                    : face.variable
+                      ? 'Variable'
+                      : face.weight}{' '}
+                  {face.style === 'italic' ? 'Italic' : 'Roman'}
                 </span>
                 <span
                   className="wrap-break-word text-3xl leading-[1.1] sm:text-4xl"

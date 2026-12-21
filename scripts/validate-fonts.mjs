@@ -143,6 +143,12 @@ for (const font of data) {
   ) {
     fail(`${label}: no font faces`)
   }
+  if (
+    font.variableAxes.some((axis) => axis.max > axis.min) &&
+    !font.faces?.some((face) => face.variable)
+  ) {
+    fail(`${label}: variable axes recorded but no variable face vendored`)
+  }
 
   for (const face of font.faces ?? []) {
     faceCount += 1
@@ -159,6 +165,27 @@ for (const font of data) {
       face.weight > 900
     ) {
       fail(`${label}: invalid weight for ${face.file}`)
+    }
+    if (face.weightRange !== undefined) {
+      if (
+        !Array.isArray(face.weightRange) ||
+        face.weightRange.length !== 2 ||
+        !face.weightRange.every(
+          (value) => Number.isInteger(value) && value >= 100 && value <= 900,
+        ) ||
+        face.weightRange[0] > face.weightRange[1]
+      ) {
+        fail(`${label}: invalid weight range for ${face.file}`)
+      }
+    }
+    if (face.variable !== undefined && typeof face.variable !== 'boolean') {
+      fail(`${label}: invalid variable flag for ${face.file}`)
+    }
+    const hasWeightAxis = font.variableAxes?.some(
+      (axis) => axis.tag === 'wght' && axis.max > axis.min,
+    )
+    if (face.variable && hasWeightAxis && !face.weightRange) {
+      fail(`${label}: variable face ${face.file} needs a weight range`)
     }
     if (!['normal', 'italic'].includes(face.style))
       fail(`${label}: invalid style for ${face.file}`)

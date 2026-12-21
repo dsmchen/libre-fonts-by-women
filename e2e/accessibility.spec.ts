@@ -27,6 +27,11 @@ test('font detail page is accessible', async ({ page }, testInfo) => {
   await expectAccessible(page, testInfo, 'font detail')
 })
 
+test('variable font detail page is accessible', async ({ page }, testInfo) => {
+  await openPage(page, '/fonts/fraunces/')
+  await expectAccessible(page, testInfo, 'variable font detail')
+})
+
 test('about page is accessible', async ({ page }, testInfo) => {
   await openPage(page, '/about/')
   await expectAccessible(page, testInfo, 'about')

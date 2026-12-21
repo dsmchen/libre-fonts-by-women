@@ -32,7 +32,11 @@ export type FontFace = {
   /** Path relative to /fonts, including any subdirectory. */
   file: string
   weight: number
+  /** Min/max weight for variable faces, emitted as a CSS font-weight range. */
+  weightRange?: [number, number]
   style: FontFaceStyle
+  /** True when the vendored file exposes live variation axes. */
+  variable?: boolean
 }
 
 export type DescriptionPart = {

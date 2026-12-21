@@ -626,7 +626,7 @@
     "scripts": ["Latin", "Cyrillic"],
     "familyGroup": "bitter",
     "description": "Bitter by Sol Matas is a contemporary slab serif typeface for text, specially designed for comfortably reading on any computer or device.",
-    "specimenFamily": "bitterregular",
+    "specimenFamily": "bitter-variable",
     "links": [
       {
         "kind": "download",
@@ -635,22 +635,20 @@
     ],
     "faces": [
       {
-        "family": "bitteritalic",
-        "file": "bitter-italic-webfont.woff2",
+        "family": "bitter-variable",
+        "file": "bitter-italic-variable.woff2",
         "weight": 400,
-        "style": "italic"
+        "weightRange": [100, 900],
+        "style": "italic",
+        "variable": true
       },
       {
-        "family": "bitterregular",
-        "file": "bitter-regular-webfont.woff2",
+        "family": "bitter-variable",
+        "file": "bitter-variable.woff2",
         "weight": 400,
-        "style": "normal"
-      },
-      {
-        "family": "bitterbold",
-        "file": "bitter-bold-webfont.woff2",
-        "weight": 700,
-        "style": "normal"
+        "weightRange": [100, 900],
+        "style": "normal",
+        "variable": true
       }
     ],
     "variableAxes": [
@@ -885,7 +883,7 @@
     "scripts": ["Latin", "Tamil"],
     "familyGroup": "catamaran",
     "description": "Catamaran by Pria Ravichandran Latin and Tamil text type family designed for the digital age. The Tamil is monolinear and was designed alongside the sans serif Latin and Devanagari family Palanquin.",
-    "specimenFamily": "catamaranregular",
+    "specimenFamily": "catamaran-variable",
     "links": [
       {
         "kind": "download",
@@ -894,58 +892,12 @@
     ],
     "faces": [
       {
-        "family": "catamaranthin",
-        "file": "catamaran-thin-webfont.woff2",
-        "weight": 100,
-        "style": "normal"
-      },
-      {
-        "family": "catamaranextralight",
-        "file": "catamaran-extralight-webfont.woff2",
-        "weight": 200,
-        "style": "normal"
-      },
-      {
-        "family": "catamaranlight",
-        "file": "catamaran-light-webfont.woff2",
-        "weight": 300,
-        "style": "normal"
-      },
-      {
-        "family": "catamaranregular",
-        "file": "catamaran-regular-webfont.woff2",
+        "family": "catamaran-variable",
+        "file": "catamaran-variable.woff2",
         "weight": 400,
-        "style": "normal"
-      },
-      {
-        "family": "catamaranmedium",
-        "file": "catamaran-medium-webfont.woff2",
-        "weight": 500,
-        "style": "normal"
-      },
-      {
-        "family": "catamaransemibold",
-        "file": "catamaran-semibold-webfont.woff2",
-        "weight": 600,
-        "style": "normal"
-      },
-      {
-        "family": "catamaranbold",
-        "file": "catamaran-bold-webfont.woff2",
-        "weight": 700,
-        "style": "normal"
-      },
-      {
-        "family": "catamaranextrabold",
-        "file": "catamaran-extrabold-webfont.woff2",
-        "weight": 800,
-        "style": "normal"
-      },
-      {
-        "family": "catamaranblack",
-        "file": "catamaran-black-webfont.woff2",
-        "weight": 900,
-        "style": "normal"
+        "weightRange": [100, 900],
+        "style": "normal",
+        "variable": true
       }
     ],
     "variableAxes": [
@@ -1673,7 +1625,7 @@
     "scripts": ["Latin"],
     "familyGroup": "fraunces",
     "description": "Fraunces by Phaedra Charles and Flavia Zimbardi is a display, \"Old Style\" soft-serif typeface inspired by the mannerisms of early 20th century typefaces such as Windsor, Souvenir, and the Cooper Series.",
-    "specimenFamily": "fraunces",
+    "specimenFamily": "fraunces-variable",
     "links": [
       {
         "kind": "info",
@@ -1690,6 +1642,22 @@
         "file": "Fraunces72ptSuperSoft-Light.woff2",
         "weight": 300,
         "style": "normal"
+      },
+      {
+        "family": "fraunces-variable",
+        "file": "fraunces-italic-variable.woff2",
+        "weight": 400,
+        "weightRange": [100, 900],
+        "style": "italic",
+        "variable": true
+      },
+      {
+        "family": "fraunces-variable",
+        "file": "fraunces-variable.woff2",
+        "weight": 400,
+        "weightRange": [100, 900],
+        "style": "normal",
+        "variable": true
       }
     ],
     "variableAxes": [
@@ -2001,7 +1969,7 @@
     "familyGroup": "inclusive-sans",
     "description": "Inclusive Sans by Olivia King is a friendly personality text font designed for accessibility and readability. Inclusive Sans incorporates the following key features: Clear distinction between I, l and 1. Non-mirroring of letters d, b, q and p. Distinction between O and 0. Wider, more open counter forms on c, o, a and e. A higher x-height for easier readability at small sizes. Wider default letter-spacing. Clear difference between capital height and ascender height. Living and working on Gadigal Country (Sydney, Australia) Olivia King felt it was important to include support for Aboriginal and Torres Strait Islander languages. She added an additional 48 glyphs with the help of Vincent Chan (in consultation with Sasha Wilmouth from the University of Melbourne).",
     "stylesNote": "Inclusive Sans has Semi-bold Italic.",
-    "specimenFamily": "inclusive-sans",
+    "specimenFamily": "inclusive-sans-variable",
     "links": [
       {
         "kind": "download",
@@ -2010,16 +1978,20 @@
     ],
     "faces": [
       {
-        "family": "inclusive-sans",
-        "file": "InclusiveSans-Regular.woff2",
+        "family": "inclusive-sans-variable",
+        "file": "inclusive-sans-italic-variable.woff2",
         "weight": 400,
-        "style": "normal"
+        "weightRange": [300, 700],
+        "style": "italic",
+        "variable": true
       },
       {
-        "family": "inclusive-sans",
-        "file": "InclusiveSans-SemiBoldItalic.woff2",
-        "weight": 600,
-        "style": "italic"
+        "family": "inclusive-sans-variable",
+        "file": "inclusive-sans-variable.woff2",
+        "weight": 400,
+        "weightRange": [300, 700],
+        "style": "normal",
+        "variable": true
       }
     ],
     "variableAxes": [
@@ -2352,7 +2324,7 @@
     "scripts": ["Latin"],
     "familyGroup": "kreon",
     "description": "Kreon by Julia Petretta targets text typesetting for magazines and news sites. With a slight slab-serif look and the low contrast design, it is a sturdy typeface for your website, blog or online magazine. Its friendly feel will soon be accompanied by a sans serif as well as italics. Enjoy.",
-    "specimenFamily": "kreonregular",
+    "specimenFamily": "kreon-variable",
     "links": [
       {
         "kind": "download",
@@ -2361,22 +2333,12 @@
     ],
     "faces": [
       {
-        "family": "kreonlight",
-        "file": "kreon-light-webfont.woff2",
-        "weight": 300,
-        "style": "normal"
-      },
-      {
-        "family": "kreonregular",
-        "file": "kreon-regular-webfont.woff2",
+        "family": "kreon-variable",
+        "file": "kreon-variable.woff2",
         "weight": 400,
-        "style": "normal"
-      },
-      {
-        "family": "kreonbold",
-        "file": "kreon-bold-webfont.woff2",
-        "weight": 700,
-        "style": "normal"
+        "weightRange": [300, 700],
+        "style": "normal",
+        "variable": true
       }
     ],
     "variableAxes": [
@@ -2439,7 +2401,7 @@
     "scripts": ["Latin"],
     "familyGroup": "league-gothic",
     "description": "League Gothic by Caroline Hadilaksono, Micah Rich and Tyler Finck is a revival of an old classic, and one of our favorite typefaces, Alternate Gothic #1. It was originally designed by Morris Fuller Benton for the American Type Founders Company in 1903. The company went bankrupt in 1993, and since the original typeface was created before 1923, the typeface is in the public domain.",
-    "specimenFamily": "league_gothicregular",
+    "specimenFamily": "league-gothic-variable",
     "links": [
       {
         "kind": "download",
@@ -2458,6 +2420,13 @@
         "file": "leaguegothic-italic-webfont.woff2",
         "weight": 400,
         "style": "italic"
+      },
+      {
+        "family": "league-gothic-variable",
+        "file": "league-gothic-variable.woff2",
+        "weight": 400,
+        "style": "normal",
+        "variable": true
       },
       {
         "family": "league_gothicCnRg",
@@ -2498,7 +2467,7 @@
     "scripts": ["Latin"],
     "familyGroup": "league-spartan",
     "description": "League Spartan by Caroline Hadilaksono, Micah Rich and Tyler Finck is a bold, modern, geometric sans-serif that has no problem kicking its enemies in the chest. Taking a strong influence from ATF’s classic Spartan family, we’re starting our own family out with a single strong weight. We’ve put a few unique touches into a beautiful, historical typeface, and made sure to include an extensive characterset – currently totaling over 300 glyphs.",
-    "specimenFamily": "league_spartanbold",
+    "specimenFamily": "league-spartan-variable",
     "links": [
       {
         "kind": "download",
@@ -2507,16 +2476,18 @@
     ],
     "faces": [
       {
-        "family": "league_spartanbold",
-        "file": "leaguespartan-bold-webfont.woff2",
-        "weight": 700,
-        "style": "normal"
+        "family": "league-spartan-variable",
+        "file": "league-spartan-variable.woff2",
+        "weight": 400,
+        "weightRange": [200, 900],
+        "style": "normal",
+        "variable": true
       }
     ],
     "variableAxes": [
       {
         "tag": "wght",
-        "min": 100,
+        "min": 200,
         "max": 900,
         "default": 400
       }
@@ -2578,7 +2549,7 @@
     "scripts": ["Latin", "Cyrillic", "Greek"],
     "familyGroup": "literata",
     "description": "Literata (italic, bold, …) by Veronika Burian, Irene Vlachou, Vera Evstafieva and Jose Scaglione (TypeTogether) is a contemporary serif typeface family designed for long-form reading especially in eBooks. Regular, Medium, Semi-bold and Bold + Italic, Medium italic, Semi-bold italic and Bold italic.",
-    "specimenFamily": "Literata",
+    "specimenFamily": "literata-variable",
     "links": [
       {
         "kind": "download",
@@ -2587,52 +2558,20 @@
     ],
     "faces": [
       {
-        "family": "Literata",
-        "file": "literata-italic-webfont.woff2",
+        "family": "literata-variable",
+        "file": "literata-italic-variable.woff2",
         "weight": 400,
-        "style": "italic"
+        "weightRange": [200, 900],
+        "style": "italic",
+        "variable": true
       },
       {
-        "family": "Literata",
-        "file": "literata-regular-webfont.woff2",
+        "family": "literata-variable",
+        "file": "literata-variable.woff2",
         "weight": 400,
-        "style": "normal"
-      },
-      {
-        "family": "Literata",
-        "file": "literata-mediumitalic-webfont.woff2",
-        "weight": 500,
-        "style": "italic"
-      },
-      {
-        "family": "Literata",
-        "file": "literata-medium-webfont.woff2",
-        "weight": 500,
-        "style": "normal"
-      },
-      {
-        "family": "Literata",
-        "file": "literata-semibolditalic-webfont.woff2",
-        "weight": 600,
-        "style": "italic"
-      },
-      {
-        "family": "Literata",
-        "file": "literata-semibold-webfont.woff2",
-        "weight": 600,
-        "style": "normal"
-      },
-      {
-        "family": "Literata",
-        "file": "literata-bolditalic-webfont.woff2",
-        "weight": 700,
-        "style": "italic"
-      },
-      {
-        "family": "Literata",
-        "file": "literata-bold-webfont.woff2",
-        "weight": 700,
-        "style": "normal"
+        "weightRange": [200, 900],
+        "style": "normal",
+        "variable": true
       }
     ],
     "variableAxes": [
@@ -2667,7 +2606,7 @@
     "scripts": ["Latin"],
     "familyGroup": "lexend-deca",
     "description": "Lexend Deca Exa, Giga, Mega, Peta, Tera, Zetta by Bonnie Shaver-Troup and Thomas Jockin is a variable font designed to improve reading, based on a study by educational therapist Bonnie Shaver-Troup who identified that the use of a sans-serif font reduces cognitive noise, expanded scaling improves potential for character recognition and hyper-expansion of character spacing creates a greater lag time and reduces potential crowding and masking effects.",
-    "specimenFamily": "lexend-deca",
+    "specimenFamily": "lexend-deca-variable",
     "links": [
       {
         "kind": "info",
@@ -2679,6 +2618,14 @@
       }
     ],
     "faces": [
+      {
+        "family": "lexend-deca-variable",
+        "file": "lexend-deca-variable.woff2",
+        "weight": 400,
+        "weightRange": [100, 900],
+        "style": "normal",
+        "variable": true
+      },
       {
         "family": "lexend-deca",
         "file": "lexenddeca-regular-webfont.woff2",
@@ -2948,7 +2895,7 @@
     "scripts": ["Latin", "Cyrillic"],
     "familyGroup": "montserrat",
     "description": "Montserrat by Julieta Ulanovsky is inspired by old posters and signs in the traditional neighborhood of Buenos Aires called Montserrat from the first half of the twentieth century. As urban development changes this place, it will never return to its original form and loses forever the designs that are so special and unique. The aim of the font was to rescue and set it free, under a free, libre and open source license, the SIL Open Font License.",
-    "specimenFamily": "montserratregular",
+    "specimenFamily": "montserrat-variable",
     "links": [
       {
         "kind": "download",
@@ -2957,112 +2904,20 @@
     ],
     "faces": [
       {
-        "family": "montserratthin_italic",
-        "file": "montserrat-thinitalic-webfont.woff2",
-        "weight": 100,
-        "style": "italic"
-      },
-      {
-        "family": "montserratthin",
-        "file": "montserrat-thin-webfont.woff2",
-        "weight": 100,
-        "style": "normal"
-      },
-      {
-        "family": "montserratextralight_italic",
-        "file": "montserrat-extralightitalic-webfont.woff2",
-        "weight": 200,
-        "style": "italic"
-      },
-      {
-        "family": "montserratextralight",
-        "file": "montserrat-extralight-webfont.woff2",
-        "weight": 200,
-        "style": "normal"
-      },
-      {
-        "family": "montserratlight_italic",
-        "file": "montserrat-lightitalic-webfont.woff2",
-        "weight": 300,
-        "style": "italic"
-      },
-      {
-        "family": "montserratlight",
-        "file": "montserrat-light-webfont.woff2",
-        "weight": 300,
-        "style": "normal"
-      },
-      {
-        "family": "montserratitalic",
-        "file": "montserrat-italic-webfont.woff2",
+        "family": "montserrat-variable",
+        "file": "montserrat-italic-variable.woff2",
         "weight": 400,
-        "style": "italic"
+        "weightRange": [100, 900],
+        "style": "italic",
+        "variable": true
       },
       {
-        "family": "montserratregular",
-        "file": "montserrat-regular-webfont.woff2",
+        "family": "montserrat-variable",
+        "file": "montserrat-variable.woff2",
         "weight": 400,
-        "style": "normal"
-      },
-      {
-        "family": "montserratmedium_italic",
-        "file": "montserrat-mediumitalic-webfont.woff2",
-        "weight": 500,
-        "style": "italic"
-      },
-      {
-        "family": "montserratmedium",
-        "file": "montserrat-medium-webfont.woff2",
-        "weight": 500,
-        "style": "normal"
-      },
-      {
-        "family": "montserratsemibold_italic",
-        "file": "montserrat-semibolditalic-webfont.woff2",
-        "weight": 600,
-        "style": "italic"
-      },
-      {
-        "family": "montserratsemibold",
-        "file": "montserrat-semibold-webfont.woff2",
-        "weight": 600,
-        "style": "normal"
-      },
-      {
-        "family": "montserratbold_italic",
-        "file": "montserrat-bolditalic-webfont.woff2",
-        "weight": 700,
-        "style": "italic"
-      },
-      {
-        "family": "montserratbold",
-        "file": "montserrat-bold-webfont.woff2",
-        "weight": 700,
-        "style": "normal"
-      },
-      {
-        "family": "montserratextrabold_italic",
-        "file": "montserrat-extrabolditalic-webfont.woff2",
-        "weight": 800,
-        "style": "italic"
-      },
-      {
-        "family": "montserratextrabold",
-        "file": "montserrat-extrabold-webfont.woff2",
-        "weight": 800,
-        "style": "normal"
-      },
-      {
-        "family": "montserratblack_italic",
-        "file": "montserrat-blackitalic-webfont.woff2",
-        "weight": 900,
-        "style": "italic"
-      },
-      {
-        "family": "montserratblack",
-        "file": "montserrat-black-webfont.woff2",
-        "weight": 900,
-        "style": "normal"
+        "weightRange": [100, 900],
+        "style": "normal",
+        "variable": true
       }
     ],
     "variableAxes": [
@@ -3810,7 +3665,7 @@
     "scripts": ["Latin", "Gujarati"],
     "familyGroup": "rasa",
     "description": "Rasa by Anna Giedryś and David Březina is a Latin, Gujarati and Kachchi script.",
-    "specimenFamily": "rasaregular",
+    "specimenFamily": "rasa-variable",
     "links": [
       {
         "kind": "download",
@@ -3819,34 +3674,20 @@
     ],
     "faces": [
       {
-        "family": "rasalight",
-        "file": "rasa-light-webfont.woff2",
-        "weight": 300,
-        "style": "normal"
-      },
-      {
-        "family": "rasaregular",
-        "file": "rasa-regular-webfont.woff2",
+        "family": "rasa-variable",
+        "file": "rasa-italic-variable.woff2",
         "weight": 400,
-        "style": "normal"
+        "weightRange": [300, 700],
+        "style": "italic",
+        "variable": true
       },
       {
-        "family": "rasamedium",
-        "file": "rasa-medium-webfont.woff2",
-        "weight": 500,
-        "style": "normal"
-      },
-      {
-        "family": "rasasemibold",
-        "file": "rasa-semibold-webfont.woff2",
-        "weight": 600,
-        "style": "normal"
-      },
-      {
-        "family": "rasabold",
-        "file": "rasa-bold-webfont.woff2",
-        "weight": 700,
-        "style": "normal"
+        "family": "rasa-variable",
+        "file": "rasa-variable.woff2",
+        "weight": 400,
+        "weightRange": [300, 700],
+        "style": "normal",
+        "variable": true
       }
     ],
     "variableAxes": [
@@ -3875,7 +3716,7 @@
     "scripts": ["Latin", "Cyrillic"],
     "familyGroup": "ruda",
     "description": "Ruda by Mariela Monsalve and Angelina Sánchez is a sans serif typeface originally developed for a specific context of use, product labels. Designed by Mariela Monsalve and Angelina S‡nchez, Ruda features a very large x-height, low cap-height and open forms.",
-    "specimenFamily": "rudaregular",
+    "specimenFamily": "ruda-variable",
     "links": [
       {
         "kind": "download",
@@ -3884,22 +3725,12 @@
     ],
     "faces": [
       {
-        "family": "rudaregular",
-        "file": "ruda-regular-webfont.woff2",
+        "family": "ruda-variable",
+        "file": "ruda-variable.woff2",
         "weight": 400,
-        "style": "normal"
-      },
-      {
-        "family": "rudabold",
-        "file": "ruda-bold-webfont.woff2",
-        "weight": 700,
-        "style": "normal"
-      },
-      {
-        "family": "rudablack",
-        "file": "ruda-black-webfont.woff2",
-        "weight": 900,
-        "style": "normal"
+        "weightRange": [400, 900],
+        "style": "normal",
+        "variable": true
       }
     ],
     "variableAxes": [
@@ -3928,7 +3759,7 @@
     "scripts": ["Latin"],
     "familyGroup": "signika",
     "description": "Signika by Anna Giedryś is a sans-serif with a gentle character, developed for wayfinding, signage, and other media where clarity of information is required.",
-    "specimenFamily": "signikaregular",
+    "specimenFamily": "signika-variable",
     "links": [
       {
         "kind": "download",
@@ -3937,28 +3768,12 @@
     ],
     "faces": [
       {
-        "family": "signikalight",
-        "file": "signika-light-webfont.woff2",
-        "weight": 300,
-        "style": "normal"
-      },
-      {
-        "family": "signikaregular",
-        "file": "signika-regular-webfont.woff2",
+        "family": "signika-variable",
+        "file": "signika-variable.woff2",
         "weight": 400,
-        "style": "normal"
-      },
-      {
-        "family": "signikasemibold",
-        "file": "signika-semibold-webfont.woff2",
-        "weight": 600,
-        "style": "normal"
-      },
-      {
-        "family": "signikabold",
-        "file": "signika-bold-webfont.woff2",
-        "weight": 700,
-        "style": "normal"
+        "weightRange": [300, 700],
+        "style": "normal",
+        "variable": true
       }
     ],
     "variableAxes": [
@@ -4429,7 +4244,7 @@
     "scripts": ["Latin", "Sinhala"],
     "familyGroup": "yaldevi",
     "description": "Yaldevi by Sol Matas and Mooniak is a narrow font intended for titles and short texts in the web, with support for Sinhala, Tamil, and Latin. The name ‘Yaldevi’ is taken from the name of a major intercity train in Sri Lanka that run from Colombo to northern city Jaffna.",
-    "specimenFamily": "yaldevi_jaffnaregular",
+    "specimenFamily": "yaldevi-variable",
     "links": [
       {
         "kind": "download",
@@ -4460,6 +4275,14 @@
         "file": "yaldevijaffna-light-webfont.woff2",
         "weight": 300,
         "style": "normal"
+      },
+      {
+        "family": "yaldevi-variable",
+        "file": "yaldevi-variable.woff2",
+        "weight": 400,
+        "weightRange": [200, 700],
+        "style": "normal",
+        "variable": true
       },
       {
         "family": "yaldevi_colomboregular",

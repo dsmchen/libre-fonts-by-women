@@ -34,9 +34,11 @@ attribution docs.
   search (`⌘K` / `Ctrl K`, `/`, `Escape`), dropdown navigation and previous/next
   font browsing.
 - **Live specimens** — index specimens load lazily as rows enter the viewport,
-  and each font page has an editable sample plus a preview of every vendored
-  face. All 93 records (85 families, 282 faces) are included with their original
-  licenses and source links.
+  and each font page has an editable sample, weight and style controls for
+  static families with multiple vendored faces, live variable-axis sliders for
+  every family whose metadata records axes, plus a preview of every face. All
+  93 records (85 families, 246 faces) are included with their original licenses
+  and source links.
 - **Considered interface details** — system, light and dark themes persist in
   `localStorage` and sync across tabs; custom dropdowns support full keyboard
   use; micro-interactions respect `prefers-reduced-motion`.
@@ -64,8 +66,7 @@ attribution docs.
 - The visual language is editorial and restrained, letting the type specimens
   carry the page while still including dark mode and motion polish.
 
-Possible next steps: interactive controls for the 14 variable fonts’ axes, and
-Lighthouse performance budgets.
+Possible next steps: Lighthouse performance budgets.
 
 ## Tech stack
 
