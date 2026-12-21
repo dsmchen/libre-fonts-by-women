@@ -135,7 +135,7 @@ export function Dropdown<T extends string>({
       ref={containerRef}
     >
       <button
-        aria-controls={menuId}
+        aria-controls={open ? menuId : undefined}
         aria-expanded={open}
         aria-haspopup="menu"
         aria-label={ariaLabel}
@@ -157,7 +157,7 @@ export function Dropdown<T extends string>({
           role="menu"
         >
           {options.map((option, index) => (
-            <li key={option.value}>
+            <li key={option.value} role="none">
               <button
                 aria-checked={value === option.value}
                 className={DROPDOWN_ITEM}
