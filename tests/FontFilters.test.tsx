@@ -130,3 +130,75 @@ test('modified "/" does not steal focus', () => {
 
   expect(document.activeElement).not.toBe(input)
 })
+
+test('script dropdown opens, selects an option and closes', () => {
+  const onScriptChange = vi.fn()
+  renderFilters({ onScriptChange })
+  const trigger = screen.getByRole('button', {
+    name: 'Filter by script: All scripts',
+  })
+
+  fireEvent.click(trigger)
+
+  expect(trigger.getAttribute('aria-expanded')).toBe('true')
+  expect(
+    screen
+      .getByRole('menuitemradio', { name: 'All scripts' })
+      .getAttribute('aria-checked'),
+  ).toBe('true')
+  const latin = screen.getByRole('menuitemradio', { name: 'Latin' })
+  expect(latin.getAttribute('aria-checked')).toBe('false')
+
+  fireEvent.click(latin)
+
+  expect(onScriptChange).toHaveBeenCalledWith('Latin')
+  expect(screen.queryByRole('menu')).toBeNull()
+  expect(document.activeElement).toBe(trigger)
+})
+
+test('sort dropdown selects an option and closes on Escape', () => {
+  const onSortChange = vi.fn()
+  renderFilters({ onSortChange })
+  const trigger = screen.getByRole('button', {
+    name: 'Sort fonts: Name A–Z',
+  })
+
+  fireEvent.click(trigger)
+  expect(
+    screen
+      .getByRole('menuitemradio', { name: 'Name A–Z' })
+      .getAttribute('aria-checked'),
+  ).toBe('true')
+
+  fireEvent.click(screen.getByRole('menuitemradio', { name: 'Designer' }))
+  expect(onSortChange).toHaveBeenCalledWith('designer')
+
+  fireEvent.click(trigger)
+  const current = screen.getByRole('menuitemradio', { name: 'Name A–Z' })
+  expect(document.activeElement).toBe(current)
+
+  fireEvent.keyDown(current, { key: 'Escape' })
+  expect(screen.queryByRole('menu')).toBeNull()
+  expect(document.activeElement).toBe(trigger)
+})
+
+test('rotates the chevron while a dropdown is open', () => {
+  renderFilters()
+  const trigger = screen.getByRole('button', {
+    name: 'Filter by script: All scripts',
+  })
+  const chevron = () => trigger.querySelector('svg')?.getAttribute('class')
+
+  expect(chevron()).not.toContain('rotate-180')
+
+  fireEvent.click(trigger)
+  expect(chevron()).toContain('rotate-180')
+
+  fireEvent.keyDown(
+    screen.getByRole('menuitemradio', { name: 'All scripts' }),
+    {
+      key: 'Escape',
+    },
+  )
+  expect(chevron()).not.toContain('rotate-180')
+})

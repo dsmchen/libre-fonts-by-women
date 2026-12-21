@@ -56,12 +56,33 @@ function searchbox() {
   return screen.getByRole('searchbox') as HTMLInputElement
 }
 
-function scriptSelect() {
-  return screen.getByLabelText('Filter by script') as HTMLSelectElement
+function scriptButton() {
+  return screen.getByRole('button', { name: /^Filter by script:/ })
 }
 
-function sortSelect() {
-  return screen.getByLabelText('Sort fonts') as HTMLSelectElement
+function sortButton() {
+  return screen.getByRole('button', { name: /^Sort fonts:/ })
+}
+
+function scriptValue() {
+  return scriptButton().textContent?.trim()
+}
+
+function sortValue() {
+  return sortButton().textContent?.trim()
+}
+
+function chooseOption(button: HTMLElement, name: string) {
+  fireEvent.click(button)
+  fireEvent.click(screen.getByRole('menuitemradio', { name }))
+}
+
+function chooseScript(name: string) {
+  chooseOption(scriptButton(), name)
+}
+
+function chooseSort(name: string) {
+  chooseOption(sortButton(), name)
 }
 
 beforeEach(() => {
@@ -86,8 +107,8 @@ test('hydrates filters from the URL and shows matching fonts', () => {
   expect(
     screen.getByRole('button', { name: 'All' }).getAttribute('aria-pressed'),
   ).toBe('false')
-  expect(scriptSelect().value).toBe('Latin')
-  expect(sortSelect().value).toBe('designer')
+  expect(scriptValue()).toBe('Latin')
+  expect(sortValue()).toBe('Designer')
   expect(rowHrefs()).toEqual(['/fonts/acrata/'])
   expect(screen.getByText('1 of 4')).toBeTruthy()
 })
@@ -97,7 +118,7 @@ test('ignores an unknown sort value from the URL', () => {
   render(<FontIndex fonts={fonts} />)
 
   expect(searchbox().value).toBe('arabic')
-  expect(sortSelect().value).toBe('name')
+  expect(sortValue()).toBe('Name A–Z')
   expect(rowHrefs()).toEqual(['/fonts/nadia/'])
   expect(window.location.search).toBe('?q=arabic')
 })
@@ -123,17 +144,17 @@ test('filters by search, category and script', () => {
   ).toBe('true')
 
   fireEvent.click(screen.getByRole('button', { name: 'All' }))
-  fireEvent.change(scriptSelect(), { target: { value: 'Devanagari' } })
+  chooseScript('Devanagari')
   expect(rowHrefs()).toEqual(['/fonts/hind/'])
 
-  fireEvent.change(scriptSelect(), { target: { value: '' } })
+  chooseScript('All scripts')
   expect(rowHrefs()).toHaveLength(4)
 })
 
 test('sorts by descending name and designer', () => {
   render(<FontIndex fonts={fonts} />)
 
-  fireEvent.change(sortSelect(), { target: { value: 'name-desc' } })
+  chooseSort('Name Z–A')
   expect(rowHrefs()).toEqual([
     '/fonts/nadia/',
     '/fonts/hind/',
@@ -141,7 +162,7 @@ test('sorts by descending name and designer', () => {
     '/fonts/acrata/',
   ])
 
-  fireEvent.change(sortSelect(), { target: { value: 'designer' } })
+  chooseSort('Designer')
   expect(rowHrefs()).toEqual([
     '/fonts/nadia/',
     '/fonts/acrata/',
@@ -159,20 +180,20 @@ test('writes non-default filters to the URL', () => {
   fireEvent.click(screen.getByRole('button', { name: 'slab' }))
   expect(window.location.search).toBe('?q=Bitter&category=slab')
 
-  fireEvent.change(scriptSelect(), { target: { value: 'Latin' } })
+  chooseScript('Latin')
   expect(window.location.search).toBe('?q=Bitter&category=slab&script=Latin')
 
-  fireEvent.change(sortSelect(), { target: { value: 'designer' } })
+  chooseSort('Designer')
   expect(window.location.search).toBe(
     '?q=Bitter&category=slab&script=Latin&sort=designer',
   )
 
-  fireEvent.change(sortSelect(), { target: { value: 'name' } })
+  chooseSort('Name A–Z')
   expect(window.location.search).toBe('?q=Bitter&category=slab&script=Latin')
 
   fireEvent.change(searchbox(), { target: { value: '' } })
   fireEvent.click(screen.getByRole('button', { name: 'All' }))
-  fireEvent.change(scriptSelect(), { target: { value: '' } })
+  chooseScript('All scripts')
   expect(window.location.search).toBe('')
 })
 
@@ -180,7 +201,7 @@ test('shows the empty state and clears every filter', () => {
   render(<FontIndex fonts={fonts} />)
 
   fireEvent.click(screen.getByRole('button', { name: 'serif' }))
-  fireEvent.change(scriptSelect(), { target: { value: 'Arabic' } })
+  chooseScript('Arabic')
   expect(screen.getByText(/No fonts match/).textContent).toBe(
     'No fonts match these filters.',
   )
@@ -193,7 +214,7 @@ test('shows the empty state and clears every filter', () => {
 
   fireEvent.click(screen.getByRole('button', { name: 'Clear filters' }))
   expect(searchbox().value).toBe('')
-  expect(scriptSelect().value).toBe('')
+  expect(scriptValue()).toBe('All scripts')
   expect(
     screen.getByRole('button', { name: 'All' }).getAttribute('aria-pressed'),
   ).toBe('true')
@@ -215,8 +236,8 @@ test('restores filters from history on popstate', () => {
       .getByRole('button', { name: 'display' })
       .getAttribute('aria-pressed'),
   ).toBe('true')
-  expect(scriptSelect().value).toBe('Arabic')
-  expect(sortSelect().value).toBe('name-desc')
+  expect(scriptValue()).toBe('Arabic')
+  expect(sortValue()).toBe('Name Z–A')
   expect(rowHrefs()).toEqual(['/fonts/nadia/'])
 })
 
@@ -228,6 +249,6 @@ test('falls back to name sort on popstate with an unknown sort', () => {
     window.dispatchEvent(new PopStateEvent('popstate'))
   })
 
-  expect(sortSelect().value).toBe('name')
+  expect(sortValue()).toBe('Name A–Z')
   expect(rowHrefs()).toHaveLength(4)
 })

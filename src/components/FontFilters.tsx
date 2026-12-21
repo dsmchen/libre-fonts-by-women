@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
+import { Dropdown } from './Dropdown'
 import { CATEGORIES, SORTS } from '@/lib/font-index'
 import type { SortKey } from '@/lib/font-index'
 import { isTypingTarget } from '@/lib/keyboard'
@@ -8,8 +9,26 @@ import { isTypingTarget } from '@/lib/keyboard'
 const PILL =
   'border border-rule px-2.5 py-1 text-[0.65rem] uppercase tracking-[0.14em] text-muted transition-colors hover:border-ink hover:text-ink aria-pressed:border-ink aria-pressed:bg-ink aria-pressed:text-paper'
 
-const SELECT =
-  'min-w-[9rem] shrink-0 border border-rule bg-paper px-2 py-1.5 text-[0.65rem] uppercase tracking-[0.14em]'
+const SORT_OPTIONS: ReadonlyArray<{ value: SortKey; label: string }> = (
+  Object.keys(SORTS) as SortKey[]
+).map((value) => ({ value, label: SORTS[value] }))
+
+function ChevronIcon({ open }: { open: boolean }) {
+  return (
+    <svg
+      aria-hidden="true"
+      className={`h-3 w-3 shrink-0 transition-transform${open ? ' rotate-180' : ''}`}
+      fill="none"
+      stroke="currentColor"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth="1.5"
+      viewBox="0 0 24 24"
+    >
+      <path d="m6 9 6 6 6-6" />
+    </svg>
+  )
+}
 
 type FontFiltersProps = {
   query: string
@@ -124,38 +143,39 @@ export function FontFilters({
           </label>
 
           <div className="flex flex-wrap items-center gap-2">
-            <label>
-              <span className="sr-only">Filter by script</span>
-              <select
-                className={SELECT}
-                onChange={(event) => onScriptChange(event.target.value)}
-                value={script}
-              >
-                <option value="">All scripts</option>
-                {scriptOptions.map((item) => (
-                  <option key={item} value={item}>
-                    {item}
-                  </option>
-                ))}
-              </select>
-            </label>
+            <Dropdown
+              ariaLabel={`Filter by script: ${script || 'All scripts'}`}
+              onChange={onScriptChange}
+              options={[
+                { value: '', label: 'All scripts' },
+                ...scriptOptions.map((item) => ({
+                  value: item,
+                  label: item,
+                })),
+              ]}
+              trigger={(open) => (
+                <>
+                  {script || 'All scripts'}
+                  <ChevronIcon open={open} />
+                </>
+              )}
+              triggerClassName="min-w-36 justify-between"
+              value={script}
+            />
 
-            <label>
-              <span className="sr-only">Sort fonts</span>
-              <select
-                className={SELECT}
-                onChange={(event) =>
-                  onSortChange(event.target.value as SortKey)
-                }
-                value={sort}
-              >
-                {Object.entries(SORTS).map(([value, label]) => (
-                  <option key={value} value={value}>
-                    {label}
-                  </option>
-                ))}
-              </select>
-            </label>
+            <Dropdown
+              ariaLabel={`Sort fonts: ${SORTS[sort]}`}
+              onChange={onSortChange}
+              options={SORT_OPTIONS}
+              trigger={(open) => (
+                <>
+                  {SORTS[sort]}
+                  <ChevronIcon open={open} />
+                </>
+              )}
+              triggerClassName="min-w-36 justify-between"
+              value={sort}
+            />
           </div>
         </div>
 
