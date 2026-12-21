@@ -114,6 +114,15 @@ test('supports arrow keys, Home, End and Escape', () => {
   expect(document.activeElement).toBe(trigger())
 })
 
+test('applies theme changes synchronously for the CSS color swap', () => {
+  render(<ThemeSwitcher />)
+  openMenu()
+  fireEvent.click(option('Dark'))
+
+  expect(document.documentElement.dataset.theme).toBe('dark')
+  expect(localStorage.getItem(THEME_STORAGE_KEY)).toBe('dark')
+})
+
 test('follows preference changes from another tab', () => {
   render(<ThemeSwitcher />)
   openMenu()

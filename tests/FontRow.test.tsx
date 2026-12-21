@@ -96,6 +96,9 @@ test('renders row metadata, tags and the bilingual description', () => {
   expect(link.textContent).toContain('Une description. A slab serif.')
   const french = container.querySelector('span[lang="fr"]')
   expect(french?.textContent).toBe('Une description. ')
+  const row = container.querySelector('li') as HTMLElement
+  expect(row.classList.contains('font-row')).toBe(true)
+  expect(row.style.animationDelay).toBe('96ms')
 })
 
 test('lazy-loads the specimen when the row intersects the viewport', () => {

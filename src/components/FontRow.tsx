@@ -54,7 +54,11 @@ export function FontRow({
   const specimen = visible ? font.specimenFamily : undefined
 
   return (
-    <li ref={rowRef} className="group">
+    <li
+      ref={rowRef}
+      className="group font-row"
+      style={{ animationDelay: `${Math.min(index, 6) * 16}ms` }}
+    >
       <Link
         className="-mx-2 grid gap-x-6 gap-y-2 px-2 py-6 focus-visible:outline-offset-[-3px] sm:grid-cols-[2.5rem_minmax(0,1fr)_auto]"
         href={`/fonts/${font.id}/`}

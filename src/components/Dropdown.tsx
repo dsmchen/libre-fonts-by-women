@@ -13,10 +13,10 @@ export const DROPDOWN_TRIGGER =
   'flex items-center gap-1.5 border border-rule px-2 py-1 text-[0.65rem] uppercase tracking-[0.14em] text-muted transition-colors hover:border-ink hover:text-ink aria-expanded:border-ink aria-expanded:bg-ink aria-expanded:text-paper'
 
 export const DROPDOWN_MENU =
-  'absolute right-0 top-full z-20 mt-2 min-w-36 border border-rule bg-paper p-1.5'
+  'dropdown-menu absolute right-0 top-full z-20 mt-2 min-w-36 border border-rule bg-paper p-1.5'
 
 export const DROPDOWN_ITEM =
-  'flex w-full items-center gap-2 px-2 py-1.5 text-left text-xs transition-colors hover:bg-ink/5 aria-checked:bg-ink/5'
+  'dropdown-item flex w-full items-center gap-2 px-2 py-1.5 text-left text-xs transition-colors hover:bg-ink/5 aria-checked:bg-ink/5'
 
 export type DropdownOption<T extends string = string> = {
   value: T
@@ -156,13 +156,14 @@ export function Dropdown<T extends string>({
           ref={menuRef}
           role="menu"
         >
-          {options.map((option) => (
+          {options.map((option, index) => (
             <li key={option.value}>
               <button
                 aria-checked={value === option.value}
                 className={DROPDOWN_ITEM}
                 onClick={() => choose(option.value)}
                 role="menuitemradio"
+                style={{ animationDelay: `${index * 18}ms` }}
                 tabIndex={-1}
                 type="button"
               >
