@@ -7,7 +7,7 @@ import type { SortKey } from '@/lib/font-index'
 import { isTypingTarget } from '@/lib/keyboard'
 
 const PILL =
-  'border border-rule px-2.5 py-1 text-[0.65rem] uppercase tracking-[0.14em] text-muted transition-colors hover:border-ink hover:text-ink aria-pressed:border-ink aria-pressed:bg-ink aria-pressed:text-paper'
+  'shrink-0 border border-rule px-2.5 py-1 text-[0.65rem] uppercase tracking-[0.14em] text-muted transition-colors hover:border-ink hover:text-ink aria-pressed:border-ink aria-pressed:bg-ink aria-pressed:text-paper'
 
 const SORT_OPTIONS: ReadonlyArray<{ value: SortKey; label: string }> = (
   Object.keys(SORTS) as SortKey[]
@@ -97,8 +97,8 @@ export function FontFilters({
   }, [])
 
   return (
-    <div className="sticky top-0 z-10 -mx-6 border-b border-rule bg-paper px-6 py-4">
-      <div className="flex flex-col gap-4">
+    <div className="relative z-10 -mx-6 border-b border-rule bg-paper px-6 py-3 md:sticky md:top-0 md:py-4">
+      <div className="flex flex-col gap-3 md:gap-4">
         <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
           <label className="flex min-w-0 flex-1 items-center gap-2 border border-rule bg-paper px-3 py-2 transition-colors focus-within:border-ink has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-accent">
             <span className="sr-only">Search fonts</span>
@@ -142,66 +142,72 @@ export function FontFilters({
             )}
           </label>
 
-          <div className="flex flex-wrap items-center gap-2">
-            <Dropdown
-              ariaLabel={`Filter by script: ${script || 'All scripts'}`}
-              onChange={onScriptChange}
-              options={[
-                { value: '', label: 'All scripts' },
-                ...scriptOptions.map((item) => ({
-                  value: item,
-                  label: item,
-                })),
-              ]}
-              trigger={(open) => (
-                <>
-                  {script || 'All scripts'}
-                  <ChevronIcon open={open} />
-                </>
-              )}
-              triggerClassName="min-w-36 justify-between"
-              value={script}
-            />
+          <div className="flex items-center gap-2">
+            <div className="min-w-0 flex-1 sm:flex-none">
+              <Dropdown
+                ariaLabel={`Filter by script: ${script || 'All scripts'}`}
+                onChange={onScriptChange}
+                options={[
+                  { value: '', label: 'All scripts' },
+                  ...scriptOptions.map((item) => ({
+                    value: item,
+                    label: item,
+                  })),
+                ]}
+                trigger={(open) => (
+                  <>
+                    {script || 'All scripts'}
+                    <ChevronIcon open={open} />
+                  </>
+                )}
+                triggerClassName="w-full min-w-0 justify-between sm:w-auto sm:min-w-36"
+                value={script}
+              />
+            </div>
 
-            <Dropdown
-              ariaLabel={`Sort fonts: ${SORTS[sort]}`}
-              onChange={onSortChange}
-              options={SORT_OPTIONS}
-              trigger={(open) => (
-                <>
-                  {SORTS[sort]}
-                  <ChevronIcon open={open} />
-                </>
-              )}
-              triggerClassName="min-w-36 justify-between"
-              value={sort}
-            />
+            <div className="min-w-0 flex-1 sm:flex-none">
+              <Dropdown
+                ariaLabel={`Sort fonts: ${SORTS[sort]}`}
+                onChange={onSortChange}
+                options={SORT_OPTIONS}
+                trigger={(open) => (
+                  <>
+                    {SORTS[sort]}
+                    <ChevronIcon open={open} />
+                  </>
+                )}
+                triggerClassName="w-full min-w-0 justify-between sm:w-auto sm:min-w-36"
+                value={sort}
+              />
+            </div>
           </div>
         </div>
 
-        <div className="flex flex-wrap items-center gap-2">
-          <button
-            aria-pressed={category === ''}
-            className={PILL}
-            onClick={() => onCategoryChange('')}
-            type="button"
-          >
-            All
-          </button>
-          {CATEGORIES.map((item) => (
+        <div className="flex items-center gap-2">
+          <div className="filter-pills flex min-w-0 flex-1 items-center gap-2 overflow-x-auto py-1 pr-6 md:flex-wrap md:overflow-visible md:py-0 md:pr-0">
             <button
-              aria-pressed={category === item}
+              aria-pressed={category === ''}
               className={PILL}
-              key={item}
-              onClick={() => onCategoryChange(item)}
+              onClick={() => onCategoryChange('')}
               type="button"
             >
-              {item}
+              All
             </button>
-          ))}
+            {CATEGORIES.map((item) => (
+              <button
+                aria-pressed={category === item}
+                className={PILL}
+                key={item}
+                onClick={() => onCategoryChange(item)}
+                type="button"
+              >
+                {item}
+              </button>
+            ))}
+          </div>
           <span
             aria-live="polite"
-            className="ml-auto text-[0.65rem] uppercase tracking-[0.14em] text-muted"
+            className="shrink-0 text-[0.65rem] uppercase tracking-[0.14em] text-muted"
           >
             {count} of {total}
           </span>

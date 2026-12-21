@@ -91,6 +91,20 @@
   }
 }
 
+.filter-pills {
+  scrollbar-width: none;
+}
+
+.filter-pills::-webkit-scrollbar {
+  display: none;
+}
+
+@media (width < 48rem) {
+  .filter-pills {
+    mask-image: linear-gradient(to right, #000 calc(100% - 2rem), transparent);
+  }
+}
+
 .link-sweep,
 .link-sweep-base {
   text-decoration: none;
