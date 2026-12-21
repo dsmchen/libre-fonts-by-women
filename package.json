@@ -16,7 +16,9 @@
     "test": "vitest run",
     "data:import": "node scripts/import-fonts.mjs",
     "data:download": "node scripts/fetch-fonts.mjs",
-    "data:validate": "node scripts/validate-fonts.mjs"
+    "data:validate": "node scripts/validate-fonts.mjs",
+    "pretest:e2e": "npm run build",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "@tailwindcss/postcss": "^4.3.5",
@@ -25,6 +27,8 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^26.6.6",

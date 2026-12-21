@@ -1,0 +1,232 @@
+import { expect, test } from '@playwright/test'
+import { openIndex, openPage } from './support/navigation'
+
+test.describe('catalogue smoke tests', () => {
+  test('search, category, script and sort sync with the URL', async ({
+    page,
+  }) => {
+    await openIndex(page)
+
+    const search = page.getByRole('searchbox', { name: 'Search fonts' })
+    const rows = page.locator('ol > li')
+
+    await expect(rows).toHaveCount(93)
+    await expect(page.getByText('93 of 93')).toBeVisible()
+
+    await search.fill('Bitter')
+    await expect(page).toHaveURL(/\?q=Bitter$/)
+    await expect(rows).toHaveCount(1)
+
+    await page.getByRole('button', { name: 'slab' }).click()
+    await expect(page).toHaveURL(/category=slab/)
+
+    await page.getByRole('button', { name: /Filter by script/ }).click()
+    await page.getByRole('menuitemradio', { name: 'Cyrillic' }).click()
+    await expect(page).toHaveURL(/script=Cyrillic/)
+
+    await page.getByRole('button', { name: /Sort fonts/ }).click()
+    await page.getByRole('menuitemradio', { name: 'Designer' }).click()
+    await expect(page).toHaveURL(/sort=designer/)
+
+    await expect(page.getByText('1 of 93')).toBeVisible()
+    await expect(page.locator('ol > li a')).toHaveAttribute(
+      'href',
+      '/fonts/bitter/',
+    )
+
+    await page.reload()
+    await expect(search).toHaveValue('Bitter')
+    await expect(page.getByRole('button', { name: 'slab' })).toHaveAttribute(
+      'aria-pressed',
+      'true',
+    )
+    await expect(
+      page.getByRole('button', { name: 'Filter by script: Cyrillic' }),
+    ).toBeVisible()
+    await expect(
+      page.getByRole('button', { name: 'Sort fonts: Designer' }),
+    ).toBeVisible()
+    await expect(page.locator('ol > li')).toHaveCount(1)
+  })
+
+  test('empty state clears every filter and the URL', async ({ page }) => {
+    await openIndex(page, '/?q=zzz')
+
+    const search = page.getByRole('searchbox', { name: 'Search fonts' })
+    await expect(search).toHaveValue('zzz')
+    await expect(page.getByText('No fonts match “zzz”.')).toBeVisible()
+
+    await page.getByRole('button', { name: 'Clear filters' }).click()
+
+    await expect(search).toHaveValue('')
+    await expect.poll(() => new URL(page.url()).search).toBe('')
+    await expect(page.locator('ol > li')).toHaveCount(93)
+  })
+
+  test('theme preference persists across reloads, pages and tabs', async ({
+    page,
+    context,
+  }) => {
+    await openIndex(page)
+
+    const html = page.locator('html')
+    await expect(html).toHaveAttribute('data-theme', 'system')
+
+    await page.getByRole('button', { name: 'Color theme' }).click()
+    await page.getByRole('menuitemradio', { name: 'Dark' }).click()
+
+    await expect(html).toHaveAttribute('data-theme', 'dark')
+    expect(await page.evaluate(() => localStorage.getItem('lfw-theme'))).toBe(
+      'dark',
+    )
+
+    await page.reload()
+    await expect(html).toHaveAttribute('data-theme', 'dark')
+
+    await page.goto('/about/')
+    await expect(html).toHaveAttribute('data-theme', 'dark')
+
+    const second = await context.newPage()
+    await openIndex(second)
+    await expect(second.locator('html')).toHaveAttribute('data-theme', 'dark')
+
+    await second.getByRole('button', { name: 'Color theme' }).click()
+    await second.getByRole('menuitemradio', { name: 'Light' }).click()
+    await expect(second.locator('html')).toHaveAttribute('data-theme', 'light')
+    await expect(html).toHaveAttribute('data-theme', 'light')
+
+    await second.close()
+    await page.reload()
+    await expect(html).toHaveAttribute('data-theme', 'light')
+  })
+
+  test('search and dropdown keyboard shortcuts work end to end', async ({
+    page,
+  }) => {
+    await openIndex(page)
+
+    const search = page.getByRole('searchbox', { name: 'Search fonts' })
+    await page.keyboard.press('/')
+    await expect(search).toBeFocused()
+
+    await page.keyboard.press('Control+K')
+    await expect(search).toBeFocused()
+
+    await search.fill('Bitter')
+    await page.keyboard.press('Escape')
+    await expect(search).toHaveValue('')
+    await expect(search).toBeFocused()
+
+    await page.keyboard.press('Escape')
+    await expect(search).not.toBeFocused()
+
+    const script = page.getByRole('button', {
+      name: 'Filter by script: All scripts',
+    })
+    await script.focus()
+    await page.keyboard.press('ArrowDown')
+    await expect(
+      page.getByRole('menuitemradio', { name: 'All scripts' }),
+    ).toBeFocused()
+
+    await page.keyboard.press('ArrowDown')
+    const latin = page.getByRole('menuitemradio', { name: 'Latin' })
+    await expect(latin).toBeFocused()
+
+    await page.keyboard.press('Enter')
+    await expect(
+      page.getByRole('button', { name: 'Filter by script: Latin' }),
+    ).toBeFocused()
+    await expect(page).toHaveURL(/script=Latin/)
+
+    const theme = page.getByRole('button', { name: 'Color theme' })
+    await theme.click()
+    await expect(page.getByRole('menu')).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(page.getByRole('menu')).toHaveCount(0)
+    await expect(theme).toBeFocused()
+  })
+
+  test('font page arrow keys navigate unless typing in the sample field', async ({
+    page,
+  }) => {
+    await openPage(page, '/fonts/bitter/')
+    await expect(
+      page.getByRole('heading', { level: 1, name: 'Bitter' }),
+    ).toBeVisible()
+
+    const next = page.getByRole('link', { name: /^Next/ })
+    await expect(next).toBeVisible()
+    const nextHref = await next.getAttribute('href')
+    expect(nextHref).toMatch(/^\/fonts\/[^/]+\/$/)
+
+    const sample = page.getByLabel('Edit sample')
+    await sample.fill('Testing')
+    await sample.focus()
+    await page.keyboard.press('ArrowRight')
+    await expect(page).toHaveURL(/\/fonts\/bitter\/$/)
+
+    await page.evaluate(() => {
+      if (document.activeElement instanceof HTMLElement) {
+        document.activeElement.blur()
+      }
+    })
+    await page.keyboard.press('ArrowRight')
+    await page.waitForURL((url) => url.pathname === nextHref)
+  })
+})
+
+test.describe('375px viewport', () => {
+  test.use({ viewport: { width: 375, height: 812 } })
+
+  test('index stays within the viewport and filters remain usable', async ({
+    page,
+  }) => {
+    await openIndex(page)
+    await expect(
+      page.getByRole('heading', { name: 'Libre fonts by women designers.' }),
+    ).toBeVisible()
+
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth - window.innerWidth,
+    )
+    expect(overflow).toBeLessThanOrEqual(0)
+
+    const pills = page.locator('.filter-pills')
+    await expect(pills).toBeVisible()
+    expect(
+      await pills.evaluate(
+        (element) => element.scrollWidth > element.clientWidth,
+      ),
+    ).toBe(true)
+    expect(
+      await pills.evaluate(
+        (element) =>
+          getComputedStyle(element.closest('.z-10') as Element).position,
+      ),
+    ).not.toBe('sticky')
+
+    await page.getByRole('button', { name: 'slab' }).click()
+    await expect(page).toHaveURL(/category=slab/)
+    await expect(page.locator('ol > li')).toHaveCount(4)
+    await expect(page.getByText('4 of 93')).toBeVisible()
+
+    const sort = page.getByRole('button', { name: 'Sort fonts: Name A–Z' })
+    await sort.click()
+    const menu = page.getByRole('menu')
+    await expect(menu).toBeVisible()
+
+    const box = await menu.boundingBox()
+    expect(box).not.toBeNull()
+    expect(box!.x).toBeGreaterThanOrEqual(0)
+    expect(box!.x + box!.width).toBeLessThanOrEqual(375)
+
+    await page.getByRole('menuitemradio', { name: 'Designer' }).click()
+    await expect(page).toHaveURL(/sort=designer/)
+
+    const overflowAfter = await page.evaluate(
+      () => document.documentElement.scrollWidth - window.innerWidth,
+    )
+    expect(overflowAfter).toBeLessThanOrEqual(0)
+  })
+})

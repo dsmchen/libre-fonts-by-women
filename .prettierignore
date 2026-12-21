@@ -9,3 +9,5 @@ public/fonts
 public/sitemap.xml
 public/robots.txt
 next-env.d.ts
+playwright-report
+test-results
