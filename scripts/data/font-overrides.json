@@ -155,7 +155,56 @@
     },
     "literata": {
       "name": "Literata",
-      "assetsPending": true,
+      "faces": [
+        {
+          "family": "Literata",
+          "file": "literata-regular-webfont.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "family": "Literata",
+          "file": "literata-italic-webfont.woff2",
+          "weight": 400,
+          "style": "italic"
+        },
+        {
+          "family": "Literata",
+          "file": "literata-medium-webfont.woff2",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "family": "Literata",
+          "file": "literata-mediumitalic-webfont.woff2",
+          "weight": 500,
+          "style": "italic"
+        },
+        {
+          "family": "Literata",
+          "file": "literata-semibold-webfont.woff2",
+          "weight": 600,
+          "style": "normal"
+        },
+        {
+          "family": "Literata",
+          "file": "literata-semibolditalic-webfont.woff2",
+          "weight": 600,
+          "style": "italic"
+        },
+        {
+          "family": "Literata",
+          "file": "literata-bold-webfont.woff2",
+          "weight": 700,
+          "style": "normal"
+        },
+        {
+          "family": "Literata",
+          "file": "literata-bolditalic-webfont.woff2",
+          "weight": 700,
+          "style": "italic"
+        }
+      ],
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",

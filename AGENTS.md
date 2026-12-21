@@ -38,11 +38,11 @@ Next.js 16 App Router (`output: 'export'`), Tailwind v4, driven by
   non-commercial, no-derivatives, freeware or unstated licenses.
 - Static export only: no route handlers, server actions, ISR, or force-dynamic.
   Dynamic routes need `generateStaticParams`; keep `trailingSlash: true`.
-- 274 `@font-face` rules exist but load only when used. Lazy-load index
+- 282 `@font-face` rules exist but load only when used. Lazy-load index
   specimens and apply `font.specimenFamily` for specimens.
-- Expected data: 93 records; `literata` is `assetsPending`; Infini, empty
-  placeholders and non-libre records are excluded. Sitemap/robots are generated
-  and gitignored; set `NEXT_PUBLIC_SITE_URL`.
+- Expected data: 93 records, all with vendored faces; Infini, empty placeholders
+  and non-libre records are excluded. Sitemap/robots are generated and
+  gitignored; set `NEXT_PUBLIC_SITE_URL`.
 - Use conventional commits. Never commit `out/`, `.next/`, `.cache/`, or the
   generated sitemap files.
 

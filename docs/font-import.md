@@ -38,7 +38,7 @@ resumed; existing valid files are skipped. Use `--force` to refetch.
 - `public/fonts/**` — vendored font files (woff2 preferred, other formats only
   when the source provides no woff2).
 - `scripts/data/font-overrides.json` — manual corrections for names, designers,
-  shared projects, specimen families and face matching.
+  shared projects, specimen families, face matching and locally vendored faces.
 - `scripts/data/font-enrichment.json` — manual categories, scripts and family groups
   for entries Google Fonts does not cover.
 
@@ -52,6 +52,10 @@ split is declared in `scripts/data/font-overrides.json` as
 `descriptionLanguage: { lang, through }`, where `through` is the last fragment
 of the foreign-language passage; the importer fails if that fragment is missing
 from the source description.
+
+A `faces` array in an override adds faces that have no declaration in the
+archived stylesheet. The importer merges them with the parsed faces and includes
+them in the generated `@font-face` CSS.
 
 ### Enrichment
 
@@ -79,8 +83,10 @@ All 93 records are licensed under the SIL Open Font License 1.1.
   `specimenFamily` overrides.
 - **Infini** and the empty Universe Else / Yamantrav placeholders are commented
   out on the live page and therefore excluded.
-- **Literata** is loaded from Google Fonts by the original site and has no local
-  face yet: `assetsPending: true`.
+- **Literata** is vendored from the official Google Fonts variable masters.
+  The roman and italic fonts were instanced at 400/500/600/700, converted to
+  woff2 and declared through the `faces` override because the archived
+  stylesheet has no local face for it.
 
 ## Licensing
 
