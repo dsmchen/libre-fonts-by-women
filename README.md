@@ -45,8 +45,13 @@ attribution docs.
   generate the sitemap, and check the exported site for broken internal links,
   missing fonts, license notices and attribution.
 - **Verified before shipping** — Vitest covers search, filters, keyboard
-  navigation, theme handling and interactive components, with lint, formatting,
-  data validation, build and export checks running in CI.
+  navigation, theme handling and interactive components. Playwright smoke tests
+  exercise URL-synced filters, theme persistence across tabs, keyboard
+  navigation and a 375px mobile viewport against the built export, while
+  axe-core scans key pages and states against WCAG 2.1/2.2 A and AA. CI runs
+  lint, formatting, data validation, unit tests, build, export checks and the
+  Playwright/axe suite, and publishes the accessibility summary and reports.
+  The axe pass also caught and fixed a real menu ARIA structure issue.
 
 ### Design and engineering notes
 
@@ -60,13 +65,13 @@ attribution docs.
   carry the page while still including dark mode and motion polish.
 
 Possible next steps: interactive controls for the 14 variable fonts’ axes, and
-Playwright/axe smoke tests with automated Lighthouse reporting.
+Lighthouse performance budgets.
 
 ## Tech stack
 
 Next.js 16 (App Router, static export), React 19, TypeScript, Tailwind CSS v4,
-Vitest and Testing Library, with Node scripts for importing and validating the
-dataset.
+Vitest and Testing Library, Playwright with axe-core, and Node scripts for
+importing and validating the dataset.
 
 ## Requirements
 
@@ -81,6 +86,8 @@ npm run build            # static export to out/
 npm run preview          # serve out/ (npx serve, downloaded on demand)
 npm run check:export     # QA the exported out/ after a build
 npm test                 # unit and component tests (Vitest)
+npx playwright install chromium  # once, to install the test browser
+npm run test:e2e         # Playwright + axe smoke tests against out/
 npm run lint
 npm run format:check
 
@@ -103,10 +110,12 @@ variable is missing.
 - `src/styles/font-faces.css` — generated `@font-face` manifest
 - `public/fonts/` — vendored font files, with `OFL.txt` and
   `NotCourierSans-GPL-2.0.txt`
-- `scripts/` — import, download, validation, export checks, and sitemap
-  generation
+- `scripts/` — import, download, validation, export checks, sitemap
+  generation and the static preview server
 - `tests/` — Vitest tests for search, related fonts, metadata helpers,
   keyboard shortcuts and interactive components
+- `e2e/` — Playwright smoke tests, axe accessibility scans and the custom axe
+  reporter (`test-results/axe-report.json` + `.md`, `playwright-report/`)
 - `docs/screenshots/` — reference screenshots for this README
 
 ## License
