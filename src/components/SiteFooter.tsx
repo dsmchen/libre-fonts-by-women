@@ -1,3 +1,5 @@
+import Link from 'next/link'
+
 export function SiteFooter() {
   return (
     <footer className="mt-24 border-t border-rule">
@@ -12,7 +14,18 @@ export function SiteFooter() {
           </a>{' '}
           (2018), a collection by Loraine Furter.
         </p>
-        <p>Fonts keep their original licenses.</p>
+        <p className="flex flex-wrap items-center gap-x-4 gap-y-1">
+          <span>Fonts keep their original licenses.</span>
+          <Link className="link-sweep" href="/about/">
+            About
+          </Link>
+          <a
+            className="link-sweep"
+            href="https://github.com/dsmchen/libre-fonts-by-women"
+          >
+            Source on GitHub
+          </a>
+        </p>
       </div>
     </footer>
   )

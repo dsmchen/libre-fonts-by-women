@@ -29,6 +29,16 @@ export default function HomePage() {
           {fonts.length} entries across {familyCount} families, with links to
           each source.
         </p>
+        <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted">
+          Libre Fonts by Women is based on{' '}
+          <a
+            className="link-sweep link-sweep-base text-ink"
+            href="https://www.design-research.be/by-womxn/"
+          >
+            <em>Badass Libre Fonts by Womxn</em>
+          </a>{' '}
+          (2018), a collection by Loraine Furter.
+        </p>
       </section>
 
       <section aria-labelledby="all-fonts" className="pb-10">

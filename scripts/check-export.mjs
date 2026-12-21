@@ -62,7 +62,7 @@ function walk(directory, prefix = '') {
 // Pages and files the export must contain.
 for (const page of [
   'index.html',
-  'credits/index.html',
+  'about/index.html',
   '404.html',
   'sitemap.xml',
   'robots.txt',
@@ -217,7 +217,7 @@ if (exists(sitemapPath) && exists(robotsPath)) {
   )
   const expectedPaths = new Set([
     '/',
-    '/credits/',
+    '/about/',
     ...published.map((font) => `/fonts/${font.id}/`),
   ])
   for (const loc of locs) {

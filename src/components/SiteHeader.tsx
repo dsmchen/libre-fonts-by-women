@@ -22,8 +22,8 @@ export function SiteHeader() {
             <Link className="link-sweep" href="/">
               Fonts
             </Link>
-            <Link className="link-sweep" href="/credits/">
-              Credits
+            <Link className="link-sweep" href="/about/">
+              About
             </Link>
           </nav>
           <ThemeSwitcher />
