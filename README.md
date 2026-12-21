@@ -37,7 +37,7 @@ variable is missing.
 
 - `src/app/` — routes: `/`, `/fonts/[id]/`, `/credits/`
 - `src/components/` — index and specimen UI
-- `src/lib/` — search, keyboard and sibling helpers
+- `src/lib/` — search, keyboard, theme and sibling helpers
 - `src/data/fonts.json` — generated catalogue (93 records)
 - `src/styles/font-faces.css` — generated `@font-face` manifest
 - `public/fonts/` — vendored font files, with `OFL.txt` and

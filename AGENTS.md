@@ -38,6 +38,9 @@ Next.js 16 App Router (`output: 'export'`), Tailwind v4, driven by
   non-commercial, no-derivatives, freeware or unstated licenses.
 - Static export only: no route handlers, server actions, ISR, or force-dynamic.
   Dynamic routes need `generateStaticParams`; keep `trailingSlash: true`.
+- Theme preference is system/light/dark, stored in `localStorage` under
+  `lfw-theme`. `src/app/layout.tsx` runs an inline init script to set
+  `data-theme` before paint; `globals.css` holds the light/dark color tokens.
 - 282 `@font-face` rules exist but load only when used. Lazy-load index
   specimens and apply `font.specimenFamily` for specimens.
 - Expected data: 93 records, all with vendored faces; Infini, empty placeholders

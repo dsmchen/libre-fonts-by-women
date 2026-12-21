@@ -4,6 +4,7 @@ import { SiteFooter } from '@/components/SiteFooter'
 import { SiteHeader } from '@/components/SiteHeader'
 import { OG_IMAGE } from '@/lib/og'
 import { resolveSiteUrl } from '@/lib/site-url'
+import { THEME_INIT_SCRIPT } from '@/lib/theme'
 import './globals.css'
 
 const siteUrl = resolveSiteUrl()
@@ -29,8 +30,9 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body className="min-h-svh bg-paper font-ui text-ink antialiased">
+        <script dangerouslySetInnerHTML={{ __html: THEME_INIT_SCRIPT }} />
         <a
           className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-ink focus:px-4 focus:py-2 focus:text-paper"
           href="#main"

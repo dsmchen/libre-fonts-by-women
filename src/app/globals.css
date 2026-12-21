@@ -11,6 +11,30 @@
 }
 
 @layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) {
+      --color-paper: #151412;
+      --color-ink: #f6f2ea;
+      --color-accent: #f08a62;
+      --color-muted: #b8ad9e;
+      --color-rule: #3a342c;
+      color-scheme: dark;
+    }
+  }
+
+  :root[data-theme='dark'] {
+    --color-paper: #151412;
+    --color-ink: #f6f2ea;
+    --color-accent: #f08a62;
+    --color-muted: #b8ad9e;
+    --color-rule: #3a342c;
+    color-scheme: dark;
+  }
+
   html {
     background-color: var(--color-paper);
     color: var(--color-ink);
