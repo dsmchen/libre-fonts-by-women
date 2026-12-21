@@ -13,6 +13,8 @@ test('renders the default sample with the specimen family', () => {
 
   expect(sample?.textContent).toBe(SAMPLE)
   expect(sample?.style.fontFamily).toContain('InclusiveSans')
+  expect(sample?.classList.contains('page-enter')).toBe(true)
+  expect(sample?.classList.contains('page-enter-late')).toBe(true)
 })
 
 test('renders without a specimen family style', () => {

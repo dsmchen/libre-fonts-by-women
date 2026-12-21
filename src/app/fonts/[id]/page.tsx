@@ -91,7 +91,11 @@ export default async function FontPage({ params }: FontPageProps) {
       : 'More by these designers'
 
   return (
-    <main id="main" className="mx-auto max-w-5xl px-6 pb-12 pt-10 sm:pt-16">
+    <main
+      id="main"
+      key={font.id}
+      className="page-enter mx-auto max-w-5xl px-6 pb-12 pt-10 sm:pt-16"
+    >
       <BackToIndex />
 
       <header className="mt-6 border-b border-rule pb-8">
@@ -138,7 +142,7 @@ export default async function FontPage({ params }: FontPageProps) {
             <Meta label="License">
               {font.license.url ? (
                 <a
-                  className="underline decoration-rule underline-offset-4 hover:text-accent hover:decoration-accent"
+                  className="link-sweep link-sweep-base"
                   href={font.license.url}
                 >
                   {font.license.name}
@@ -222,10 +226,7 @@ export default async function FontPage({ params }: FontPageProps) {
         <ul className="mt-4 flex flex-wrap gap-x-8 gap-y-2 text-sm">
           {font.links.map((link) => (
             <li key={link.url}>
-              <a
-                className="underline decoration-rule underline-offset-4 hover:text-accent hover:decoration-accent"
-                href={link.url}
-              >
+              <a className="link-sweep link-sweep-base" href={link.url}>
                 {linkLabel(link, font.links)}
                 <span aria-hidden="true" className="ml-1 text-muted">
                   ↗

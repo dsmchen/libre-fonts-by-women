@@ -11,7 +11,7 @@ export function FontSpecimen({ family }: { family?: string }) {
   return (
     <div>
       <p
-        className="min-h-[1.2em] wrap-break-word text-[clamp(1.75rem,4.5vw,3.5rem)] leading-[1.1]"
+        className="page-enter page-enter-late min-h-[1.2em] wrap-break-word text-[clamp(1.75rem,4.5vw,3.5rem)] leading-[1.1]"
         style={family ? { fontFamily: `'${family}'` } : undefined}
       >
         {text.trim() ? text : '\u00a0'}

@@ -5,7 +5,7 @@ export function SiteFooter() {
         <p>
           Libre Fonts by Women is based on{' '}
           <a
-            className="text-ink underline decoration-rule underline-offset-4 hover:text-accent hover:decoration-accent"
+            className="link-sweep link-sweep-base text-ink"
             href="https://www.design-research.be/by-womxn/"
           >
             <em>Badass Libre Fonts by Womxn</em>

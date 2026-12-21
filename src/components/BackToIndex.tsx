@@ -52,7 +52,7 @@ export function BackToIndex() {
 
   return (
     <Link
-      className="inline-flex items-center gap-2 text-sm text-muted transition-colors hover:text-accent"
+      className="link-sweep inline-flex items-center gap-2 text-sm text-muted hover:text-accent"
       href="/"
       onClick={handleClick}
     >

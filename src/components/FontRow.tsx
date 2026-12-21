@@ -60,7 +60,7 @@ export function FontRow({
       style={{ animationDelay: `${Math.min(index, 6) * 16}ms` }}
     >
       <Link
-        className="-mx-2 grid gap-x-6 gap-y-2 px-2 py-6 focus-visible:outline-offset-[-3px] sm:grid-cols-[2.5rem_minmax(0,1fr)_auto]"
+        className="font-row-link -mx-2 grid gap-x-6 gap-y-2 px-2 py-6 focus-visible:outline-offset-[-3px] sm:grid-cols-[2.5rem_minmax(0,1fr)_auto]"
         href={`/fonts/${font.id}/`}
         onClick={rememberIndexUrl}
       >
@@ -70,7 +70,7 @@ export function FontRow({
 
         <span className="min-w-0">
           <span
-            className="block text-3xl leading-[1.05] tracking-tight transition-colors group-hover:text-accent sm:text-4xl"
+            className="font-row-name block w-fit max-w-full text-3xl leading-[1.05] tracking-tight transition-colors group-hover:text-accent sm:text-4xl"
             style={specimen ? { fontFamily: `'${specimen}'` } : undefined}
           >
             {font.name}

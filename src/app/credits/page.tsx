@@ -8,13 +8,15 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <main id="main" className="mx-auto max-w-3xl px-6 py-16 sm:py-24">
-      <h1 className="text-4xl tracking-tight sm:text-5xl">Credits</h1>
+      <h1 className="page-enter text-4xl tracking-tight sm:text-5xl">
+        Credits
+      </h1>
 
       <div className="mt-10 space-y-6 border-t border-rule pt-8 leading-relaxed">
         <p>
           Libre Fonts by Women is based on{' '}
           <a
-            className="underline decoration-rule underline-offset-4 hover:text-accent hover:decoration-accent"
+            className="link-sweep link-sweep-base"
             href="https://www.design-research.be/by-womxn/"
           >
             <em>Badass Libre Fonts by Womxn</em>
@@ -30,16 +32,13 @@ export default function AboutPage() {
         </p>
         <p className="text-muted">
           The copyright notices and the full{' '}
-          <a
-            className="underline decoration-rule underline-offset-4 hover:text-accent hover:decoration-accent"
-            href="/fonts/OFL.txt"
-          >
+          <a className="link-sweep link-sweep-base" href="/fonts/OFL.txt">
             SIL Open Font License 1.1
           </a>{' '}
           text ship with the fonts. NotCourierSans is licensed under the GPL v2
           with a font exception; its notice and the{' '}
           <a
-            className="underline decoration-rule underline-offset-4 hover:text-accent hover:decoration-accent"
+            className="link-sweep link-sweep-base"
             href="/fonts/NotCourierSans-GPL-2.0.txt"
           >
             GPL v2 text
@@ -50,7 +49,7 @@ export default function AboutPage() {
           The catalogue data and the fonts are imported from the original site
           and the public{' '}
           <a
-            className="underline decoration-rule underline-offset-4 hover:text-accent hover:decoration-accent"
+            className="link-sweep link-sweep-base"
             href="https://gitlab.com/lfurter/by-womxn"
           >
             GitLab repository

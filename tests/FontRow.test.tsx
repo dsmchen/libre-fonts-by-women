@@ -99,6 +99,10 @@ test('renders row metadata, tags and the bilingual description', () => {
   const row = container.querySelector('li') as HTMLElement
   expect(row.classList.contains('font-row')).toBe(true)
   expect(row.style.animationDelay).toBe('96ms')
+  expect(link.classList.contains('font-row-link')).toBe(true)
+  expect(screen.getByText('Bitter').classList.contains('font-row-name')).toBe(
+    true,
+  )
 })
 
 test('lazy-loads the specimen when the row intersects the viewport', () => {

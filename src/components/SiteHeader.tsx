@@ -19,10 +19,10 @@ export function SiteHeader() {
             aria-label="Main"
             className="flex gap-6 text-xs uppercase tracking-[0.18em]"
           >
-            <Link className="hover:text-accent" href="/">
+            <Link className="link-sweep" href="/">
               Fonts
             </Link>
-            <Link className="hover:text-accent" href="/credits/">
+            <Link className="link-sweep" href="/credits/">
               Credits
             </Link>
           </nav>
