@@ -63,7 +63,7 @@ export function inferWeight(...values) {
   // Split camel-case tokens so "alternatesSBdIt" reads as semibold while
   // "alternatesBdIt" (bold italic) does not match the "sbd" abbreviation.
   const tokens = raw.replace(/([a-z0-9])([A-Z])/g, '$1 $2').toLowerCase()
-  if (/black|blk/.test(haystack)) return 900
+  if (/black|blk|heavy/.test(haystack)) return 900
   if (/extrabold|xbdo?|xbd/.test(haystack)) return 800
   if (/semibold|sbdl/.test(haystack) || /sbd(?![a-z])/.test(tokens)) return 600
   if (/bold|bdit|bd\b/.test(haystack)) return 700

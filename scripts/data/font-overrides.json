@@ -16,6 +16,16 @@
     "acrata": {
       "name": "\u00c1crata",
       "specimenFamily": "acrata",
+      "skipArchivedFaces": true,
+      "stylesNote": "\u00c1crata has Regular, Bold (Serifas) and Heavy; only Regular is included because the upstream Bold and Heavy prototypes are incomplete.",
+      "faces": [
+        {
+          "family": "acrata",
+          "file": "Acrata_Text_Beta_4.otf",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",

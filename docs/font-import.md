@@ -88,6 +88,10 @@ All 93 records are licensed under the SIL Open Font License 1.1.
   `specimenFamily` overrides.
 - **Infini** and the empty Universe Else / Yamantrav placeholders are commented
   out on the live page and therefore excluded.
+- **Ácrata**: the archived Heavy and upstream Bold are incomplete prototypes
+  missing many glyphs and punctuation. They are excluded from the catalogue and
+  assets via `skipArchivedFaces` and the `faces` override until complete cuts
+  are available; only Regular is vendored.
 - **Literata** is vendored from the official Google Fonts variable masters.
   The roman and italic fonts were instanced at 400/500/600/700, converted to
   woff2 and declared through the `faces` override because the archived

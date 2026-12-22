@@ -147,7 +147,7 @@
     "scripts": ["Latin"],
     "familyGroup": "acrata",
     "description": "Ácrata (Serifas) by Aspacia Kusulas, Karla Mateos, Romina Hernández, Sandra Morales y Tamara Segura, is a font made to smash the Patriarchy. It was developed, as part of the 1st Typographic Tournament of the Letrástica Community 2020 in Mexico.",
-    "stylesNote": "Ácrata has Regular, Bold (Serifas) and Heavy.",
+    "stylesNote": "Ácrata has Regular, Bold (Serifas) and Heavy; only Regular is included because the upstream Bold and Heavy prototypes are incomplete.",
     "specimenFamily": "acrata",
     "links": [
       {
@@ -163,12 +163,6 @@
       {
         "family": "acrata",
         "file": "Acrata_Text_Beta_4.otf",
-        "weight": 400,
-        "style": "normal"
-      },
-      {
-        "family": "acrata-serifas",
-        "file": "Acrata_Serifas_Text_Heavy.otf",
         "weight": 400,
         "style": "normal"
       }

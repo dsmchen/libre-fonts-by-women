@@ -96,6 +96,7 @@ test('inferWeight maps style words to numeric weights', () => {
   expect(inferWeight('Bold')).toBe(700)
   expect(inferWeight('ExtraBold')).toBe(800)
   expect(inferWeight('Black')).toBe(900)
+  expect(inferWeight('Heavy')).toBe(900)
   expect(inferWeight('Familjen Grotesk', 'familjengrotesk-bold')).toBe(700)
   expect(inferWeight('montserrat_alternatesSBdIt')).toBe(600)
   expect(inferWeight('montserrat_alternatesBdIt')).toBe(700)

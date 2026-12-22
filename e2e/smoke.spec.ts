@@ -212,6 +212,26 @@ test.describe('catalogue smoke tests', () => {
     })
   })
 
+  test('font page ships only the complete Ácrata Regular face', async ({
+    page,
+  }) => {
+    await openPage(page, '/fonts/acrata/')
+
+    const sample = page.locator('section[aria-label="Specimen"] p').first()
+    await expect(sample).toHaveCSS('font-family', /acrata/)
+    await expect(sample).toHaveCSS('font-weight', '400')
+    await expect(page.getByRole('group', { name: 'Weight' })).toHaveCount(0)
+    await expect(
+      page.getByRole('button', { name: '700', exact: true }),
+    ).toHaveCount(0)
+    await expect(
+      page.getByRole('button', { name: '900', exact: true }),
+    ).toHaveCount(0)
+    await expect(
+      page.locator('section[aria-labelledby="styles"] li'),
+    ).toHaveCount(1)
+  })
+
   test('every variable-axis family exposes live axis controls', async ({
     page,
   }) => {
