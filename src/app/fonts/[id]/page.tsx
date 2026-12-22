@@ -80,10 +80,6 @@ export default async function FontPage({ params }: FontPageProps) {
   const next =
     position < fontsByName.length - 1 ? fontsByName[position + 1] : undefined
 
-  const axisSummary = font.variableAxes
-    .map((axis) => `${axis.tag} ${axis.min}–${axis.max}`)
-    .join(', ')
-
   const familySiblings = getFamilySiblings(font, fonts)
   const designerSiblings = getDesignerSiblings(font, fonts)
   const designerTitle =
@@ -137,9 +133,6 @@ export default async function FontPage({ params }: FontPageProps) {
           </Meta>
           <Meta label="Scripts">{font.scripts.join(', ')}</Meta>
           {font.project ? <Meta label="Project">{font.project}</Meta> : null}
-          {axisSummary ? (
-            <Meta label="Variable axes">{axisSummary}</Meta>
-          ) : null}
           {font.license ? (
             <Meta label="License">
               {font.license.url ? (
