@@ -11,7 +11,7 @@ export function RelatedFonts({ id, title, fonts }: RelatedFontsProps) {
   if (fonts.length === 0) return null
 
   return (
-    <section aria-labelledby={id} className="border-t border-rule py-10">
+    <section aria-labelledby={id} className="py-10">
       <h2
         className="text-[0.7rem] uppercase tracking-[0.18em] text-muted"
         id={id}

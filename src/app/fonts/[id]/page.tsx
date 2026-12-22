@@ -157,17 +157,14 @@ export default async function FontPage({ params }: FontPageProps) {
       </section>
 
       {font.faces.length > 0 ? (
-        <section
-          aria-labelledby="styles"
-          className="border-t border-rule py-10"
-        >
+        <section aria-labelledby="styles" className="py-10">
           <h2
             className="text-[0.7rem] uppercase tracking-[0.18em] text-muted"
             id="styles"
           >
             Styles
           </h2>
-          <ul className="mt-4 divide-y divide-rule border-y border-rule">
+          <ul className="mt-4 divide-y divide-rule">
             {font.faces.map((face) => (
               <li
                 className="grid gap-x-6 gap-y-1 py-4 sm:grid-cols-[8rem_minmax(0,1fr)] sm:items-baseline"
@@ -203,7 +200,7 @@ export default async function FontPage({ params }: FontPageProps) {
         </section>
       ) : null}
 
-      <section aria-labelledby="about" className="border-t border-rule py-10">
+      <section aria-labelledby="about" className="py-10">
         <h2
           className="text-[0.7rem] uppercase tracking-[0.18em] text-muted"
           id="about"
@@ -218,7 +215,7 @@ export default async function FontPage({ params }: FontPageProps) {
         </p>
       </section>
 
-      <section aria-labelledby="links" className="border-t border-rule py-10">
+      <section aria-labelledby="links" className="py-10">
         <h2
           className="text-[0.7rem] uppercase tracking-[0.18em] text-muted"
           id="links"

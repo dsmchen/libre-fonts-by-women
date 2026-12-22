@@ -46,10 +46,7 @@ export function FontNav({ previous, next }: FontNavProps) {
   }, [next, previous, router])
 
   return (
-    <nav
-      aria-label="Font navigation"
-      className="grid gap-4 border-t border-rule pt-8 sm:grid-cols-2"
-    >
+    <nav aria-label="Font navigation" className="grid gap-4 sm:grid-cols-2">
       {previous ? (
         <NavLink direction="Previous" font={previous} key="previous" />
       ) : (
