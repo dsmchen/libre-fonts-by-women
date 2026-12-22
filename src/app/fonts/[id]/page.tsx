@@ -139,9 +139,6 @@ export default async function FontPage({ params }: FontPageProps) {
           {axisSummary ? (
             <Meta label="Variable axes">{axisSummary}</Meta>
           ) : null}
-          <Meta label="Faces">
-            {font.faces.length > 0 ? font.faces.length : 'None vendored'}
-          </Meta>
           {font.license ? (
             <Meta label="License">
               {font.license.url ? (
@@ -164,17 +161,12 @@ export default async function FontPage({ params }: FontPageProps) {
           aria-labelledby="styles"
           className="border-t border-rule py-10"
         >
-          <div className="flex items-baseline justify-between gap-4">
-            <h2
-              className="text-[0.7rem] uppercase tracking-[0.18em] text-muted"
-              id="styles"
-            >
-              Styles
-            </h2>
-            <span className="text-[0.65rem] uppercase tracking-[0.14em] text-muted">
-              {font.faces.length}
-            </span>
-          </div>
+          <h2
+            className="text-[0.7rem] uppercase tracking-[0.18em] text-muted"
+            id="styles"
+          >
+            Styles
+          </h2>
           <ul className="mt-4 divide-y divide-rule border-y border-rule">
             {font.faces.map((face) => (
               <li
