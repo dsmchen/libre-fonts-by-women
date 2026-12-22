@@ -171,6 +171,50 @@ test('omits weight and style controls when only one combination exists', () => {
   expect(screen.queryByRole('group', { name: 'Style' })).toBeNull()
 })
 
+test('offers a face control for families sharing weight and style metadata', () => {
+  const faces: FontFace[] = [
+    {
+      family: 'Basalte-Fond',
+      file: 'degheest/Basalte-Fond.woff2',
+      weight: 400,
+      style: 'normal',
+    },
+    {
+      family: 'Basalte-Volume',
+      file: 'degheest/Basalte-Volume.woff2',
+      weight: 400,
+      style: 'normal',
+    },
+  ]
+  const { container } = render(
+    <FontSpecimen faces={faces} family="Basalte-Fond" />,
+  )
+  const sample = container.querySelector('p') as HTMLParagraphElement
+
+  expect(sample.style.fontFamily).toContain('Basalte-Fond')
+  expect(screen.getByRole('group', { name: 'Face' })).toBeTruthy()
+  expect(screen.queryByRole('group', { name: 'Weight' })).toBeNull()
+  expect(screen.queryByRole('group', { name: 'Style' })).toBeNull()
+  expect(
+    screen
+      .getByRole('button', { name: 'Basalte-Fond' })
+      .getAttribute('aria-pressed'),
+  ).toBe('true')
+  expect(
+    screen
+      .getByRole('button', { name: 'Basalte-Volume' })
+      .getAttribute('aria-pressed'),
+  ).toBe('false')
+
+  fireEvent.click(screen.getByRole('button', { name: 'Basalte-Volume' }))
+  expect(sample.style.fontFamily).toContain('Basalte-Volume')
+  expect(
+    screen
+      .getByRole('button', { name: 'Basalte-Volume' })
+      .getAttribute('aria-pressed'),
+  ).toBe('true')
+})
+
 test('offers small caps variants alongside weight and style controls', () => {
   const faces: FontFace[] = [
     {

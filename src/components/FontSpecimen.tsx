@@ -102,15 +102,31 @@ export function FontSpecimen({
   const variantOptions = [
     ...new Set(previewFaces.map((face) => faceVariant(face))),
   ]
+  const faceOptions = selectedFace
+    ? [
+        ...new Set(
+          previewFaces
+            .filter(
+              (face) =>
+                face.weight === selectedFace.weight &&
+                face.style === selectedFace.style &&
+                faceVariant(face) === faceVariant(selectedFace),
+            )
+            .map((face) => face.family),
+        ),
+      ]
+    : []
 
   const showWeightButtons = !selectedFace?.variable && weightOptions.length > 1
   const showStyleButtons = styleOptions.length > 1
   const showVariantButtons = variantOptions.length > 1
+  const showFaceButtons = faceOptions.length > 1
   const showAxisSliders = Boolean(selectedFace?.variable && axes.length > 0)
   const showControls =
     showWeightButtons ||
     showStyleButtons ||
     showVariantButtons ||
+    showFaceButtons ||
     showAxisSliders
 
   const variationSettings =
@@ -201,6 +217,18 @@ export function FontSpecimen({
     if (next) setSelectedKey(faceKey(next))
   }
 
+  function selectFace(familyName: string) {
+    if (!selectedFace) return
+    const next = previewFaces.find(
+      (face) =>
+        face.family === familyName &&
+        face.weight === selectedFace.weight &&
+        face.style === selectedFace.style &&
+        faceVariant(face) === faceVariant(selectedFace),
+    )
+    if (next) setSelectedKey(faceKey(next))
+  }
+
   return (
     <div>
       <p
@@ -212,7 +240,10 @@ export function FontSpecimen({
 
       {showControls ? (
         <div className="mt-6 grid gap-4">
-          {showWeightButtons || showStyleButtons || showVariantButtons ? (
+          {showWeightButtons ||
+          showStyleButtons ||
+          showVariantButtons ||
+          showFaceButtons ? (
             <div className="flex flex-wrap items-start gap-x-8 gap-y-4">
               {showWeightButtons ? (
                 <fieldset className="min-w-0">
@@ -271,6 +302,27 @@ export function FontSpecimen({
                         type="button"
                       >
                         {variant === 'small-caps' ? 'Small caps' : 'Normal'}
+                      </button>
+                    ))}
+                  </div>
+                </fieldset>
+              ) : null}
+
+              {showFaceButtons ? (
+                <fieldset className="min-w-0">
+                  <legend className="text-[0.65rem] uppercase tracking-[0.14em] text-muted">
+                    Face
+                  </legend>
+                  <div className="mt-2 flex flex-wrap gap-1.5">
+                    {faceOptions.map((faceFamily) => (
+                      <button
+                        aria-pressed={selectedFace?.family === faceFamily}
+                        className={CONTROL_BUTTON}
+                        key={faceFamily}
+                        onClick={() => selectFace(faceFamily)}
+                        type="button"
+                      >
+                        {faceFamily}
                       </button>
                     ))}
                   </div>

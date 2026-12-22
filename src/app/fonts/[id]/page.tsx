@@ -153,37 +153,52 @@ export default async function FontPage({ params }: FontPageProps) {
         <section aria-labelledby="styles" className="py-10">
           <SectionHeading id="styles">Styles</SectionHeading>
           <ul className="mt-4 divide-y divide-rule">
-            {font.faces.map((face) => (
-              <li
-                className="grid gap-x-6 gap-y-1 py-4 sm:grid-cols-[8rem_minmax(0,1fr)] sm:items-baseline"
-                key={face.file}
-              >
-                <span className="text-[0.65rem] uppercase tracking-[0.14em] tabular-nums text-muted">
-                  {face.weightRange
-                    ? `${face.weightRange[0]}–${face.weightRange[1]}`
-                    : face.variable
-                      ? 'Variable'
-                      : face.weight}{' '}
-                  {face.style === 'italic' ? 'Italic' : 'Roman'}
-                  {face.variant === 'small-caps' ? (
-                    <>
-                      <span className="sm:hidden"> · </span>
-                      <span className="sm:block">Small caps</span>
-                    </>
-                  ) : null}
-                </span>
-                <span
-                  className="wrap-break-word text-3xl leading-[1.1] sm:text-4xl"
-                  style={{
-                    fontFamily: `'${face.family}'`,
-                    fontWeight: face.weight,
-                    fontStyle: face.style,
-                  }}
+            {font.faces.map((face) => {
+              const showFaceLabel = font.faces.some(
+                (other) =>
+                  other.family !== face.family &&
+                  other.weight === face.weight &&
+                  other.style === face.style &&
+                  (other.variant ?? 'normal') === (face.variant ?? 'normal'),
+              )
+              return (
+                <li
+                  className="grid gap-x-6 gap-y-1 py-4 sm:grid-cols-[8rem_minmax(0,1fr)] sm:items-baseline"
+                  key={face.file}
                 >
-                  Hamburgefonstiv
-                </span>
-              </li>
-            ))}
+                  <span className="text-[0.65rem] uppercase tracking-[0.14em] tabular-nums text-muted">
+                    {face.weightRange
+                      ? `${face.weightRange[0]}–${face.weightRange[1]}`
+                      : face.variable
+                        ? 'Variable'
+                        : face.weight}{' '}
+                    {face.style === 'italic' ? 'Italic' : 'Roman'}
+                    {face.variant === 'small-caps' ? (
+                      <>
+                        <span className="sm:hidden"> · </span>
+                        <span className="sm:block">Small caps</span>
+                      </>
+                    ) : null}
+                    {showFaceLabel ? (
+                      <>
+                        <span className="sm:hidden"> · </span>
+                        <span className="sm:block">{face.family}</span>
+                      </>
+                    ) : null}
+                  </span>
+                  <span
+                    className="wrap-break-word text-3xl leading-[1.1] sm:text-4xl"
+                    style={{
+                      fontFamily: `'${face.family}'`,
+                      fontWeight: face.weight,
+                      fontStyle: face.style,
+                    }}
+                  >
+                    Hamburgefonstiv
+                  </span>
+                </li>
+              )
+            })}
           </ul>
         </section>
       ) : null}

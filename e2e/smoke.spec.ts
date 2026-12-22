@@ -264,6 +264,37 @@ test.describe('catalogue smoke tests', () => {
     })
   })
 
+  test('Degheest Basalte exposes Fond and Volume faces in the specimen', async ({
+    page,
+  }) => {
+    await openPage(page, '/fonts/degheest-basalte-fond/')
+
+    const sample = page.locator('section[aria-label="Specimen"] p').first()
+    const family = () =>
+      sample.evaluate((element) => getComputedStyle(element).fontFamily)
+
+    expect(await family()).toContain('Basalte-Fond')
+    const styles = page.locator('section[aria-labelledby="styles"] li')
+    await expect(styles).toHaveCount(2)
+    await expect(styles.filter({ hasText: 'Basalte-Fond' })).toHaveCount(1)
+    await expect(styles.filter({ hasText: 'Basalte-Volume' })).toHaveCount(1)
+    await expect(page.getByRole('group', { name: 'Face' })).toBeVisible()
+    await expect(
+      page.getByRole('button', { name: 'Basalte-Fond', exact: true }),
+    ).toHaveAttribute('aria-pressed', 'true')
+    await expect(
+      page.getByRole('button', { name: 'Basalte-Volume', exact: true }),
+    ).toHaveAttribute('aria-pressed', 'false')
+
+    await page
+      .getByRole('button', { name: 'Basalte-Volume', exact: true })
+      .click()
+    expect(await family()).toContain('Basalte-Volume')
+    await expect(
+      page.getByRole('button', { name: 'Basalte-Volume', exact: true }),
+    ).toHaveAttribute('aria-pressed', 'true')
+  })
+
   test('font page ships only the complete Ácrata Regular face', async ({
     page,
   }) => {
