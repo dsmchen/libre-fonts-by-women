@@ -132,7 +132,6 @@ export default async function FontPage({ params }: FontPageProps) {
             {font.category.charAt(0).toUpperCase() + font.category.slice(1)}
           </Meta>
           <Meta label="Scripts">{font.scripts.join(', ')}</Meta>
-          {font.project ? <Meta label="Project">{font.project}</Meta> : null}
           {font.license ? (
             <Meta label="License">
               {font.license.url ? (
