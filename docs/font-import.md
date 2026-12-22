@@ -54,7 +54,10 @@ from the source description.
 
 A `faces` array in an override adds faces that have no declaration in the
 archived stylesheet. The importer merges them with the parsed faces and includes
-them in the generated `@font-face` CSS. `skipArchivedFaces: true` drops the
+them in the generated `@font-face` CSS. Faces named with an `sc` style suffix
+(for example `andada_scregular`) or `small caps` are tagged
+`variant: "small-caps"`; the specimen exposes a Variant control for them and the
+Styles list labels them. `skipArchivedFaces: true` drops the
 archived static faces for a record whose override faces fully replace them, such
 as families covered by a variable font. Locally vendored variable faces set
 `variable: true`, plus `weightRange` when the file has a `wght` axis (emitted as

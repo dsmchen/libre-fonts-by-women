@@ -1,5 +1,7 @@
 export type FontFaceStyle = 'normal' | 'italic'
 
+export type FontFaceVariant = 'normal' | 'small-caps'
+
 export type FontLinkKind = 'download' | 'info'
 
 export type FontCategory =
@@ -35,6 +37,8 @@ export type FontFace = {
   /** Min/max weight for variable faces, emitted as a CSS font-weight range. */
   weightRange?: [number, number]
   style: FontFaceStyle
+  /** Orthogonal face variant, e.g. a dedicated small-caps cut. */
+  variant?: FontFaceVariant
   /** True when the vendored file exposes live variation axes. */
   variable?: boolean
 }

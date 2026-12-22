@@ -80,6 +80,15 @@ export function inferStyle(...values) {
     : 'normal'
 }
 
+const SMALL_CAPS_PATTERN =
+  /(?:^|[_\-\s])sc(?:$|[_\-\s]|(?:regular|italic|bold|black|heavy|medium|semibold|light|thin|book|roman))|sc[_\-\s](?:regular|italic|bold|black|heavy|medium|semibold|light|thin|book|roman)|small.?caps?|smcp/
+
+export function inferVariant(...values) {
+  return SMALL_CAPS_PATTERN.test(values.join(' ').toLowerCase())
+    ? 'small-caps'
+    : undefined
+}
+
 export function stripNameDecorations(name) {
   return name
     .replace(/\s*[,;]\s*$/, '')

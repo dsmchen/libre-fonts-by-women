@@ -189,6 +189,12 @@ for (const font of data) {
     }
     if (!['normal', 'italic'].includes(face.style))
       fail(`${label}: invalid style for ${face.file}`)
+    if (
+      face.variant !== undefined &&
+      !['normal', 'small-caps'].includes(face.variant)
+    ) {
+      fail(`${label}: invalid variant for ${face.file}`)
+    }
     files.add(face.file)
 
     if (!SKIP_ASSETS) {

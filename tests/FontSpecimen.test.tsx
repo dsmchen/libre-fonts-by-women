@@ -171,6 +171,75 @@ test('omits weight and style controls when only one combination exists', () => {
   expect(screen.queryByRole('group', { name: 'Style' })).toBeNull()
 })
 
+test('offers small caps variants alongside weight and style controls', () => {
+  const faces: FontFace[] = [
+    {
+      family: 'andadaitalic',
+      file: 'andada-italic-webfont.woff2',
+      weight: 400,
+      style: 'italic',
+    },
+    {
+      family: 'andadaregular',
+      file: 'andada-regular-webfont.woff2',
+      weight: 400,
+      style: 'normal',
+    },
+    {
+      family: 'andadabold',
+      file: 'andada-bold-webfont.woff2',
+      weight: 700,
+      style: 'normal',
+    },
+    {
+      family: 'andada_scitalic',
+      file: 'andadasc-italic-webfont.woff2',
+      weight: 400,
+      style: 'italic',
+      variant: 'small-caps',
+    },
+    {
+      family: 'andada_scregular',
+      file: 'andadasc-regular-webfont.woff2',
+      weight: 400,
+      style: 'normal',
+      variant: 'small-caps',
+    },
+    {
+      family: 'andada_scbold',
+      file: 'andadasc-bold-webfont.woff2',
+      weight: 700,
+      style: 'normal',
+      variant: 'small-caps',
+    },
+  ]
+  const { container } = render(
+    <FontSpecimen faces={faces} family="andadaregular" />,
+  )
+  const sample = container.querySelector('p') as HTMLParagraphElement
+
+  expect(sample.style.fontFamily).toContain('andadaregular')
+  expect(screen.getByRole('group', { name: 'Variant' })).toBeTruthy()
+
+  fireEvent.click(screen.getByRole('button', { name: 'Small caps' }))
+  expect(sample.style.fontFamily).toContain('andada_scregular')
+  expect(sample.style.fontStyle).toBe('normal')
+  expect(sample.style.fontWeight).toBe('400')
+
+  fireEvent.click(screen.getByRole('button', { name: '700' }))
+  expect(sample.style.fontFamily).toContain('andada_scbold')
+  expect(sample.style.fontWeight).toBe('700')
+
+  fireEvent.click(screen.getByRole('button', { name: 'Italic' }))
+  expect(sample.style.fontFamily).toContain('andada_scitalic')
+  expect(sample.style.fontStyle).toBe('italic')
+  expect(sample.style.fontWeight).toBe('400')
+
+  fireEvent.click(screen.getByRole('button', { name: 'Normal' }))
+  expect(sample.style.fontFamily).toContain('andadaitalic')
+  expect(sample.style.fontStyle).toBe('italic')
+})
+
 test('drives variable font axes and defaults to the roman face', () => {
   const faces: FontFace[] = [
     {

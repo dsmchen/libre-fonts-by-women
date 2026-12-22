@@ -188,6 +188,12 @@ export default async function FontPage({ params }: FontPageProps) {
                       ? 'Variable'
                       : face.weight}{' '}
                   {face.style === 'italic' ? 'Italic' : 'Roman'}
+                  {face.variant === 'small-caps' ? (
+                    <>
+                      <span className="sm:hidden"> · </span>
+                      <span className="sm:block">Small caps</span>
+                    </>
+                  ) : null}
                 </span>
                 <span
                   className="wrap-break-word text-3xl leading-[1.1] sm:text-4xl"

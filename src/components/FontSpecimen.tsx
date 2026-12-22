@@ -26,7 +26,11 @@ type FontSpecimenProps = {
 }
 
 function faceKey(face: FontFace) {
-  return `${face.family}|${face.weight}|${face.style}`
+  return `${face.family}|${face.weight}|${face.style}|${face.variant ?? 'normal'}`
+}
+
+function faceVariant(face: FontFace | undefined) {
+  return face?.variant ?? 'normal'
 }
 
 function commonPrefixLength(a: string, b: string) {
@@ -62,7 +66,9 @@ function chooseInitialFace(
     ? faces.filter((face) => face.family === preferredFamily)
     : []
   const pool = exact.length > 0 ? exact : faces
-  return pool.find((face) => face.style === 'normal') ?? pool[0]
+  const normalVariants = pool.filter((face) => faceVariant(face) === 'normal')
+  const variantPool = normalVariants.length > 0 ? normalVariants : pool
+  return variantPool.find((face) => face.style === 'normal') ?? variantPool[0]
 }
 
 function axisLabel(tag: string) {
@@ -93,11 +99,19 @@ export function FontSpecimen({
     ...new Set(previewFaces.map((face) => face.weight)),
   ].sort((a, b) => a - b)
   const styleOptions = [...new Set(previewFaces.map((face) => face.style))]
+  const variantOptions = [
+    ...new Set(previewFaces.map((face) => faceVariant(face))),
+  ]
 
   const showWeightButtons = !selectedFace?.variable && weightOptions.length > 1
   const showStyleButtons = styleOptions.length > 1
+  const showVariantButtons = variantOptions.length > 1
   const showAxisSliders = Boolean(selectedFace?.variable && axes.length > 0)
-  const showControls = showWeightButtons || showStyleButtons || showAxisSliders
+  const showControls =
+    showWeightButtons ||
+    showStyleButtons ||
+    showVariantButtons ||
+    showAxisSliders
 
   const variationSettings =
     showAxisSliders && axes.length > 0
@@ -124,7 +138,11 @@ export function FontSpecimen({
       : undefined
 
   function selectWeight(weight: number) {
-    const candidates = previewFaces.filter((face) => face.weight === weight)
+    const weightMatches = previewFaces.filter((face) => face.weight === weight)
+    const variantMatches = weightMatches.filter(
+      (face) => faceVariant(face) === faceVariant(selectedFace),
+    )
+    const candidates = variantMatches.length ? variantMatches : weightMatches
     const styleMatches = candidates.filter(
       (face) => face.style === selectedFace?.style,
     )
@@ -139,7 +157,11 @@ export function FontSpecimen({
   }
 
   function selectStyle(style: FontFace['style']) {
-    const candidates = previewFaces.filter((face) => face.style === style)
+    const styleMatches = previewFaces.filter((face) => face.style === style)
+    const variantMatches = styleMatches.filter(
+      (face) => faceVariant(face) === faceVariant(selectedFace),
+    )
+    const candidates = variantMatches.length ? variantMatches : styleMatches
     if (candidates.length === 0) return
     const currentWeight = selectedFace?.weight ?? candidates[0].weight
     const nearestDistance = Math.min(
@@ -148,6 +170,33 @@ export function FontSpecimen({
     const pool = candidates.filter(
       (face) => Math.abs(face.weight - currentWeight) === nearestDistance,
     )
+    const next = chooseFace(pool, [selectedFace?.family, family])
+    if (next) setSelectedKey(faceKey(next))
+  }
+
+  function selectVariant(variant: (typeof variantOptions)[number]) {
+    const candidates = previewFaces.filter(
+      (face) => faceVariant(face) === variant,
+    )
+    if (candidates.length === 0) return
+    const currentWeight = selectedFace?.weight ?? candidates[0].weight
+    const currentStyle = selectedFace?.style ?? 'normal'
+    const exact = candidates.filter(
+      (face) => face.weight === currentWeight && face.style === currentStyle,
+    )
+    let pool = exact
+    if (pool.length === 0) {
+      const styleMatches = candidates.filter(
+        (face) => face.style === currentStyle,
+      )
+      const byStyle = styleMatches.length ? styleMatches : candidates
+      const nearestDistance = Math.min(
+        ...byStyle.map((face) => Math.abs(face.weight - currentWeight)),
+      )
+      pool = byStyle.filter(
+        (face) => Math.abs(face.weight - currentWeight) === nearestDistance,
+      )
+    }
     const next = chooseFace(pool, [selectedFace?.family, family])
     if (next) setSelectedKey(faceKey(next))
   }
@@ -163,7 +212,7 @@ export function FontSpecimen({
 
       {showControls ? (
         <div className="mt-6 grid gap-4">
-          {showWeightButtons || showStyleButtons ? (
+          {showWeightButtons || showStyleButtons || showVariantButtons ? (
             <div className="flex flex-wrap items-start gap-x-8 gap-y-4">
               {showWeightButtons ? (
                 <fieldset className="min-w-0">
@@ -201,6 +250,27 @@ export function FontSpecimen({
                         type="button"
                       >
                         {style === 'italic' ? 'Italic' : 'Roman'}
+                      </button>
+                    ))}
+                  </div>
+                </fieldset>
+              ) : null}
+
+              {showVariantButtons ? (
+                <fieldset className="min-w-0">
+                  <legend className="text-[0.65rem] uppercase tracking-[0.14em] text-muted">
+                    Variant
+                  </legend>
+                  <div className="mt-2 flex flex-wrap gap-1.5">
+                    {variantOptions.map((variant) => (
+                      <button
+                        aria-pressed={faceVariant(selectedFace) === variant}
+                        className={CONTROL_BUTTON}
+                        key={variant}
+                        onClick={() => selectVariant(variant)}
+                        type="button"
+                      >
+                        {variant === 'small-caps' ? 'Small caps' : 'Normal'}
                       </button>
                     ))}
                   </div>

@@ -212,6 +212,58 @@ test.describe('catalogue smoke tests', () => {
     })
   })
 
+  test('Andada small caps faces are labelled and selectable', async ({
+    page,
+  }) => {
+    await openPage(page, '/fonts/andada/')
+
+    const sample = page.locator('section[aria-label="Specimen"] p').first()
+    const preview = () =>
+      sample.evaluate((element) => {
+        const style = getComputedStyle(element)
+        return {
+          family: style.fontFamily,
+          style: style.fontStyle,
+          weight: style.fontWeight,
+        }
+      })
+
+    expect(await preview()).toEqual({
+      family: expect.stringContaining('andadaregular'),
+      style: 'normal',
+      weight: '400',
+    })
+
+    const styles = page.locator('section[aria-labelledby="styles"] li')
+    await expect(styles).toHaveCount(8)
+    await expect(
+      page.locator('section[aria-labelledby="styles"] li', {
+        hasText: 'Small caps',
+      }),
+    ).toHaveCount(4)
+
+    await page.getByRole('button', { name: 'Small caps', exact: true }).click()
+    expect(await preview()).toEqual({
+      family: expect.stringContaining('andada_scregular'),
+      style: 'normal',
+      weight: '400',
+    })
+
+    await page.getByRole('button', { name: '700', exact: true }).click()
+    expect(await preview()).toEqual({
+      family: expect.stringContaining('andada_scbold'),
+      style: 'normal',
+      weight: '700',
+    })
+
+    await page.getByRole('button', { name: 'Italic', exact: true }).click()
+    expect(await preview()).toEqual({
+      family: expect.stringContaining('andada_scbold_italic'),
+      style: 'italic',
+      weight: '700',
+    })
+  })
+
   test('font page ships only the complete Ácrata Regular face', async ({
     page,
   }) => {

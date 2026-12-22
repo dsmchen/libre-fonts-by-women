@@ -19,6 +19,7 @@ import {
   familyStem,
   idFromSlug,
   inferStyle,
+  inferVariant,
   inferWeight,
   normaliseFamily,
   parseCredits,
@@ -188,11 +189,13 @@ function parseFaces(css) {
     )
     const file = urls.find((url) => /\.woff2?($|\?)/i.test(url)) ?? urls[0]
     if (!family || !file) continue
+    const variant = inferVariant(family, file)
     faces.push({
       family,
       file: file.replace(/^\.?\//, ''),
       weight: inferWeight(family, file, body),
       style: inferStyle(family, file, body),
+      ...(variant ? { variant } : {}),
     })
   }
   return faces
@@ -340,6 +343,7 @@ function main() {
           file: face.file,
           weight: face.weight,
           style: face.style,
+          ...(face.variant ? { variant: face.variant } : {}),
         })
       }
     }

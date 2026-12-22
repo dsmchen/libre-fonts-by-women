@@ -3,6 +3,7 @@ import {
   familyStem,
   idFromSlug,
   inferStyle,
+  inferVariant,
   inferWeight,
   normaliseFamily,
   parseCredits,
@@ -109,4 +110,21 @@ test('inferStyle detects italic and oblique styles', () => {
   expect(inferStyle('Oblique')).toBe('italic')
   expect(inferStyle('FontIt')).toBe('italic')
   expect(inferStyle('Regular')).toBe('normal')
+})
+
+test('inferVariant detects small caps faces without matching script names', () => {
+  expect(inferVariant('andada_scitalic', 'andadasc-italic-webfont.woff2')).toBe(
+    'small-caps',
+  )
+  expect(
+    inferVariant('andada_scregular', 'andadasc-regular-webfont.woff2'),
+  ).toBe('small-caps')
+  expect(inferVariant('andada_scbold', 'andadasc-bold-webfont.woff2')).toBe(
+    'small-caps',
+  )
+  expect(inferVariant('FontSmallCaps')).toBe('small-caps')
+  expect(
+    inferVariant('pinyon_script', 'pinyonscript-regular-webfont.woff2'),
+  ).toBe(undefined)
+  expect(inferVariant('lily_script_oneregular')).toBe(undefined)
 })
