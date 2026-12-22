@@ -126,7 +126,6 @@ function parseEntries(html) {
   const root = parse(html)
   const blocks = root.querySelectorAll('.font')
   const entries = new Map()
-  const notes = new Map()
 
   for (const block of blocks) {
     const classes = (block.getAttribute('class') ?? '')
@@ -136,18 +135,7 @@ function parseEntries(html) {
     if (!slug) continue
     const isNote = classes.includes('weights') || classes.includes('styles')
     const text = clean(block.textContent)
-    if (!text) continue
-
-    if (slug === 'styles') {
-      notes.set('inclusive-sans', text)
-      continue
-    }
-
-    if (isNote) {
-      const existing = notes.get(slug)
-      notes.set(slug, existing ? `${existing} ${text}` : text)
-      continue
-    }
+    if (!text || slug === 'styles' || isNote) continue
 
     if (entries.has(slug)) continue
 
@@ -170,7 +158,7 @@ function parseEntries(html) {
     })
   }
 
-  return { entries, notes }
+  return { entries }
 }
 
 function parseCssFamilyMap(css) {
@@ -303,7 +291,6 @@ function main() {
           override.descriptionLanguage,
           id,
         ),
-        stylesNote: override.stylesNote ?? archive.notes.get(slug),
         specimenFamily: specimenFamily ?? undefined,
         links: entry.links,
         faces: override.faces ?? [],

@@ -175,11 +175,6 @@ export default async function FontPage({ params }: FontPageProps) {
               {font.faces.length}
             </span>
           </div>
-          {font.stylesNote ? (
-            <p className="mt-2 max-w-2xl text-sm text-muted">
-              {font.stylesNote}
-            </p>
-          ) : null}
           <ul className="mt-4 divide-y divide-rule border-y border-rule">
             {font.faces.map((face) => (
               <li

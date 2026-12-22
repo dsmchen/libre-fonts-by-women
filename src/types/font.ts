@@ -64,8 +64,6 @@ export type FontRecord = {
   description: string
   /** Description split by language so mixed-language text can be marked up. */
   descriptionParts?: DescriptionPart[]
-  /** Style/weight note shown separately by the original site. */
-  stylesNote?: string
   /** Font family used to render the specimen. */
   specimenFamily?: string
   links: FontLink[]

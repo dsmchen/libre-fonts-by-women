@@ -44,7 +44,6 @@ resumed; existing valid files are skipped. Use `--force` to refetch.
 
 The dataset keeps the original description verbatim. `name` and `designers` are
 parsed from that text and reviewed against `scripts/data/font-overrides.json`; overrides win.
-`stylesNote` contains the site's separate weight/style note.
 
 Descriptions that start in another language keep their verbatim text and gain a
 `descriptionParts` array so the site can mark those passages with `lang`. The

@@ -17,7 +17,6 @@
       "name": "\u00c1crata",
       "specimenFamily": "acrata",
       "skipArchivedFaces": true,
-      "stylesNote": "\u00c1crata has Regular, Bold (Serifas) and Heavy; only Regular is included because the upstream Bold and Heavy prototypes are incomplete.",
       "faces": [
         {
           "family": "acrata",

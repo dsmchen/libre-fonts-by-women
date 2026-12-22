@@ -48,7 +48,6 @@
     "scripts": ["Latin", "Sinhala"],
     "familyGroup": "abhaya",
     "description": "Abhaya Libre by Sol Matas and Pushpanada Ekanayake is a Latin and Sinhala font (Sri Lanka), inspired by the style of the original Sinhala, with the notable inherent contrast in between thick and thin strokes, was modified to tally with the visualization logics of Latin typefaces.",
-    "stylesNote": "Abhaya Libre has Regular, Medium, SemiBold, Bold, ExtraBold",
     "specimenFamily": "abhaya_libreregular",
     "links": [
       {
@@ -147,7 +146,6 @@
     "scripts": ["Latin"],
     "familyGroup": "acrata",
     "description": "Ácrata (Serifas) by Aspacia Kusulas, Karla Mateos, Romina Hernández, Sandra Morales y Tamara Segura, is a font made to smash the Patriarchy. It was developed, as part of the 1st Typographic Tournament of the Letrástica Community 2020 in Mexico.",
-    "stylesNote": "Ácrata has Regular, Bold (Serifas) and Heavy; only Regular is included because the upstream Bold and Heavy prototypes are incomplete.",
     "specimenFamily": "acrata",
     "links": [
       {
@@ -186,7 +184,6 @@
     "scripts": ["Latin"],
     "familyGroup": "almendra",
     "description": "Almendra by Ana Sanfelippo is a typeface design based on calligraphy. Its style is related to the chancery and gothic hands. It is intended to be used in long texts, especially young children’s literature.",
-    "stylesNote": "Almendra has Italic, Bold, Bold Italic and a Display version",
     "specimenFamily": "almendraregular",
     "links": [
       {
@@ -307,7 +304,6 @@
     "scripts": ["Latin"],
     "familyGroup": "amaranth",
     "description": "Amaranth by Gesine Todt is a friendly upright italic design with a slight contrast and distinctive curves.",
-    "stylesNote": "Amaranth has Regular, Italic, Bold, Bold Italic",
     "specimenFamily": "amaranthregular",
     "links": [
       {
@@ -360,7 +356,6 @@
     "scripts": ["Latin"],
     "familyGroup": "andada",
     "description": "Andada by Carolina Giovagnoli is a text font with an organic-slab serif, hybrid style, a solid design of medium stroke contrast.",
-    "stylesNote": "Andada has Regular, Italic, Medium, Medium Italic, SemiBold, SemiBold Italic, Bold, Bold Italic, ExtraBold, ExtraBold Italic",
     "specimenFamily": "andadaregular",
     "links": [
       {
@@ -579,7 +574,6 @@
     "scripts": ["Latin"],
     "familyGroup": "asul",
     "description": "Asul by Mariela Monsalve can be described as a baroque humanist typface. It has semi-serifs and it is a type revival project developed for editorial use. It is based on a typeface found in some Argentinian books and magazines from the early 20th century.",
-    "stylesNote": "Asul has Regular and Bold",
     "specimenFamily": "asulregular",
     "links": [
       {
@@ -1962,7 +1956,6 @@
     "scripts": ["Latin"],
     "familyGroup": "inclusive-sans",
     "description": "Inclusive Sans by Olivia King is a friendly personality text font designed for accessibility and readability. Inclusive Sans incorporates the following key features: Clear distinction between I, l and 1. Non-mirroring of letters d, b, q and p. Distinction between O and 0. Wider, more open counter forms on c, o, a and e. A higher x-height for easier readability at small sizes. Wider default letter-spacing. Clear difference between capital height and ascender height. Living and working on Gadigal Country (Sydney, Australia) Olivia King felt it was important to include support for Aboriginal and Torres Strait Islander languages. She added an additional 48 glyphs with the help of Vincent Chan (in consultation with Sasha Wilmouth from the University of Melbourne).",
-    "stylesNote": "Inclusive Sans has Semi-bold Italic.",
     "specimenFamily": "inclusive-sans-variable",
     "links": [
       {
