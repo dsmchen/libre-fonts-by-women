@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { SectionHeading } from '@/components/SectionHeading'
 
 export const metadata: Metadata = {
   title: 'About',
@@ -16,12 +17,7 @@ export default function AboutPage() {
 
       <div className="mt-10 space-y-10 border-t border-rule pt-8 leading-relaxed">
         <section aria-labelledby="about-project">
-          <h2
-            className="text-[0.7rem] uppercase tracking-[0.18em] text-muted"
-            id="about-project"
-          >
-            About this project
-          </h2>
+          <SectionHeading id="about-project">About this project</SectionHeading>
           <div className="mt-4 space-y-4">
             <p>
               Libre Fonts by Women is based on{' '}
@@ -57,12 +53,7 @@ export default function AboutPage() {
         </section>
 
         <section aria-labelledby="data-and-fonts">
-          <h2
-            className="text-[0.7rem] uppercase tracking-[0.18em] text-muted"
-            id="data-and-fonts"
-          >
-            Data &amp; fonts
-          </h2>
+          <SectionHeading id="data-and-fonts">Data and fonts</SectionHeading>
           <div className="mt-4 space-y-4 text-muted">
             <p>
               The descriptions and designer credits are taken from the original
@@ -86,12 +77,7 @@ export default function AboutPage() {
         </section>
 
         <section aria-labelledby="licensing">
-          <h2
-            className="text-[0.7rem] uppercase tracking-[0.18em] text-muted"
-            id="licensing"
-          >
-            Licensing
-          </h2>
+          <SectionHeading id="licensing">Licensing</SectionHeading>
           <p className="mt-4 text-muted">
             The copyright notices and the full{' '}
             <a className="link-sweep link-sweep-base" href="/fonts/OFL.txt">

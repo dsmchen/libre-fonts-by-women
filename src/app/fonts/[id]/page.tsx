@@ -9,6 +9,7 @@ import type { NavFont } from '@/components/FontNav'
 import { FontSpecimen } from '@/components/FontSpecimen'
 import { FontDescription } from '@/components/FontDescription'
 import { RelatedFonts } from '@/components/RelatedFonts'
+import { SectionHeading } from '@/components/SectionHeading'
 import { linkLabel, truncate } from '@/lib/font-links'
 import { OG_IMAGE } from '@/lib/og'
 import { getDesignerSiblings, getFamilySiblings } from '@/lib/related-fonts'
@@ -158,12 +159,7 @@ export default async function FontPage({ params }: FontPageProps) {
 
       {font.faces.length > 0 ? (
         <section aria-labelledby="styles" className="py-10">
-          <h2
-            className="text-[0.7rem] uppercase tracking-[0.18em] text-muted"
-            id="styles"
-          >
-            Styles
-          </h2>
+          <SectionHeading id="styles">Styles</SectionHeading>
           <ul className="mt-4 divide-y divide-rule">
             {font.faces.map((face) => (
               <li
@@ -201,12 +197,7 @@ export default async function FontPage({ params }: FontPageProps) {
       ) : null}
 
       <section aria-labelledby="about" className="py-10">
-        <h2
-          className="text-[0.7rem] uppercase tracking-[0.18em] text-muted"
-          id="about"
-        >
-          About
-        </h2>
+        <SectionHeading id="about">About</SectionHeading>
         <p className="mt-4 max-w-2xl text-lg leading-relaxed">
           <FontDescription
             parts={font.descriptionParts}
@@ -216,12 +207,7 @@ export default async function FontPage({ params }: FontPageProps) {
       </section>
 
       <section aria-labelledby="links" className="py-10">
-        <h2
-          className="text-[0.7rem] uppercase tracking-[0.18em] text-muted"
-          id="links"
-        >
-          Links
-        </h2>
+        <SectionHeading id="links">Links</SectionHeading>
         <ul className="mt-4 flex flex-wrap gap-x-8 gap-y-2 text-sm">
           {font.links.map((link) => (
             <li key={link.url}>

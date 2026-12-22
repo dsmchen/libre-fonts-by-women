@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import type { RelatedFont } from '@/lib/related-fonts'
+import { SectionHeading } from './SectionHeading'
 
 type RelatedFontsProps = {
   id: string
@@ -12,12 +13,7 @@ export function RelatedFonts({ id, title, fonts }: RelatedFontsProps) {
 
   return (
     <section aria-labelledby={id} className="py-10">
-      <h2
-        className="text-[0.7rem] uppercase tracking-[0.18em] text-muted"
-        id={id}
-      >
-        {title}
-      </h2>
+      <SectionHeading id={id}>{title}</SectionHeading>
       <ul className="mt-4 grid gap-4 sm:grid-cols-2">
         {fonts.map((font) => (
           <li key={font.id}>
