@@ -7,7 +7,7 @@
   --color-accent: #bd3f1c;
   --color-muted: #6e655a;
   --color-rule: #d9d1c3;
-  --font-ui: 'inclusive-sans', ui-sans-serif, system-ui, sans-serif;
+  --font-ui: 'inclusive-sans-variable', ui-sans-serif, system-ui, sans-serif;
   --default-transition-duration: var(--motion-duration-base);
   --default-transition-timing-function: var(--motion-ease-out);
 }
