@@ -66,7 +66,10 @@ export function FontSpecimen({
       : undefined
 
   const weightOptions = specimenWeights(previewFaces)
-  const styleOptions = specimenStyles(previewFaces)
+  const weightFaces = selectedFace
+    ? previewFaces.filter((face) => face.weight === selectedFace.weight)
+    : previewFaces
+  const styleOptions = specimenStyles(weightFaces)
   const variantOptions = specimenVariants(previewFaces)
   const faceOptions = specimenFaceOptions(previewFaces, selectedFace)
 

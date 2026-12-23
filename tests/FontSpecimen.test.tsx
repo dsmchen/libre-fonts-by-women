@@ -25,6 +25,12 @@ const BITTER_FACES: FontFace[] = [
     weight: 700,
     style: 'normal',
   },
+  {
+    family: 'bitterbolditalic',
+    file: 'bitter-bolditalic-webfont.woff2',
+    weight: 700,
+    style: 'italic',
+  },
 ]
 
 afterEach(cleanup)
@@ -104,17 +110,17 @@ test('previews vendored weights and styles when a family has several faces', () 
   ).toBe('true')
 
   fireEvent.click(screen.getByRole('button', { name: 'Italic' }))
-  expect(sample.style.fontFamily).toContain('bitteritalic')
-  expect(sample.style.fontWeight).toBe('400')
+  expect(sample.style.fontFamily).toContain('bitterbolditalic')
+  expect(sample.style.fontWeight).toBe('700')
   expect(sample.style.fontStyle).toBe('italic')
   expect(
     screen.getByRole('button', { name: 'Italic' }).getAttribute('aria-pressed'),
   ).toBe('true')
   expect(
-    screen.getByRole('button', { name: '400' }).getAttribute('aria-pressed'),
+    screen.getByRole('button', { name: '700' }).getAttribute('aria-pressed'),
   ).toBe('true')
 
-  fireEvent.click(screen.getByRole('button', { name: '700' }))
+  fireEvent.click(screen.getByRole('button', { name: 'Roman' }))
   expect(sample.style.fontFamily).toContain('bitterbold')
   expect(sample.style.fontStyle).toBe('normal')
 })
@@ -169,6 +175,44 @@ test('omits weight and style controls when only one combination exists', () => {
 
   expect(screen.queryByRole('group', { name: 'Weight' })).toBeNull()
   expect(screen.queryByRole('group', { name: 'Style' })).toBeNull()
+})
+
+test('shows style controls only for styles available at the selected weight', () => {
+  const faces: FontFace[] = [
+    {
+      family: 'gudeaitalic',
+      file: 'gudea-italic-webfont.woff2',
+      weight: 400,
+      style: 'italic',
+    },
+    {
+      family: 'gudearegular',
+      file: 'gudea-regular-webfont.woff2',
+      weight: 400,
+      style: 'normal',
+    },
+    {
+      family: 'gudeabold',
+      file: 'gudea-bold-webfont.woff2',
+      weight: 700,
+      style: 'normal',
+    },
+  ]
+  const { container } = render(
+    <FontSpecimen faces={faces} family="gudearegular" />,
+  )
+  const sample = container.querySelector('p') as HTMLParagraphElement
+
+  expect(screen.getByRole('group', { name: 'Style' })).toBeTruthy()
+
+  fireEvent.click(screen.getByRole('button', { name: '700' }))
+  expect(sample.style.fontFamily).toContain('gudeabold')
+  expect(screen.queryByRole('group', { name: 'Style' })).toBeNull()
+  expect(screen.queryByRole('button', { name: 'Italic' })).toBeNull()
+
+  fireEvent.click(screen.getByRole('button', { name: '400' }))
+  expect(sample.style.fontFamily).toContain('gudearegular')
+  expect(screen.getByRole('group', { name: 'Style' })).toBeTruthy()
 })
 
 test('offers a face control for families sharing weight and style metadata', () => {
@@ -232,6 +276,12 @@ test('offers small caps variants alongside weight and style controls', () => {
       style: 'normal',
     },
     {
+      family: 'andadabolditalic',
+      file: 'andada-bolditalic-webfont.woff2',
+      weight: 700,
+      style: 'italic',
+    },
+    {
       family: 'andada_scitalic',
       file: 'andadasc-italic-webfont.woff2',
       weight: 400,
@@ -250,6 +300,13 @@ test('offers small caps variants alongside weight and style controls', () => {
       file: 'andadasc-bold-webfont.woff2',
       weight: 700,
       style: 'normal',
+      variant: 'small-caps',
+    },
+    {
+      family: 'andada_scbolditalic',
+      file: 'andadasc-bolditalic-webfont.woff2',
+      weight: 700,
+      style: 'italic',
       variant: 'small-caps',
     },
   ]
@@ -271,12 +328,12 @@ test('offers small caps variants alongside weight and style controls', () => {
   expect(sample.style.fontWeight).toBe('700')
 
   fireEvent.click(screen.getByRole('button', { name: 'Italic' }))
-  expect(sample.style.fontFamily).toContain('andada_scitalic')
+  expect(sample.style.fontFamily).toContain('andada_scbolditalic')
   expect(sample.style.fontStyle).toBe('italic')
-  expect(sample.style.fontWeight).toBe('400')
+  expect(sample.style.fontWeight).toBe('700')
 
   fireEvent.click(screen.getByRole('button', { name: 'Normal' }))
-  expect(sample.style.fontFamily).toContain('andadaitalic')
+  expect(sample.style.fontFamily).toContain('andadabolditalic')
   expect(sample.style.fontStyle).toBe('italic')
 })
 
