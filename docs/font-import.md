@@ -112,7 +112,10 @@ All 93 records are licensed under the SIL Open Font License 1.1.
   League Gothic varies only `wdth`. Redundant archived static faces are dropped
   for families fully covered by the variable faces via `skipArchivedFaces`.
   Static faces remain where the variable files do not cover the catalogue
-  variant: Yaldevi Colombo/Jaffna and League Gothic italics. **Lexend** vendors
+  variant: Yaldevi Jaffna and League Gothic italics. The Yaldevi variable face
+  covers Colombo (Sinhala and Latin), so the archived static Colombo faces are
+  dropped; the static Jaffna faces remain because they carry the Tamil glyphs
+  the variable face lacks. **Lexend** vendors
   Google's seven width variable masters (Deca–Zetta, each `wght 100–900`)
   instead of the archived static regular faces.
 

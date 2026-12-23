@@ -1618,54 +1618,6 @@
 }
 
 @font-face {
-  font-family: 'yaldevi_colombobold1';
-  src: url('/fonts/yaldevicolombo-bold-webfont.woff2') format('woff2');
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'yaldevi_colomboextralight';
-  src: url('/fonts/yaldevicolombo-extralight-webfont.woff2') format('woff2');
-  font-weight: 200;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'yaldevi_colombolight';
-  src: url('/fonts/yaldevicolombo-light-webfont.woff2') format('woff2');
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'yaldevi_colombomedium';
-  src: url('/fonts/yaldevicolombo-medium-webfont.woff2') format('woff2');
-  font-weight: 500;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'yaldevi_colomboregular';
-  src: url('/fonts/yaldevicolombo-regular-webfont.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'yaldevi_colombosemibold';
-  src: url('/fonts/yaldevicolombo-semibold-webfont.woff2') format('woff2');
-  font-weight: 600;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
   font-family: 'yaldevi_jaffnabold';
   src: url('/fonts/yaldevijaffna-bold-webfont.woff2') format('woff2');
   font-weight: 700;

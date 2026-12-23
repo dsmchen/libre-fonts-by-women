@@ -37,7 +37,7 @@ attribution docs.
   and each font page has an editable sample, weight and style controls for
   static families with multiple vendored faces, live variable-axis sliders for
   every family whose metadata records axes, plus a preview of every face. All
-  93 records (85 families, 241 faces) are included with their original licenses
+  93 records (85 families, 235 faces) are included with their original licenses
   and source links.
 - **Considered interface details** — system, light and dark themes persist in
   `localStorage` and sync across tabs; custom dropdowns support full keyboard

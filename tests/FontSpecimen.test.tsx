@@ -128,7 +128,7 @@ test('previews vendored weights and styles when a family has several faces', () 
 test('keeps the specimen family variant when weights share style metadata', () => {
   const faces: FontFace[] = [
     {
-      family: 'yaldevi_colombomedium',
+      family: 'yaldevi_othermedium',
       file: 'c.woff2',
       weight: 500,
       style: 'normal',

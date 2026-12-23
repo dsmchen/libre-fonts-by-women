@@ -4293,25 +4293,11 @@
     ],
     "faces": [
       {
-        "family": "yaldevi_colomboextralight",
-        "file": "yaldevicolombo-extralight-webfont.woff2",
-        "weight": 200,
-        "style": "normal",
-        "label": "Colombo"
-      },
-      {
         "family": "yaldevi_jaffnaextralight",
         "file": "yaldevijaffna-extralight-webfont.woff2",
         "weight": 200,
         "style": "normal",
         "label": "Jaffna"
-      },
-      {
-        "family": "yaldevi_colombolight",
-        "file": "yaldevicolombo-light-webfont.woff2",
-        "weight": 300,
-        "style": "normal",
-        "label": "Colombo"
       },
       {
         "family": "yaldevi_jaffnalight",
@@ -4330,25 +4316,11 @@
         "label": "Variable"
       },
       {
-        "family": "yaldevi_colomboregular",
-        "file": "yaldevicolombo-regular-webfont.woff2",
-        "weight": 400,
-        "style": "normal",
-        "label": "Colombo"
-      },
-      {
         "family": "yaldevi_jaffnaregular",
         "file": "yaldevijaffna-regular-webfont.woff2",
         "weight": 400,
         "style": "normal",
         "label": "Jaffna"
-      },
-      {
-        "family": "yaldevi_colombomedium",
-        "file": "yaldevicolombo-medium-webfont.woff2",
-        "weight": 500,
-        "style": "normal",
-        "label": "Colombo"
       },
       {
         "family": "yaldevi_jaffnamedium",
@@ -4358,25 +4330,11 @@
         "label": "Jaffna"
       },
       {
-        "family": "yaldevi_colombosemibold",
-        "file": "yaldevicolombo-semibold-webfont.woff2",
-        "weight": 600,
-        "style": "normal",
-        "label": "Colombo"
-      },
-      {
         "family": "yaldevi_jaffnasemibold",
         "file": "yaldevijaffna-semibold-webfont.woff2",
         "weight": 600,
         "style": "normal",
         "label": "Jaffna"
-      },
-      {
-        "family": "yaldevi_colombobold1",
-        "file": "yaldevicolombo-bold-webfont.woff2",
-        "weight": 700,
-        "style": "normal",
-        "label": "Colombo"
       },
       {
         "family": "yaldevi_jaffnabold",

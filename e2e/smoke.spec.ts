@@ -488,6 +488,39 @@ test.describe('catalogue smoke tests', () => {
     await expect(page.getByRole('group', { name: 'Style' })).toBeVisible()
   })
 
+  test('Yaldevi keeps the Colombo variable face and Jaffna statics', async ({
+    page,
+  }) => {
+    await openPage(page, '/fonts/yaldevi/')
+
+    const sample = page.locator('section[aria-label="Specimen"] p').first()
+    const family = () =>
+      sample.evaluate((element) => getComputedStyle(element).fontFamily)
+    const styles = page.locator('section[aria-labelledby="styles"] li')
+
+    await expect(styles).toHaveCount(7)
+    await expect(styles.filter({ hasText: 'Colombo' })).toHaveCount(0)
+    await expect(styles.filter({ hasText: 'Jaffna' })).toHaveCount(1)
+    await expect(styles.filter({ hasText: '200–700' })).toHaveCount(1)
+    await expect(
+      page.getByRole('button', { name: 'Variable', exact: true }),
+    ).toHaveAttribute('aria-pressed', 'true')
+    await expect(page.getByRole('slider')).toHaveCount(1)
+
+    await page.getByRole('button', { name: 'Jaffna', exact: true }).click()
+    await expect.poll(family).toContain('yaldevi_jaffnaregular')
+    await expect(page.getByRole('slider')).toHaveCount(0)
+    await expect(
+      page.getByRole('button', { name: '200', exact: true }),
+    ).toBeVisible()
+    await expect(
+      page.getByRole('button', { name: '700', exact: true }),
+    ).toBeVisible()
+
+    await page.getByRole('button', { name: '700', exact: true }).click()
+    await expect.poll(family).toContain('yaldevi_jaffnabold')
+  })
+
   test('every variable-axis family exposes live axis controls', async ({
     page,
   }) => {

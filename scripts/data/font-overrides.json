@@ -385,12 +385,6 @@
       "facePrefixes": ["yaldevi"],
       "faceLabels": {
         "yaldevi-variable": "Variable",
-        "yaldevi_colomboextralight": "Colombo",
-        "yaldevi_colombolight": "Colombo",
-        "yaldevi_colomboregular": "Colombo",
-        "yaldevi_colombomedium": "Colombo",
-        "yaldevi_colombosemibold": "Colombo",
-        "yaldevi_colombobold1": "Colombo",
         "yaldevi_jaffnaextralight": "Jaffna",
         "yaldevi_jaffnalight": "Jaffna",
         "yaldevi_jaffnaregular": "Jaffna",
@@ -404,6 +398,7 @@
         "url": "https://openfontlicense.org/open-font-license-official-text/"
       },
       "specimenFamily": "yaldevi-variable",
+      "skipArchivedFaces": true,
       "faces": [
         {
           "family": "yaldevi-variable",
@@ -412,6 +407,42 @@
           "weightRange": [200, 700],
           "style": "normal",
           "variable": true
+        },
+        {
+          "family": "yaldevi_jaffnaextralight",
+          "file": "yaldevijaffna-extralight-webfont.woff2",
+          "weight": 200,
+          "style": "normal"
+        },
+        {
+          "family": "yaldevi_jaffnalight",
+          "file": "yaldevijaffna-light-webfont.woff2",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "family": "yaldevi_jaffnaregular",
+          "file": "yaldevijaffna-regular-webfont.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "family": "yaldevi_jaffnamedium",
+          "file": "yaldevijaffna-medium-webfont.woff2",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "family": "yaldevi_jaffnasemibold",
+          "file": "yaldevijaffna-semibold-webfont.woff2",
+          "weight": 600,
+          "style": "normal"
+        },
+        {
+          "family": "yaldevi_jaffnabold",
+          "file": "yaldevijaffna-bold-webfont.woff2",
+          "weight": 700,
+          "style": "normal"
         }
       ]
     },
