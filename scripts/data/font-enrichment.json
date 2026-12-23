@@ -40,7 +40,8 @@
   "scripts": {
     "gemunu": ["Latin", "Sinhala"],
     "monhugo": ["Latin", "Cyrillic"],
-    "montrappist": ["Latin", "Cyrillic"]
+    "montrappist": ["Latin", "Cyrillic"],
+    "yaldevi": ["Latin", "Sinhala", "Tamil"]
   },
   "familyGroups": {
     "almendra": "almendra",

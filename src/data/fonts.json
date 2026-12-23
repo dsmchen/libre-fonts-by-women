@@ -4281,7 +4281,7 @@
     "name": "Yaldevi",
     "designers": ["Sol Matas", "Mooniak"],
     "category": "sans",
-    "scripts": ["Latin", "Sinhala"],
+    "scripts": ["Latin", "Sinhala", "Tamil"],
     "familyGroup": "yaldevi",
     "description": "Yaldevi by Sol Matas and Mooniak is a narrow font intended for titles and short texts in the web, with support for Sinhala, Tamil, and Latin. The name ‘Yaldevi’ is taken from the name of a major intercity train in Sri Lanka that run from Colombo to northern city Jaffna.",
     "specimenFamily": "yaldevi-variable",

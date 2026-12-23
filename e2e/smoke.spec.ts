@@ -492,6 +492,7 @@ test.describe('catalogue smoke tests', () => {
     page,
   }) => {
     await openPage(page, '/fonts/yaldevi/')
+    await expect(page.getByText('Latin, Sinhala, Tamil')).toBeVisible()
 
     const sample = page.locator('section[aria-label="Specimen"] p').first()
     const family = () =>
