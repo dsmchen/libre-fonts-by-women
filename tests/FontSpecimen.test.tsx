@@ -353,6 +353,75 @@ test('scopes Delius weights to the Unicase face', () => {
   expect(screen.queryByRole('group', { name: 'Weight' })).toBeNull()
 })
 
+test('PT Sans hides style controls for the Caption face', () => {
+  const faces: FontFace[] = [
+    {
+      family: 'pt_sansregular',
+      label: 'Standard',
+      file: 'pt_sans-web-regular-webfont.woff2',
+      weight: 400,
+      style: 'normal',
+    },
+    {
+      family: 'pt_sansitalic',
+      label: 'Standard',
+      file: 'pt_sans-web-italic-webfont.woff2',
+      weight: 400,
+      style: 'italic',
+    },
+    {
+      family: 'pt_sans_captionregular',
+      label: 'Caption',
+      file: 'pt_sans-caption-web-regular-webfont.woff2',
+      weight: 400,
+      style: 'normal',
+    },
+    {
+      family: 'pt_sansbold',
+      label: 'Standard',
+      file: 'pt_sans-web-bold-webfont.woff2',
+      weight: 700,
+      style: 'normal',
+    },
+    {
+      family: 'pt_sansbold_italic',
+      label: 'Standard',
+      file: 'pt_sans-web-bolditalic-webfont.woff2',
+      weight: 700,
+      style: 'italic',
+    },
+    {
+      family: 'pt_sans_captionbold',
+      label: 'Caption',
+      file: 'pt_sans-caption-web-bold-webfont.woff2',
+      weight: 700,
+      style: 'normal',
+    },
+  ]
+  const { container } = render(
+    <FontSpecimen faces={faces} family="pt_sansregular" />,
+  )
+  const sample = container.querySelector('p') as HTMLParagraphElement
+
+  expect(sample.style.fontFamily).toContain('pt_sansregular')
+  expect(screen.getByRole('group', { name: 'Style' })).toBeTruthy()
+  expect(screen.getByRole('button', { name: 'Italic' })).toBeTruthy()
+
+  fireEvent.click(screen.getByRole('button', { name: 'Caption' }))
+  expect(sample.style.fontFamily).toContain('pt_sans_captionregular')
+  expect(screen.queryByRole('group', { name: 'Style' })).toBeNull()
+  expect(screen.getByRole('button', { name: '700' })).toBeTruthy()
+
+  fireEvent.click(screen.getByRole('button', { name: '700' }))
+  expect(sample.style.fontFamily).toContain('pt_sans_captionbold')
+  expect(screen.queryByRole('group', { name: 'Style' })).toBeNull()
+
+  fireEvent.click(screen.getByRole('button', { name: 'Standard' }))
+  expect(sample.style.fontFamily).toContain('pt_sansbold')
+  expect(screen.getByRole('group', { name: 'Style' })).toBeTruthy()
+  expect(screen.getByRole('button', { name: 'Italic' })).toBeTruthy()
+})
+
 test('offers a face control for families sharing weight and style metadata', () => {
   const faces: FontFace[] = [
     {

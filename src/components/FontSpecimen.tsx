@@ -84,18 +84,21 @@ export function FontSpecimen({
       ? previewFaces.filter(
           (face) =>
             face.weight === selectedFace.weight &&
-            faceVariant(face) === faceVariant(selectedFace),
+            faceVariant(face) === faceVariant(selectedFace) &&
+            (selectedFace.variable ||
+              face.variable ||
+              (face.label ?? null) === (selectedFace.label ?? null)),
         )
-      : previewFaces,
+      : groupFaces,
   )
   const variantOptions = specimenVariants(
     selectedFace
-      ? previewFaces.filter(
+      ? groupFaces.filter(
           (face) =>
             face.weight === selectedFace.weight &&
             face.style === selectedFace.style,
         )
-      : previewFaces,
+      : groupFaces,
   )
   const faceOptions = specimenFaceOptions(previewFaces, selectedFace)
 

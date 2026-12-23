@@ -458,6 +458,36 @@ test.describe('catalogue smoke tests', () => {
     await expect(page.getByRole('group', { name: 'Weight' })).toHaveCount(0)
   })
 
+  test('PT Sans hides style controls for the Caption face', async ({
+    page,
+  }) => {
+    await openPage(page, '/fonts/pt-sans/')
+
+    const sample = page.locator('section[aria-label="Specimen"] p').first()
+    const family = () =>
+      sample.evaluate((element) => getComputedStyle(element).fontFamily)
+
+    await expect(
+      page.getByRole('button', { name: 'Standard', exact: true }),
+    ).toHaveAttribute('aria-pressed', 'true')
+    await expect(page.getByRole('group', { name: 'Style' })).toBeVisible()
+
+    await page.getByRole('button', { name: 'Caption', exact: true }).click()
+    expect(await family()).toContain('pt_sans_captionregular')
+    await expect(page.getByRole('group', { name: 'Style' })).toHaveCount(0)
+    await expect(
+      page.getByRole('button', { name: '700', exact: true }),
+    ).toBeVisible()
+
+    await page.getByRole('button', { name: '700', exact: true }).click()
+    expect(await family()).toContain('pt_sans_captionbold')
+    await expect(page.getByRole('group', { name: 'Style' })).toHaveCount(0)
+
+    await page.getByRole('button', { name: 'Standard', exact: true }).click()
+    expect(await family()).toContain('pt_sansbold')
+    await expect(page.getByRole('group', { name: 'Style' })).toBeVisible()
+  })
+
   test('every variable-axis family exposes live axis controls', async ({
     page,
   }) => {
