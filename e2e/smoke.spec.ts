@@ -276,22 +276,20 @@ test.describe('catalogue smoke tests', () => {
     expect(await family()).toContain('Basalte-Fond')
     const styles = page.locator('section[aria-labelledby="styles"] li')
     await expect(styles).toHaveCount(2)
-    await expect(styles.filter({ hasText: 'Basalte-Fond' })).toHaveCount(1)
-    await expect(styles.filter({ hasText: 'Basalte-Volume' })).toHaveCount(1)
+    await expect(styles.filter({ hasText: 'Fond' })).toHaveCount(1)
+    await expect(styles.filter({ hasText: 'Volume' })).toHaveCount(1)
     await expect(page.getByRole('group', { name: 'Face' })).toBeVisible()
     await expect(
-      page.getByRole('button', { name: 'Basalte-Fond', exact: true }),
+      page.getByRole('button', { name: 'Fond', exact: true }),
     ).toHaveAttribute('aria-pressed', 'true')
     await expect(
-      page.getByRole('button', { name: 'Basalte-Volume', exact: true }),
+      page.getByRole('button', { name: 'Volume', exact: true }),
     ).toHaveAttribute('aria-pressed', 'false')
 
-    await page
-      .getByRole('button', { name: 'Basalte-Volume', exact: true })
-      .click()
+    await page.getByRole('button', { name: 'Volume', exact: true }).click()
     expect(await family()).toContain('Basalte-Volume')
     await expect(
-      page.getByRole('button', { name: 'Basalte-Volume', exact: true }),
+      page.getByRole('button', { name: 'Volume', exact: true }),
     ).toHaveAttribute('aria-pressed', 'true')
   })
 

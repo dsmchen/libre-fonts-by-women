@@ -13,6 +13,7 @@ import { SectionHeading } from '@/components/SectionHeading'
 import { linkLabel, truncate } from '@/lib/font-links'
 import { OG_IMAGE } from '@/lib/og'
 import { getDesignerSiblings, getFamilySiblings } from '@/lib/related-fonts'
+import { faceLabel } from '@/lib/specimen'
 
 const fonts = fontData as unknown as FontRecord[]
 const fontsByName = [...fonts].sort((a, b) => a.name.localeCompare(b.name))
@@ -161,28 +162,30 @@ export default async function FontPage({ params }: FontPageProps) {
                   other.style === face.style &&
                   (other.variant ?? 'normal') === (face.variant ?? 'normal'),
               )
+              const weightLabel = face.weightRange
+                ? `${face.weightRange[0]}–${face.weightRange[1]}`
+                : face.variable
+                  ? 'Variable'
+                  : String(face.weight)
+              const showFaceName =
+                showFaceLabel && faceLabel(face) !== weightLabel
               return (
                 <li
                   className="grid gap-x-6 gap-y-1 py-4 sm:grid-cols-[8rem_minmax(0,1fr)] sm:items-baseline"
                   key={face.file}
                 >
                   <span className="text-[0.65rem] uppercase tracking-[0.14em] tabular-nums text-muted">
-                    {face.weightRange
-                      ? `${face.weightRange[0]}–${face.weightRange[1]}`
-                      : face.variable
-                        ? 'Variable'
-                        : face.weight}{' '}
-                    {face.style === 'italic' ? 'Italic' : 'Roman'}
+                    {weightLabel} {face.style === 'italic' ? 'Italic' : 'Roman'}
                     {face.variant === 'small-caps' ? (
                       <>
                         <span className="sm:hidden"> · </span>
                         <span className="sm:block">Small caps</span>
                       </>
                     ) : null}
-                    {showFaceLabel ? (
+                    {showFaceName ? (
                       <>
                         <span className="sm:hidden"> · </span>
-                        <span className="sm:block">{face.family}</span>
+                        <span className="sm:block">{faceLabel(face)}</span>
                       </>
                     ) : null}
                   </span>

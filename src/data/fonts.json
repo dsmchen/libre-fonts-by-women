@@ -1442,25 +1442,29 @@
         "family": "FT88Gothique",
         "file": "degheest/FT88-Gothique.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Gothique"
       },
       {
         "family": "FT88School",
         "file": "degheest/FT88-School.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "School"
       },
       {
         "family": "FT88-Regular",
         "file": "degheest/FT88-Regular.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Regular"
       },
       {
         "family": "FT88-Serif",
         "file": "degheest/FT88-Serif.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Serif"
       }
     ],
     "variableAxes": [],
@@ -1509,13 +1513,15 @@
         "family": "Basalte-Fond",
         "file": "degheest/Basalte-Fond.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Fond"
       },
       {
         "family": "Basalte-Volume",
         "file": "degheest/Basalte-Volume.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Volume"
       }
     ],
     "variableAxes": [],
@@ -1549,13 +1555,15 @@
         "family": "deliusregular",
         "file": "delius-regular-webfont.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Regular"
       },
       {
         "family": "delius_unicaseregular",
         "file": "deliusunicase-regular-webfont.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Unicase"
       },
       {
         "family": "delius_unicasebold",
@@ -2398,32 +2406,37 @@
         "family": "league_gothiccondensed_italic",
         "file": "leaguegothic-condenseditalic-webfont.woff2",
         "weight": 400,
-        "style": "italic"
+        "style": "italic",
+        "label": "Condensed"
       },
       {
         "family": "league_gothicitalic",
         "file": "leaguegothic-italic-webfont.woff2",
         "weight": 400,
-        "style": "italic"
+        "style": "italic",
+        "label": "Standard"
       },
       {
         "family": "league-gothic-variable",
         "file": "league-gothic-variable.woff2",
         "weight": 400,
         "style": "normal",
-        "variable": true
+        "variable": true,
+        "label": "Variable"
       },
       {
         "family": "league_gothicCnRg",
         "file": "leaguegothic-condensedregular-webfont.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Condensed"
       },
       {
         "family": "league_gothicregular",
         "file": "leaguegothic-regular-webfont.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Standard"
       }
     ],
     "variableAxes": [
@@ -2609,49 +2622,57 @@
         "weight": 400,
         "weightRange": [100, 900],
         "style": "normal",
-        "variable": true
+        "variable": true,
+        "label": "Variable"
       },
       {
         "family": "lexend-deca",
         "file": "lexenddeca-regular-webfont.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Deca"
       },
       {
         "family": "lexend-exa",
         "file": "lexendexa-regular-webfont.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Exa"
       },
       {
         "family": "lexend-giga",
         "file": "lexendgiga-regular-webfont.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Giga"
       },
       {
         "family": "lexend-mega",
         "file": "lexendmega-regular-webfont.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Mega"
       },
       {
         "family": "lexend-peta",
         "file": "lexendpeta-regular-webfont.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Peta"
       },
       {
         "family": "lexend-tera",
         "file": "lexendtera-regular-webfont.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Tera"
       },
       {
         "family": "lexend-zetta",
         "file": "lexendzetta-regular-webfont.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Zetta"
       }
     ],
     "variableAxes": [
@@ -2784,13 +2805,15 @@
         "family": "monhugo-in",
         "file": "MonHugo-in.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "In"
       },
       {
         "family": "monhugo-out",
         "file": "MonHugo-out.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Out"
       }
     ],
     "variableAxes": [],
@@ -3296,49 +3319,57 @@
         "family": "palanquinregular",
         "file": "palanquin-regular-webfont.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Standard"
       },
       {
         "family": "palanquin_darkregular",
         "file": "palanquindark-regular-webfont.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Dark"
       },
       {
         "family": "palanquinmedium",
         "file": "palanquin-medium-webfont.woff2",
         "weight": 500,
-        "style": "normal"
+        "style": "normal",
+        "label": "Standard"
       },
       {
         "family": "palanquin_darkmedium",
         "file": "palanquindark-medium-webfont.woff2",
         "weight": 500,
-        "style": "normal"
+        "style": "normal",
+        "label": "Dark"
       },
       {
         "family": "palanquinsemibold",
         "file": "palanquin-semibold-webfont.woff2",
         "weight": 600,
-        "style": "normal"
+        "style": "normal",
+        "label": "Standard"
       },
       {
         "family": "palanquin_darksemibold",
         "file": "palanquindark-semibold-webfont.woff2",
         "weight": 600,
-        "style": "normal"
+        "style": "normal",
+        "label": "Dark"
       },
       {
         "family": "palanquinbold",
         "file": "palanquin-bold-webfont.woff2",
         "weight": 700,
-        "style": "normal"
+        "style": "normal",
+        "label": "Standard"
       },
       {
         "family": "palanquin_darkbold",
         "file": "palanquindark-bold-webfont.woff2",
         "weight": 700,
-        "style": "normal"
+        "style": "normal",
+        "label": "Dark"
       }
     ],
     "variableAxes": [],
@@ -3518,13 +3549,15 @@
         "family": "pt_sansregular",
         "file": "pt_sans-web-regular-webfont.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Standard"
       },
       {
         "family": "pt_sans_captionregular",
         "file": "pt_sans-caption-web-regular-webfont.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Caption"
       },
       {
         "family": "pt_sansbold_italic",
@@ -3536,13 +3569,15 @@
         "family": "pt_sansbold",
         "file": "pt_sans-web-bold-webfont.woff2",
         "weight": 700,
-        "style": "normal"
+        "style": "normal",
+        "label": "Standard"
       },
       {
         "family": "pt_sans_captionbold",
         "file": "pt_sans-caption-web-bold-webfont.woff2",
         "weight": 700,
-        "style": "normal"
+        "style": "normal",
+        "label": "Caption"
       }
     ],
     "variableAxes": [],
@@ -3999,73 +4034,85 @@
         "family": "truenobold_italic",
         "file": "truenobdit-webfont.woff2",
         "weight": 700,
-        "style": "italic"
+        "style": "italic",
+        "label": "Standard"
       },
       {
         "family": "truenobold_outline_italic",
         "file": "truenobdolit-webfont.woff2",
         "weight": 700,
-        "style": "italic"
+        "style": "italic",
+        "label": "Outline"
       },
       {
         "family": "truenobold",
         "file": "truenobd-webfont.woff2",
         "weight": 700,
-        "style": "normal"
+        "style": "normal",
+        "label": "Standard"
       },
       {
         "family": "truenobold_outline",
         "file": "truenobdol-webfont.woff2",
         "weight": 700,
-        "style": "normal"
+        "style": "normal",
+        "label": "Outline"
       },
       {
         "family": "truenoextrabold_italic",
         "file": "truenoexbdit-webfont.woff2",
         "weight": 800,
-        "style": "italic"
+        "style": "italic",
+        "label": "Standard"
       },
       {
         "family": "truenoXBdoutlineIt",
         "file": "truenoexbdolit-webfont.woff2",
         "weight": 800,
-        "style": "italic"
+        "style": "italic",
+        "label": "Outline"
       },
       {
         "family": "truenoextrabold",
         "file": "truenoexbd-webfont.woff2",
         "weight": 800,
-        "style": "normal"
+        "style": "normal",
+        "label": "Standard"
       },
       {
         "family": "truenoextrabold_outline",
         "file": "truenoexbdol-webfont.woff2",
         "weight": 800,
-        "style": "normal"
+        "style": "normal",
+        "label": "Outline"
       },
       {
         "family": "truenoblack_italic",
         "file": "truenoblkit-webfont.woff2",
         "weight": 900,
-        "style": "italic"
+        "style": "italic",
+        "label": "Standard"
       },
       {
         "family": "truenoblack_outline_italic",
         "file": "truenoblkolit-webfont.woff2",
         "weight": 900,
-        "style": "italic"
+        "style": "italic",
+        "label": "Outline"
       },
       {
         "family": "truenoblack",
         "file": "truenoblk-webfont.woff2",
         "weight": 900,
-        "style": "normal"
+        "style": "normal",
+        "label": "Standard"
       },
       {
         "family": "truenoblack_outline",
         "file": "truenoblkol-webfont.woff2",
         "weight": 900,
-        "style": "normal"
+        "style": "normal",
+        "label": "Outline"
       }
     ],
     "variableAxes": [],
@@ -4133,13 +4180,15 @@
         "family": "typefesse_pleineregular",
         "file": "Typefesse_Pleine.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Pleine"
       },
       {
         "family": "typefesse_claire-obscure",
         "file": "Typefesse_Claire-Obscure.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Claire-Obscure"
       }
     ],
     "variableAxes": [],
@@ -4241,25 +4290,29 @@
         "family": "yaldevi_colomboextralight",
         "file": "yaldevicolombo-extralight-webfont.woff2",
         "weight": 200,
-        "style": "normal"
+        "style": "normal",
+        "label": "Colombo"
       },
       {
         "family": "yaldevi_jaffnaextralight",
         "file": "yaldevijaffna-extralight-webfont.woff2",
         "weight": 200,
-        "style": "normal"
+        "style": "normal",
+        "label": "Jaffna"
       },
       {
         "family": "yaldevi_colombolight",
         "file": "yaldevicolombo-light-webfont.woff2",
         "weight": 300,
-        "style": "normal"
+        "style": "normal",
+        "label": "Colombo"
       },
       {
         "family": "yaldevi_jaffnalight",
         "file": "yaldevijaffna-light-webfont.woff2",
         "weight": 300,
-        "style": "normal"
+        "style": "normal",
+        "label": "Jaffna"
       },
       {
         "family": "yaldevi-variable",
@@ -4267,55 +4320,64 @@
         "weight": 400,
         "weightRange": [200, 700],
         "style": "normal",
-        "variable": true
+        "variable": true,
+        "label": "Variable"
       },
       {
         "family": "yaldevi_colomboregular",
         "file": "yaldevicolombo-regular-webfont.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Colombo"
       },
       {
         "family": "yaldevi_jaffnaregular",
         "file": "yaldevijaffna-regular-webfont.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Jaffna"
       },
       {
         "family": "yaldevi_colombomedium",
         "file": "yaldevicolombo-medium-webfont.woff2",
         "weight": 500,
-        "style": "normal"
+        "style": "normal",
+        "label": "Colombo"
       },
       {
         "family": "yaldevi_jaffnamedium",
         "file": "yaldevijaffna-medium-webfont.woff2",
         "weight": 500,
-        "style": "normal"
+        "style": "normal",
+        "label": "Jaffna"
       },
       {
         "family": "yaldevi_colombosemibold",
         "file": "yaldevicolombo-semibold-webfont.woff2",
         "weight": 600,
-        "style": "normal"
+        "style": "normal",
+        "label": "Colombo"
       },
       {
         "family": "yaldevi_jaffnasemibold",
         "file": "yaldevijaffna-semibold-webfont.woff2",
         "weight": 600,
-        "style": "normal"
+        "style": "normal",
+        "label": "Jaffna"
       },
       {
         "family": "yaldevi_colombobold1",
         "file": "yaldevicolombo-bold-webfont.woff2",
         "weight": 700,
-        "style": "normal"
+        "style": "normal",
+        "label": "Colombo"
       },
       {
         "family": "yaldevi_jaffnabold",
         "file": "yaldevijaffna-bold-webfont.woff2",
         "weight": 700,
-        "style": "normal"
+        "style": "normal",
+        "label": "Jaffna"
       }
     ],
     "variableAxes": [

@@ -31,6 +31,8 @@ export type FontLink = {
 export type FontFace = {
   /** CSS font-family declared by the original stylesheet. */
   family: string
+  /** Human-readable face label, e.g. "Fond"; falls back to `family`. */
+  label?: string
   /** Path relative to /fonts, including any subdirectory. */
   file: string
   weight: number

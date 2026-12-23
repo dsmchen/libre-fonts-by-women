@@ -86,6 +86,10 @@
       "name": "Degheest Basalte",
       "project": "Degheest",
       "facePrefixes": ["basalte"],
+      "faceLabels": {
+        "Basalte-Fond": "Fond",
+        "Basalte-Volume": "Volume"
+      },
       "specimenFamily": "Basalte-Fond",
       "license": {
         "id": "OFL-1.1",
@@ -108,6 +112,12 @@
       "name": "Degheest FT88",
       "project": "Degheest",
       "facePrefixes": ["ft88"],
+      "faceLabels": {
+        "FT88Gothique": "Gothique",
+        "FT88School": "School",
+        "FT88-Regular": "Regular",
+        "FT88-Serif": "Serif"
+      },
       "specimenFamily": "FT88-Regular",
       "license": {
         "id": "OFL-1.1",
@@ -196,6 +206,16 @@
     "lexend-deca": {
       "name": "Lexend",
       "facePrefixes": ["lexend"],
+      "faceLabels": {
+        "lexend-deca-variable": "Variable",
+        "lexend-deca": "Deca",
+        "lexend-exa": "Exa",
+        "lexend-giga": "Giga",
+        "lexend-mega": "Mega",
+        "lexend-peta": "Peta",
+        "lexend-tera": "Tera",
+        "lexend-zetta": "Zetta"
+      },
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
@@ -245,6 +265,10 @@
     "monhugo-in": {
       "name": "Mon Hugo In & Out",
       "facePrefixes": ["monhugo"],
+      "faceLabels": {
+        "monhugo-in": "In",
+        "monhugo-out": "Out"
+      },
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
@@ -269,6 +293,16 @@
     },
     "palanquin": {
       "name": "Palanquin & Palanquin Dark",
+      "faceLabels": {
+        "palanquinregular": "Standard",
+        "palanquinmedium": "Standard",
+        "palanquinsemibold": "Standard",
+        "palanquinbold": "Standard",
+        "palanquin_darkregular": "Dark",
+        "palanquin_darkmedium": "Dark",
+        "palanquin_darksemibold": "Dark",
+        "palanquin_darkbold": "Dark"
+      },
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
@@ -277,6 +311,10 @@
     },
     "typefesse": {
       "facePrefixes": ["typefesse"],
+      "faceLabels": {
+        "typefesse_pleineregular": "Pleine",
+        "typefesse_claire-obscure": "Claire-Obscure"
+      },
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
@@ -285,6 +323,21 @@
     },
     "yaldevi": {
       "facePrefixes": ["yaldevi"],
+      "faceLabels": {
+        "yaldevi-variable": "Variable",
+        "yaldevi_colomboextralight": "Colombo",
+        "yaldevi_colombolight": "Colombo",
+        "yaldevi_colomboregular": "Colombo",
+        "yaldevi_colombomedium": "Colombo",
+        "yaldevi_colombosemibold": "Colombo",
+        "yaldevi_colombobold1": "Colombo",
+        "yaldevi_jaffnaextralight": "Jaffna",
+        "yaldevi_jaffnalight": "Jaffna",
+        "yaldevi_jaffnaregular": "Jaffna",
+        "yaldevi_jaffnamedium": "Jaffna",
+        "yaldevi_jaffnasemibold": "Jaffna",
+        "yaldevi_jaffnabold": "Jaffna"
+      },
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
@@ -487,6 +540,10 @@
       }
     },
     "delius": {
+      "faceLabels": {
+        "deliusregular": "Regular",
+        "delius_unicaseregular": "Unicase"
+      },
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
@@ -689,6 +746,12 @@
       }
     },
     "pt-sans": {
+      "faceLabels": {
+        "pt_sansregular": "Standard",
+        "pt_sansbold": "Standard",
+        "pt_sans_captionregular": "Caption",
+        "pt_sans_captionbold": "Caption"
+      },
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
@@ -873,6 +936,13 @@
       }
     },
     "league-gothic": {
+      "faceLabels": {
+        "league-gothic-variable": "Variable",
+        "league_gothiccondensed_italic": "Condensed",
+        "league_gothicCnRg": "Condensed",
+        "league_gothicitalic": "Standard",
+        "league_gothicregular": "Standard"
+      },
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
@@ -932,6 +1002,20 @@
       }
     },
     "trueno": {
+      "faceLabels": {
+        "truenobold": "Standard",
+        "truenoextrabold": "Standard",
+        "truenoblack": "Standard",
+        "truenobold_italic": "Standard",
+        "truenoextrabold_italic": "Standard",
+        "truenoblack_italic": "Standard",
+        "truenobold_outline": "Outline",
+        "truenoextrabold_outline": "Outline",
+        "truenoblack_outline": "Outline",
+        "truenobold_outline_italic": "Outline",
+        "truenoXBdoutlineIt": "Outline",
+        "truenoblack_outline_italic": "Outline"
+      },
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",

@@ -6,6 +6,10 @@ export function faceKey(face: FontFace) {
   return `${face.family}|${face.weight}|${face.style}|${face.variant ?? 'normal'}`
 }
 
+export function faceLabel(face: FontFace) {
+  return face.label ?? face.family
+}
+
 export function faceVariant(face: FontFace | undefined): FontFaceVariant {
   return face?.variant ?? 'normal'
 }
@@ -73,18 +77,27 @@ export function specimenVariants(faces: readonly FontFace[]) {
   return [...new Set(faces.map((face) => faceVariant(face)))]
 }
 
-export function specimenFaceFamilies(
+export type SpecimenFaceOption = {
+  family: string
+  label: string
+}
+
+export function specimenFaceOptions(
   faces: readonly FontFace[],
   selectedFace: FontFace | undefined,
 ) {
   if (!selectedFace) return []
-  return [
-    ...new Set(
-      faces
-        .filter((face) => facesShareSelection(face, selectedFace))
-        .map((face) => face.family),
-    ),
-  ]
+  const options = new Map<string, SpecimenFaceOption>()
+  for (const face of faces) {
+    if (!facesShareSelection(face, selectedFace) || options.has(face.family)) {
+      continue
+    }
+    options.set(face.family, {
+      family: face.family,
+      label: faceLabel(face),
+    })
+  }
+  return [...options.values()]
 }
 
 export function nextWeightFace(

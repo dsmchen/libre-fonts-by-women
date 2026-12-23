@@ -153,6 +153,12 @@ for (const font of data) {
   for (const face of font.faces ?? []) {
     faceCount += 1
     if (!face.family?.trim()) fail(`${label}: face without family`)
+    if (
+      face.label !== undefined &&
+      (typeof face.label !== 'string' || !face.label.trim())
+    ) {
+      fail(`${label}: invalid label for ${face.file}`)
+    }
     if (!face.file || face.file.includes('..') || face.file.startsWith('/')) {
       fail(`${label}: unsafe face path ${face.file}`)
       continue

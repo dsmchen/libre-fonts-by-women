@@ -1,4 +1,5 @@
 import { useId } from 'react'
+import type { SpecimenFaceOption } from '@/lib/specimen'
 import type { FontAxis, FontFace, FontFaceVariant } from '@/types/font'
 
 const CONTROL_BUTTON =
@@ -19,7 +20,7 @@ const AXIS_LABELS: Record<string, string> = {
 type SpecimenControlsProps = {
   axes: readonly FontAxis[]
   axisValues: Readonly<Record<string, number>>
-  faceOptions: readonly string[]
+  faceOptions: readonly SpecimenFaceOption[]
   selectedFace?: FontFace
   styleOptions: readonly FontFace['style'][]
   variantOptions: readonly FontFaceVariant[]
@@ -143,9 +144,9 @@ export function SpecimenControls({
             <OptionFieldset
               label="Face"
               onSelect={onSelectFace}
-              options={faceOptions.map((faceFamily) => ({
-                label: faceFamily,
-                value: faceFamily,
+              options={faceOptions.map((face) => ({
+                label: face.label,
+                value: face.family,
               }))}
               selected={selectedFace?.family}
             />

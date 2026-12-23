@@ -350,6 +350,20 @@ function main() {
 
     // Record the CSS family even when its file lives outside fonts.css.
     for (const record of records) {
+      const faceLabels = overridesById[record.id]?.faceLabels
+      if (faceLabels) {
+        for (const family of Object.keys(faceLabels)) {
+          if (!record.faces.some((face) => face.family === family)) {
+            throw new Error(
+              `${record.id}: faceLabels references unknown family: ${family}`,
+            )
+          }
+        }
+        for (const face of record.faces) {
+          const label = faceLabels[face.family]
+          if (label) face.label = label
+        }
+      }
       record.faces.sort(
         (a, b) => a.weight - b.weight || a.style.localeCompare(b.style),
       )

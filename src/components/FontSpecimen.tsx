@@ -11,7 +11,7 @@ import {
   nextStyleFace,
   nextVariantFace,
   nextWeightFace,
-  specimenFaceFamilies,
+  specimenFaceOptions,
   specimenFaces,
   specimenStyles,
   specimenVariants,
@@ -68,7 +68,7 @@ export function FontSpecimen({
   const weightOptions = specimenWeights(previewFaces)
   const styleOptions = specimenStyles(previewFaces)
   const variantOptions = specimenVariants(previewFaces)
-  const faceOptions = specimenFaceFamilies(previewFaces, selectedFace)
+  const faceOptions = specimenFaceOptions(previewFaces, selectedFace)
 
   function selectWeight(weight: number) {
     const next = nextWeightFace(previewFaces, selectedFace, weight, family)

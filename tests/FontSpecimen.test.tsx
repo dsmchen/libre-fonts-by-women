@@ -175,12 +175,14 @@ test('offers a face control for families sharing weight and style metadata', () 
   const faces: FontFace[] = [
     {
       family: 'Basalte-Fond',
+      label: 'Fond',
       file: 'degheest/Basalte-Fond.woff2',
       weight: 400,
       style: 'normal',
     },
     {
       family: 'Basalte-Volume',
+      label: 'Volume',
       file: 'degheest/Basalte-Volume.woff2',
       weight: 400,
       style: 'normal',
@@ -196,22 +198,16 @@ test('offers a face control for families sharing weight and style metadata', () 
   expect(screen.queryByRole('group', { name: 'Weight' })).toBeNull()
   expect(screen.queryByRole('group', { name: 'Style' })).toBeNull()
   expect(
-    screen
-      .getByRole('button', { name: 'Basalte-Fond' })
-      .getAttribute('aria-pressed'),
+    screen.getByRole('button', { name: 'Fond' }).getAttribute('aria-pressed'),
   ).toBe('true')
   expect(
-    screen
-      .getByRole('button', { name: 'Basalte-Volume' })
-      .getAttribute('aria-pressed'),
+    screen.getByRole('button', { name: 'Volume' }).getAttribute('aria-pressed'),
   ).toBe('false')
 
-  fireEvent.click(screen.getByRole('button', { name: 'Basalte-Volume' }))
+  fireEvent.click(screen.getByRole('button', { name: 'Volume' }))
   expect(sample.style.fontFamily).toContain('Basalte-Volume')
   expect(
-    screen
-      .getByRole('button', { name: 'Basalte-Volume' })
-      .getAttribute('aria-pressed'),
+    screen.getByRole('button', { name: 'Volume' }).getAttribute('aria-pressed'),
   ).toBe('true')
 })
 
