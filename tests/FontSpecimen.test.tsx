@@ -399,6 +399,62 @@ test('drives variable font axes and defaults to the roman face', () => {
   expect(sample.style.fontWeight).toBe('700')
 })
 
+test('offers static italic styles alongside a variable roman face', () => {
+  const faces: FontFace[] = [
+    {
+      family: 'league_gothicitalic',
+      label: 'Standard',
+      file: 'leaguegothic-italic-webfont.woff2',
+      weight: 400,
+      style: 'italic',
+    },
+    {
+      family: 'league_gothiccondensed_italic',
+      label: 'Condensed',
+      file: 'leaguegothic-condenseditalic-webfont.woff2',
+      weight: 400,
+      style: 'italic',
+    },
+    {
+      family: 'league-gothic-variable',
+      label: 'Variable',
+      file: 'league-gothic-variable.woff2',
+      weight: 400,
+      style: 'normal',
+      variable: true,
+    },
+  ]
+  const axes = [{ tag: 'wdth', min: 75, max: 100, default: 100 }]
+  const { container } = render(
+    <FontSpecimen axes={axes} faces={faces} family="league-gothic-variable" />,
+  )
+  const sample = container.querySelector('p') as HTMLParagraphElement
+
+  expect(sample.style.fontFamily).toContain('league-gothic-variable')
+  expect(screen.getByRole('slider', { name: /Width/ })).toBeTruthy()
+  expect(screen.getByRole('group', { name: 'Style' })).toBeTruthy()
+
+  fireEvent.click(screen.getByRole('button', { name: 'Italic' }))
+  expect(sample.style.fontFamily).toContain('league_gothicitalic')
+  expect(sample.style.fontStyle).toBe('italic')
+  expect(screen.queryByRole('slider', { name: /Width/ })).toBeNull()
+  expect(screen.getByRole('group', { name: 'Face' })).toBeTruthy()
+  expect(
+    screen
+      .getByRole('button', { name: 'Standard' })
+      .getAttribute('aria-pressed'),
+  ).toBe('true')
+
+  fireEvent.click(screen.getByRole('button', { name: 'Condensed' }))
+  expect(sample.style.fontFamily).toContain('league_gothiccondensed_italic')
+
+  fireEvent.click(screen.getByRole('button', { name: 'Roman' }))
+  expect(sample.style.fontFamily).toContain('league-gothic-variable')
+  expect(sample.style.fontStyle).toBe('normal')
+  expect(screen.getByRole('slider', { name: /Width/ })).toBeTruthy()
+  expect(screen.queryByRole('group', { name: 'Face' })).toBeNull()
+})
+
 test('shows only axis sliders for a single variable face', () => {
   render(
     <FontSpecimen

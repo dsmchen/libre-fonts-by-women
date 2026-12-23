@@ -2403,18 +2403,18 @@
     ],
     "faces": [
       {
-        "family": "league_gothiccondensed_italic",
-        "file": "leaguegothic-condenseditalic-webfont.woff2",
-        "weight": 400,
-        "style": "italic",
-        "label": "Condensed"
-      },
-      {
         "family": "league_gothicitalic",
         "file": "leaguegothic-italic-webfont.woff2",
         "weight": 400,
         "style": "italic",
         "label": "Standard"
+      },
+      {
+        "family": "league_gothiccondensed_italic",
+        "file": "leaguegothic-condenseditalic-webfont.woff2",
+        "weight": 400,
+        "style": "italic",
+        "label": "Condensed"
       },
       {
         "family": "league-gothic-variable",
@@ -2423,20 +2423,6 @@
         "style": "normal",
         "variable": true,
         "label": "Variable"
-      },
-      {
-        "family": "league_gothicCnRg",
-        "file": "leaguegothic-condensedregular-webfont.woff2",
-        "weight": 400,
-        "style": "normal",
-        "label": "Condensed"
-      },
-      {
-        "family": "league_gothicregular",
-        "file": "leaguegothic-regular-webfont.woff2",
-        "weight": 400,
-        "style": "normal",
-        "label": "Standard"
       }
     ],
     "variableAxes": [

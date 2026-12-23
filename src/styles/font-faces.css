@@ -848,26 +848,10 @@
 }
 
 @font-face {
-  font-family: 'league_gothicCnRg';
-  src: url('/fonts/leaguegothic-condensedregular-webfont.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
   font-family: 'league_gothicitalic';
   src: url('/fonts/leaguegothic-italic-webfont.woff2') format('woff2');
   font-weight: 400;
   font-style: italic;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'league_gothicregular';
-  src: url('/fonts/leaguegothic-regular-webfont.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
   font-display: swap;
 }
 

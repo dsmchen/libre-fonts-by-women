@@ -109,8 +109,7 @@ All 93 records are licensed under the SIL Open Font License 1.1.
   League Gothic varies only `wdth`. Redundant archived static faces are dropped
   for families fully covered by the variable faces via `skipArchivedFaces`.
   Static faces remain where the variable files do not cover the catalogue
-  variant: Lexend widths, Yaldevi Colombo/Jaffna, League Gothic italic/condensed
-  and the legacy Fraunces cut.
+  variant: Lexend widths, Yaldevi Colombo/Jaffna and League Gothic italics.
 
 ## Licensing
 

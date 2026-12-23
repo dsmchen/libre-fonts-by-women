@@ -938,10 +938,8 @@
     "league-gothic": {
       "faceLabels": {
         "league-gothic-variable": "Variable",
-        "league_gothiccondensed_italic": "Condensed",
-        "league_gothicCnRg": "Condensed",
         "league_gothicitalic": "Standard",
-        "league_gothicregular": "Standard"
+        "league_gothiccondensed_italic": "Condensed"
       },
       "license": {
         "id": "OFL-1.1",
@@ -957,8 +955,21 @@
           "weight": 400,
           "style": "normal",
           "variable": true
+        },
+        {
+          "family": "league_gothicitalic",
+          "file": "leaguegothic-italic-webfont.woff2",
+          "weight": 400,
+          "style": "italic"
+        },
+        {
+          "family": "league_gothiccondensed_italic",
+          "file": "leaguegothic-condenseditalic-webfont.woff2",
+          "weight": 400,
+          "style": "italic"
         }
-      ]
+      ],
+      "skipArchivedFaces": true
     },
     "league-spartan": {
       "specimenFamily": "league-spartan-variable",

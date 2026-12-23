@@ -49,7 +49,14 @@ function chooseFace(
 
 export function specimenFaces(faces: readonly FontFace[]) {
   const variableFaces = faces.filter((face) => face.variable)
-  return variableFaces.length > 0 ? variableFaces : faces
+  if (variableFaces.length === 0) return faces
+  const styles = new Set(variableFaces.map((face) => face.style))
+  const missingStyleFaces = faces.filter(
+    (face) => !face.variable && !styles.has(face.style),
+  )
+  return missingStyleFaces.length > 0
+    ? [...variableFaces, ...missingStyleFaces]
+    : variableFaces
 }
 
 export function chooseInitialFace(

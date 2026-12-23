@@ -212,6 +212,36 @@ test.describe('catalogue smoke tests', () => {
     })
   })
 
+  test('League Gothic exposes italic faces alongside its variable roman', async ({
+    page,
+  }) => {
+    await openPage(page, '/fonts/league-gothic/')
+
+    const sample = page.locator('section[aria-label="Specimen"] p').first()
+    const family = () =>
+      sample.evaluate((element) => getComputedStyle(element).fontFamily)
+
+    const styles = page.locator('section[aria-labelledby="styles"] li')
+    await expect(styles).toHaveCount(3)
+    await expect(styles.filter({ hasText: 'Variable' })).toHaveCount(1)
+    await expect(styles.filter({ hasText: 'Italic' })).toHaveCount(2)
+    await expect(page.getByRole('group', { name: 'Style' })).toBeVisible()
+
+    await page.getByRole('button', { name: 'Italic', exact: true }).click()
+    expect(await family()).toContain('league_gothicitalic')
+    await expect(page.getByRole('slider')).toHaveCount(0)
+    await expect(
+      page.getByRole('button', { name: 'Standard', exact: true }),
+    ).toHaveAttribute('aria-pressed', 'true')
+
+    await page.getByRole('button', { name: 'Condensed', exact: true }).click()
+    expect(await family()).toContain('league_gothiccondensed_italic')
+
+    await page.getByRole('button', { name: 'Roman', exact: true }).click()
+    expect(await family()).toContain('league-gothic-variable')
+    await expect(page.getByRole('slider')).toHaveCount(1)
+  })
+
   test('Andada small caps faces are labelled and selectable', async ({
     page,
   }) => {
