@@ -488,7 +488,7 @@ test.describe('catalogue smoke tests', () => {
     await expect(page.getByRole('group', { name: 'Style' })).toBeVisible()
   })
 
-  test('Yaldevi keeps the Colombo variable face and Jaffna statics', async ({
+  test('Yaldevi labels the Colombo variable face and Jaffna statics', async ({
     page,
   }) => {
     await openPage(page, '/fonts/yaldevi/')
@@ -500,11 +500,13 @@ test.describe('catalogue smoke tests', () => {
     const styles = page.locator('section[aria-labelledby="styles"] li')
 
     await expect(styles).toHaveCount(7)
-    await expect(styles.filter({ hasText: 'Colombo' })).toHaveCount(0)
-    await expect(styles.filter({ hasText: 'Jaffna' })).toHaveCount(1)
+    await expect(styles.filter({ hasText: 'Colombo' })).toHaveCount(1)
+    await expect(styles.filter({ hasText: 'Jaffna' })).toHaveCount(6)
     await expect(styles.filter({ hasText: '200–700' })).toHaveCount(1)
+    await expect(styles.first()).toContainText('200')
+    await expect(styles.first()).toContainText('Jaffna')
     await expect(
-      page.getByRole('button', { name: 'Variable', exact: true }),
+      page.getByRole('button', { name: 'Colombo', exact: true }),
     ).toHaveAttribute('aria-pressed', 'true')
     await expect(page.getByRole('slider')).toHaveCount(1)
 

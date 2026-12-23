@@ -13,7 +13,6 @@ import { SectionHeading } from '@/components/SectionHeading'
 import { linkLabel, truncate } from '@/lib/font-links'
 import { OG_IMAGE } from '@/lib/og'
 import { getDesignerSiblings, getFamilySiblings } from '@/lib/related-fonts'
-import { faceLabel } from '@/lib/specimen'
 
 const fonts = fontData as unknown as FontRecord[]
 const fontsByName = [...fonts].sort((a, b) => a.name.localeCompare(b.name))
@@ -155,20 +154,13 @@ export default async function FontPage({ params }: FontPageProps) {
           <SectionHeading id="styles">Styles</SectionHeading>
           <ul className="mt-4 divide-y divide-rule">
             {font.faces.map((face) => {
-              const showFaceLabel = font.faces.some(
-                (other) =>
-                  other.family !== face.family &&
-                  other.weight === face.weight &&
-                  other.style === face.style &&
-                  (other.variant ?? 'normal') === (face.variant ?? 'normal'),
-              )
               const weightLabel = face.weightRange
                 ? `${face.weightRange[0]}–${face.weightRange[1]}`
                 : face.variable
                   ? 'Variable'
                   : String(face.weight)
               const showFaceName =
-                showFaceLabel && faceLabel(face) !== weightLabel
+                face.label !== undefined && face.label !== weightLabel
               return (
                 <li
                   className="grid gap-x-6 gap-y-1 py-4 sm:grid-cols-[8rem_minmax(0,1fr)] sm:items-baseline"
@@ -185,7 +177,7 @@ export default async function FontPage({ params }: FontPageProps) {
                     {showFaceName ? (
                       <>
                         <span className="sm:hidden"> · </span>
-                        <span className="sm:block">{faceLabel(face)}</span>
+                        <span className="sm:block">{face.label}</span>
                       </>
                     ) : null}
                   </span>
