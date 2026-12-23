@@ -2609,48 +2609,60 @@
         "weightRange": [100, 900],
         "style": "normal",
         "variable": true,
-        "label": "Variable"
+        "label": "Deca"
       },
       {
-        "family": "lexend-exa",
-        "file": "lexendexa-regular-webfont.woff2",
+        "family": "lexend-exa-variable",
+        "file": "lexend-exa-variable.woff2",
         "weight": 400,
+        "weightRange": [100, 900],
         "style": "normal",
+        "variable": true,
         "label": "Exa"
       },
       {
-        "family": "lexend-giga",
-        "file": "lexendgiga-regular-webfont.woff2",
+        "family": "lexend-giga-variable",
+        "file": "lexend-giga-variable.woff2",
         "weight": 400,
+        "weightRange": [100, 900],
         "style": "normal",
+        "variable": true,
         "label": "Giga"
       },
       {
-        "family": "lexend-mega",
-        "file": "lexendmega-regular-webfont.woff2",
+        "family": "lexend-mega-variable",
+        "file": "lexend-mega-variable.woff2",
         "weight": 400,
+        "weightRange": [100, 900],
         "style": "normal",
+        "variable": true,
         "label": "Mega"
       },
       {
-        "family": "lexend-peta",
-        "file": "lexendpeta-regular-webfont.woff2",
+        "family": "lexend-peta-variable",
+        "file": "lexend-peta-variable.woff2",
         "weight": 400,
+        "weightRange": [100, 900],
         "style": "normal",
+        "variable": true,
         "label": "Peta"
       },
       {
-        "family": "lexend-tera",
-        "file": "lexendtera-regular-webfont.woff2",
+        "family": "lexend-tera-variable",
+        "file": "lexend-tera-variable.woff2",
         "weight": 400,
+        "weightRange": [100, 900],
         "style": "normal",
+        "variable": true,
         "label": "Tera"
       },
       {
-        "family": "lexend-zetta",
-        "file": "lexendzetta-regular-webfont.woff2",
+        "family": "lexend-zetta-variable",
+        "file": "lexend-zetta-variable.woff2",
         "weight": 400,
+        "weightRange": [100, 900],
         "style": "normal",
+        "variable": true,
         "label": "Zetta"
       }
     ],

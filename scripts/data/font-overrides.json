@@ -207,13 +207,13 @@
       "name": "Lexend",
       "facePrefixes": ["lexend"],
       "faceLabels": {
-        "lexend-deca-variable": "Variable",
-        "lexend-exa": "Exa",
-        "lexend-giga": "Giga",
-        "lexend-mega": "Mega",
-        "lexend-peta": "Peta",
-        "lexend-tera": "Tera",
-        "lexend-zetta": "Zetta"
+        "lexend-deca-variable": "Deca",
+        "lexend-exa-variable": "Exa",
+        "lexend-giga-variable": "Giga",
+        "lexend-mega-variable": "Mega",
+        "lexend-peta-variable": "Peta",
+        "lexend-tera-variable": "Tera",
+        "lexend-zetta-variable": "Zetta"
       },
       "license": {
         "id": "OFL-1.1",
@@ -232,40 +232,52 @@
           "variable": true
         },
         {
-          "family": "lexend-exa",
-          "file": "lexendexa-regular-webfont.woff2",
+          "family": "lexend-exa-variable",
+          "file": "lexend-exa-variable.woff2",
           "weight": 400,
-          "style": "normal"
+          "weightRange": [100, 900],
+          "style": "normal",
+          "variable": true
         },
         {
-          "family": "lexend-giga",
-          "file": "lexendgiga-regular-webfont.woff2",
+          "family": "lexend-giga-variable",
+          "file": "lexend-giga-variable.woff2",
           "weight": 400,
-          "style": "normal"
+          "weightRange": [100, 900],
+          "style": "normal",
+          "variable": true
         },
         {
-          "family": "lexend-mega",
-          "file": "lexendmega-regular-webfont.woff2",
+          "family": "lexend-mega-variable",
+          "file": "lexend-mega-variable.woff2",
           "weight": 400,
-          "style": "normal"
+          "weightRange": [100, 900],
+          "style": "normal",
+          "variable": true
         },
         {
-          "family": "lexend-peta",
-          "file": "lexendpeta-regular-webfont.woff2",
+          "family": "lexend-peta-variable",
+          "file": "lexend-peta-variable.woff2",
           "weight": 400,
-          "style": "normal"
+          "weightRange": [100, 900],
+          "style": "normal",
+          "variable": true
         },
         {
-          "family": "lexend-tera",
-          "file": "lexendtera-regular-webfont.woff2",
+          "family": "lexend-tera-variable",
+          "file": "lexend-tera-variable.woff2",
           "weight": 400,
-          "style": "normal"
+          "weightRange": [100, 900],
+          "style": "normal",
+          "variable": true
         },
         {
-          "family": "lexend-zetta",
-          "file": "lexendzetta-regular-webfont.woff2",
+          "family": "lexend-zetta-variable",
+          "file": "lexend-zetta-variable.woff2",
           "weight": 400,
-          "style": "normal"
+          "weightRange": [100, 900],
+          "style": "normal",
+          "variable": true
         }
       ]
     },

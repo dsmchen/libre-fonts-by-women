@@ -856,54 +856,6 @@
 }
 
 @font-face {
-  font-family: 'lexend-exa';
-  src: url('/fonts/lexendexa-regular-webfont.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'lexend-giga';
-  src: url('/fonts/lexendgiga-regular-webfont.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'lexend-mega';
-  src: url('/fonts/lexendmega-regular-webfont.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'lexend-peta';
-  src: url('/fonts/lexendpeta-regular-webfont.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'lexend-tera';
-  src: url('/fonts/lexendtera-regular-webfont.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: 'lexend-zetta';
-  src: url('/fonts/lexendzetta-regular-webfont.woff2') format('woff2');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
   font-family: 'lily_script_oneregular';
   src: url('/fonts/lilyscriptone-regular-webfont.woff2') format('woff2');
   font-weight: 400;
@@ -1876,6 +1828,54 @@
 @font-face {
   font-family: 'lexend-deca-variable';
   src: url('/fonts/lexend-deca-variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'lexend-exa-variable';
+  src: url('/fonts/lexend-exa-variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'lexend-giga-variable';
+  src: url('/fonts/lexend-giga-variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'lexend-mega-variable';
+  src: url('/fonts/lexend-mega-variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'lexend-peta-variable';
+  src: url('/fonts/lexend-peta-variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'lexend-tera-variable';
+  src: url('/fonts/lexend-tera-variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'lexend-zetta-variable';
+  src: url('/fonts/lexend-zetta-variable.woff2') format('woff2');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
