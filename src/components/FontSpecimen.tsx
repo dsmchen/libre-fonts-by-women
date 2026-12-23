@@ -101,11 +101,32 @@ export function FontSpecimen({
         )
       : groupFaces,
   )
-  const faceOptions = specimenFaceOptions(previewFaces, selectedFace)
+  const selectedWeight = selectedFace
+    ? selectedFace.variable
+      ? (axisValues.wght ?? selectedFace.weight)
+      : selectedFace.weight
+    : undefined
+  const faceOptions = specimenFaceOptions(
+    previewFaces,
+    selectedFace,
+    selectedWeight,
+  )
 
-  function updateSelectedFace(next: FontFace | undefined) {
+  function updateSelectedFace(
+    next: FontFace | undefined,
+    axisUpdate?: { tag: string; value: number },
+  ) {
     if (!next) return
     const key = faceKey(next)
+    const apply = () => {
+      if (axisUpdate) {
+        setAxisValues((current) => ({
+          ...current,
+          [axisUpdate.tag]: axisUpdate.value,
+        }))
+      }
+      setSelectedKey(key)
+    }
     const viewTransitionDocument = document as Document & {
       startViewTransition?: (update: () => void) => unknown
     }
@@ -114,11 +135,11 @@ export function FontSpecimen({
     ).matches
     if (viewTransitionDocument.startViewTransition && !reduceMotion) {
       viewTransitionDocument.startViewTransition(() => {
-        flushSync(() => setSelectedKey(key))
+        flushSync(apply)
       })
       return
     }
-    setSelectedKey(key)
+    apply()
   }
 
   function selectWeight(weight: number) {
@@ -138,7 +159,28 @@ export function FontSpecimen({
   }
 
   function selectFace(familyName: string) {
-    updateSelectedFace(nextFaceFamily(previewFaces, selectedFace, familyName))
+    const next = nextFaceFamily(
+      previewFaces,
+      selectedFace,
+      familyName,
+      selectedWeight,
+    )
+    if (!next) return
+    const weightAxis = axes.find((axis) => axis.tag === 'wght')
+    const syncVariableWeight =
+      next.variable && weightAxis && selectedFace && !selectedFace.variable
+    updateSelectedFace(
+      next,
+      syncVariableWeight && selectedWeight !== undefined
+        ? {
+            tag: 'wght',
+            value: Math.min(
+              weightAxis.max,
+              Math.max(weightAxis.min, selectedWeight),
+            ),
+          }
+        : undefined,
+    )
   }
 
   function updateAxis(tag: string, value: number) {

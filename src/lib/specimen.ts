@@ -14,16 +14,32 @@ export function faceVariant(face: FontFace | undefined): FontFaceVariant {
   return face?.variant ?? 'normal'
 }
 
-function facesShareSelection(a: FontFace, b: FontFace) {
+function facesShareLabel(a: FontFace, b: FontFace | undefined) {
+  return (a.label ?? null) === (b?.label ?? null)
+}
+
+function faceSupportsWeight(face: FontFace, weight: number) {
+  if (face.weight === weight) return true
   return (
-    a.weight === b.weight &&
-    a.style === b.style &&
-    faceVariant(a) === faceVariant(b)
+    face.weightRange !== undefined &&
+    weight >= face.weightRange[0] &&
+    weight <= face.weightRange[1]
   )
 }
 
-function facesShareLabel(a: FontFace, b: FontFace | undefined) {
-  return (a.label ?? null) === (b?.label ?? null)
+function faceMatchesStyle(face: FontFace, selectedFace: FontFace) {
+  return (
+    face.style === selectedFace.style &&
+    faceVariant(face) === faceVariant(selectedFace)
+  )
+}
+
+function nearestFace(faces: readonly FontFace[], weight: number) {
+  return faces.reduce((closest, face) =>
+    Math.abs(face.weight - weight) < Math.abs(closest.weight - weight)
+      ? face
+      : closest,
+  )
 }
 
 function commonPrefixLength(a: string, b: string) {
@@ -84,19 +100,39 @@ export type SpecimenFaceOption = {
 export function specimenFaceOptions(
   faces: readonly FontFace[],
   selectedFace: FontFace | undefined,
+  weight?: number,
 ) {
   if (!selectedFace) return []
-  const options = new Map<string, SpecimenFaceOption>()
+  const targetWeight = weight ?? selectedFace.weight
+  const groups = new Map<string, FontFace[]>()
   for (const face of faces) {
-    if (!facesShareSelection(face, selectedFace) || options.has(face.family)) {
-      continue
-    }
-    options.set(face.family, {
-      family: face.family,
-      label: faceLabel(face),
-    })
+    if (!faceMatchesStyle(face, selectedFace)) continue
+    const key = face.label ?? face.family
+    const group = groups.get(key)
+    if (group) group.push(face)
+    else groups.set(key, [face])
   }
-  return [...options.values()]
+
+  const options: SpecimenFaceOption[] = []
+  for (const group of groups.values()) {
+    const covering = group.filter((face) =>
+      faceSupportsWeight(face, targetWeight),
+    )
+    let candidates = covering
+    if (candidates.length === 0 && selectedFace.variable) {
+      const hasVariable = group.some((face) => face.variable)
+      const weights = group.map((face) => face.weight)
+      const min = Math.min(...weights)
+      const max = Math.max(...weights)
+      if (!hasVariable && targetWeight >= min && targetWeight <= max) {
+        candidates = group
+      }
+    }
+    if (candidates.length === 0) continue
+    const face = nearestFace(candidates, targetWeight)
+    options.push({ family: face.family, label: faceLabel(face) })
+  }
+  return options
 }
 
 export function nextWeightFace(
@@ -189,9 +225,15 @@ export function nextFaceFamily(
   faces: readonly FontFace[],
   selectedFace: FontFace | undefined,
   family: string,
+  weight?: number,
 ) {
   if (!selectedFace) return undefined
-  return faces.find(
-    (face) => face.family === family && facesShareSelection(face, selectedFace),
+  const targetWeight = weight ?? selectedFace.weight
+  const candidates = faces.filter(
+    (face) => face.family === family && faceMatchesStyle(face, selectedFace),
+  )
+  return (
+    candidates.find((face) => faceSupportsWeight(face, targetWeight)) ??
+    candidates[0]
   )
 }

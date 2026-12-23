@@ -520,7 +520,35 @@ test.describe('catalogue smoke tests', () => {
       page.getByRole('button', { name: '700', exact: true }),
     ).toBeVisible()
 
-    await page.getByRole('button', { name: '700', exact: true }).click()
+    for (const [weight, face] of [
+      [200, 'yaldevi_jaffnaextralight'],
+      [300, 'yaldevi_jaffnalight'],
+      [400, 'yaldevi_jaffnaregular'],
+      [500, 'yaldevi_jaffnamedium'],
+      [600, 'yaldevi_jaffnasemibold'],
+      [700, 'yaldevi_jaffnabold'],
+    ] as const) {
+      await page
+        .getByRole('button', { name: String(weight), exact: true })
+        .click()
+      await expect.poll(family).toContain(face)
+      await expect(page.getByRole('group', { name: 'Face' })).toBeVisible()
+      await expect(
+        page.getByRole('button', { name: 'Colombo', exact: true }),
+      ).toBeVisible()
+    }
+
+    await page.getByRole('button', { name: 'Colombo', exact: true }).click()
+    await expect.poll(family).toContain('yaldevi-variable')
+    await expect(page.getByRole('slider', { name: /Weight/ })).toHaveValue(
+      '700',
+    )
+    await expect(page.getByRole('group', { name: 'Face' })).toBeVisible()
+    await expect(
+      page.getByRole('button', { name: 'Jaffna', exact: true }),
+    ).toBeVisible()
+
+    await page.getByRole('button', { name: 'Jaffna', exact: true }).click()
     await expect.poll(family).toContain('yaldevi_jaffnabold')
   })
 

@@ -725,6 +725,90 @@ test('switches between variable faces sharing weight and style metadata', () => 
   expect(screen.getByRole('slider', { name: /Weight/ })).toBeTruthy()
 })
 
+test('shows face controls at every Yaldevi weight and preserves the weight when switching', () => {
+  const faces: FontFace[] = [
+    {
+      family: 'yaldevi_jaffnaextralight',
+      label: 'Jaffna',
+      file: 'j200.woff2',
+      weight: 200,
+      style: 'normal',
+    },
+    {
+      family: 'yaldevi-variable',
+      label: 'Colombo',
+      file: 'v.woff2',
+      weight: 400,
+      weightRange: [200, 700],
+      style: 'normal',
+      variable: true,
+    },
+    {
+      family: 'yaldevi_jaffnaregular',
+      label: 'Jaffna',
+      file: 'j400.woff2',
+      weight: 400,
+      style: 'normal',
+    },
+    {
+      family: 'yaldevi_jaffnamedium',
+      label: 'Jaffna',
+      file: 'j500.woff2',
+      weight: 500,
+      style: 'normal',
+    },
+    {
+      family: 'yaldevi_jaffnabold',
+      label: 'Jaffna',
+      file: 'j700.woff2',
+      weight: 700,
+      style: 'normal',
+    },
+  ]
+  const axes = [{ tag: 'wght', min: 200, max: 700, default: 400 }]
+  const { container } = render(
+    <FontSpecimen axes={axes} faces={faces} family="yaldevi-variable" />,
+  )
+  const sample = container.querySelector('p') as HTMLParagraphElement
+  const weightSlider = () =>
+    screen.getByRole('slider', { name: /Weight/ }) as HTMLInputElement
+
+  expect(screen.getByRole('group', { name: 'Face' })).toBeTruthy()
+  expect(
+    screen
+      .getByRole('button', { name: 'Colombo' })
+      .getAttribute('aria-pressed'),
+  ).toBe('true')
+
+  fireEvent.click(screen.getByRole('button', { name: 'Jaffna' }))
+  expect(sample.style.fontFamily).toContain('yaldevi_jaffnaregular')
+  expect(screen.getByRole('group', { name: 'Face' })).toBeTruthy()
+
+  fireEvent.click(screen.getByRole('button', { name: '200' }))
+  expect(sample.style.fontFamily).toContain('yaldevi_jaffnaextralight')
+  expect(sample.style.fontWeight).toBe('200')
+  expect(screen.getByRole('group', { name: 'Face' })).toBeTruthy()
+
+  fireEvent.click(screen.getByRole('button', { name: 'Colombo' }))
+  expect(sample.style.fontFamily).toContain('yaldevi-variable')
+  expect(sample.style.fontWeight).toBe('200')
+  expect(weightSlider().value).toBe('200')
+  expect(screen.getByRole('group', { name: 'Face' })).toBeTruthy()
+  expect(
+    screen
+      .getByRole('button', { name: 'Colombo' })
+      .getAttribute('aria-pressed'),
+  ).toBe('true')
+
+  fireEvent.change(weightSlider(), { target: { value: '650' } })
+  expect(sample.style.fontWeight).toBe('650')
+  expect(screen.getByRole('group', { name: 'Face' })).toBeTruthy()
+
+  fireEvent.click(screen.getByRole('button', { name: 'Jaffna' }))
+  expect(sample.style.fontFamily).toContain('yaldevi_jaffnabold')
+  expect(sample.style.fontWeight).toBe('700')
+})
+
 test('shows only axis sliders for a single variable face', () => {
   render(
     <FontSpecimen
