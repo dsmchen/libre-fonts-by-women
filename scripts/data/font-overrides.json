@@ -593,7 +593,7 @@
     },
     "delius": {
       "faceLabels": {
-        "deliusregular": "Regular",
+        "deliusregular": "Standard",
         "delius_unicaseregular": "Unicase",
         "delius_unicasebold": "Unicase"
       },

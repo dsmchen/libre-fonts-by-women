@@ -426,6 +426,38 @@ test.describe('catalogue smoke tests', () => {
     ).toHaveAttribute('aria-pressed', 'true')
   })
 
+  test('Delius scopes weight controls to the Unicase face', async ({
+    page,
+  }) => {
+    await openPage(page, '/fonts/delius/')
+
+    const sample = page.locator('section[aria-label="Specimen"] p').first()
+    const family = () =>
+      sample.evaluate((element) => getComputedStyle(element).fontFamily)
+
+    await expect(
+      page.getByRole('button', { name: 'Standard', exact: true }),
+    ).toHaveAttribute('aria-pressed', 'true')
+    await expect(page.getByRole('group', { name: 'Weight' })).toHaveCount(0)
+
+    await page.getByRole('button', { name: 'Unicase', exact: true }).click()
+    expect(await family()).toContain('delius_unicaseregular')
+    await expect(page.getByRole('group', { name: 'Weight' })).toBeVisible()
+    await expect(
+      page.getByRole('button', { name: '700', exact: true }),
+    ).toBeVisible()
+
+    await page.getByRole('button', { name: '700', exact: true }).click()
+    expect(await family()).toContain('delius_unicasebold')
+    await expect(page.getByRole('group', { name: 'Face' })).toHaveCount(0)
+
+    await page.getByRole('button', { name: '400', exact: true }).click()
+    await expect(page.getByRole('group', { name: 'Face' })).toBeVisible()
+    await page.getByRole('button', { name: 'Standard', exact: true }).click()
+    expect(await family()).toContain('deliusregular')
+    await expect(page.getByRole('group', { name: 'Weight' })).toHaveCount(0)
+  })
+
   test('every variable-axis family exposes live axis controls', async ({
     page,
   }) => {

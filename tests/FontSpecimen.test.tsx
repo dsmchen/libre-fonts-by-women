@@ -292,6 +292,67 @@ test('keeps weight and face selection within the selected face label', () => {
   expect(screen.getByRole('button', { name: '100' })).toBeTruthy()
 })
 
+test('scopes Delius weights to the Unicase face', () => {
+  const faces: FontFace[] = [
+    {
+      family: 'deliusregular',
+      label: 'Standard',
+      file: 'delius-regular-webfont.woff2',
+      weight: 400,
+      style: 'normal',
+    },
+    {
+      family: 'delius_unicaseregular',
+      label: 'Unicase',
+      file: 'deliusunicase-regular-webfont.woff2',
+      weight: 400,
+      style: 'normal',
+    },
+    {
+      family: 'delius_unicasebold',
+      label: 'Unicase',
+      file: 'deliusunicase-bold-webfont.woff2',
+      weight: 700,
+      style: 'normal',
+    },
+  ]
+  const { container } = render(
+    <FontSpecimen faces={faces} family="deliusregular" />,
+  )
+  const sample = container.querySelector('p') as HTMLParagraphElement
+
+  expect(sample.style.fontFamily).toContain('deliusregular')
+  expect(screen.getByRole('group', { name: 'Face' })).toBeTruthy()
+  expect(screen.queryByRole('group', { name: 'Weight' })).toBeNull()
+  expect(
+    screen
+      .getByRole('button', { name: 'Standard' })
+      .getAttribute('aria-pressed'),
+  ).toBe('true')
+
+  fireEvent.click(screen.getByRole('button', { name: 'Unicase' }))
+  expect(sample.style.fontFamily).toContain('delius_unicaseregular')
+  expect(screen.getByRole('group', { name: 'Weight' })).toBeTruthy()
+  expect(screen.getByRole('button', { name: '700' })).toBeTruthy()
+
+  fireEvent.click(screen.getByRole('button', { name: '700' }))
+  expect(sample.style.fontFamily).toContain('delius_unicasebold')
+  expect(screen.queryByRole('group', { name: 'Face' })).toBeNull()
+
+  fireEvent.click(screen.getByRole('button', { name: '400' }))
+  expect(sample.style.fontFamily).toContain('delius_unicaseregular')
+  expect(screen.getByRole('group', { name: 'Face' })).toBeTruthy()
+  expect(
+    screen
+      .getByRole('button', { name: 'Unicase' })
+      .getAttribute('aria-pressed'),
+  ).toBe('true')
+
+  fireEvent.click(screen.getByRole('button', { name: 'Standard' }))
+  expect(sample.style.fontFamily).toContain('deliusregular')
+  expect(screen.queryByRole('group', { name: 'Weight' })).toBeNull()
+})
+
 test('offers a face control for families sharing weight and style metadata', () => {
   const faces: FontFace[] = [
     {
