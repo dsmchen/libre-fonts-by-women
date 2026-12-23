@@ -113,6 +113,7 @@
       "project": "Degheest",
       "facePrefixes": ["ft88"],
       "faceLabels": {
+        "FT88Italic": "Regular",
         "FT88Gothique": "Gothique",
         "FT88School": "School",
         "FT88-Regular": "Regular",
@@ -342,6 +343,9 @@
     "palanquin": {
       "name": "Palanquin & Palanquin Dark",
       "faceLabels": {
+        "palanquinthin": "Standard",
+        "palanquinextralight": "Standard",
+        "palanquinlight": "Standard",
         "palanquinregular": "Standard",
         "palanquinmedium": "Standard",
         "palanquinsemibold": "Standard",
@@ -590,7 +594,8 @@
     "delius": {
       "faceLabels": {
         "deliusregular": "Regular",
-        "delius_unicaseregular": "Unicase"
+        "delius_unicaseregular": "Unicase",
+        "delius_unicasebold": "Unicase"
       },
       "license": {
         "id": "OFL-1.1",
@@ -797,6 +802,8 @@
       "faceLabels": {
         "pt_sansregular": "Standard",
         "pt_sansbold": "Standard",
+        "pt_sansitalic": "Standard",
+        "pt_sansbold_italic": "Standard",
         "pt_sans_captionregular": "Caption",
         "pt_sans_captionbold": "Caption"
       },
@@ -1062,6 +1069,14 @@
     },
     "trueno": {
       "faceLabels": {
+        "truenoultralight": "Standard",
+        "truenoultralight_italic": "Standard",
+        "truenolight": "Standard",
+        "truenolight_italic": "Standard",
+        "truenoregular": "Standard",
+        "truenoregular_italic": "Standard",
+        "truenosemibold": "Standard",
+        "truenosemibold_italic": "Standard",
         "truenobold": "Standard",
         "truenoextrabold": "Standard",
         "truenoblack": "Standard",

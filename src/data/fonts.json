@@ -1436,7 +1436,8 @@
         "family": "FT88Italic",
         "file": "degheest/FT88-Italic.woff2",
         "weight": 400,
-        "style": "italic"
+        "style": "italic",
+        "label": "Regular"
       },
       {
         "family": "FT88Gothique",
@@ -1569,7 +1570,8 @@
         "family": "delius_unicasebold",
         "file": "deliusunicase-bold-webfont.woff2",
         "weight": 700,
-        "style": "normal"
+        "style": "normal",
+        "label": "Unicase"
       }
     ],
     "variableAxes": [],
@@ -3292,19 +3294,22 @@
         "family": "palanquinthin",
         "file": "palanquin-thin-webfont.woff2",
         "weight": 100,
-        "style": "normal"
+        "style": "normal",
+        "label": "Standard"
       },
       {
         "family": "palanquinextralight",
         "file": "palanquin-extralight-webfont.woff2",
         "weight": 200,
-        "style": "normal"
+        "style": "normal",
+        "label": "Standard"
       },
       {
         "family": "palanquinlight",
         "file": "palanquin-light-webfont.woff2",
         "weight": 300,
-        "style": "normal"
+        "style": "normal",
+        "label": "Standard"
       },
       {
         "family": "palanquinregular",
@@ -3534,7 +3539,8 @@
         "family": "pt_sansitalic",
         "file": "pt_sans-web-italic-webfont.woff2",
         "weight": 400,
-        "style": "italic"
+        "style": "italic",
+        "label": "Standard"
       },
       {
         "family": "pt_sansregular",
@@ -3554,7 +3560,8 @@
         "family": "pt_sansbold_italic",
         "file": "pt_sans-web-bolditalic-webfont.woff2",
         "weight": 700,
-        "style": "italic"
+        "style": "italic",
+        "label": "Standard"
       },
       {
         "family": "pt_sansbold",
@@ -3977,49 +3984,57 @@
         "family": "truenoultralight_italic",
         "file": "truenoultltit-webfont.woff2",
         "weight": 200,
-        "style": "italic"
+        "style": "italic",
+        "label": "Standard"
       },
       {
         "family": "truenoultralight",
         "file": "truenoultlt-webfont.woff2",
         "weight": 200,
-        "style": "normal"
+        "style": "normal",
+        "label": "Standard"
       },
       {
         "family": "truenolight_italic",
         "file": "truenoltit-webfont.woff2",
         "weight": 300,
-        "style": "italic"
+        "style": "italic",
+        "label": "Standard"
       },
       {
         "family": "truenolight",
         "file": "truenolt-webfont.woff2",
         "weight": 300,
-        "style": "normal"
+        "style": "normal",
+        "label": "Standard"
       },
       {
         "family": "truenoregular_italic",
         "file": "truenorgit-webfont.woff2",
         "weight": 400,
-        "style": "italic"
+        "style": "italic",
+        "label": "Standard"
       },
       {
         "family": "truenoregular",
         "file": "truenorg-webfont.woff2",
         "weight": 400,
-        "style": "normal"
+        "style": "normal",
+        "label": "Standard"
       },
       {
         "family": "truenosemibold_italic",
         "file": "truenosbdit-webfont.woff2",
         "weight": 600,
-        "style": "italic"
+        "style": "italic",
+        "label": "Standard"
       },
       {
         "family": "truenosemibold",
         "file": "truenosbd-webfont.woff2",
         "weight": 600,
-        "style": "normal"
+        "style": "normal",
+        "label": "Standard"
       },
       {
         "family": "truenobold_italic",

@@ -22,6 +22,10 @@ function facesShareSelection(a: FontFace, b: FontFace) {
   )
 }
 
+function facesShareLabel(a: FontFace, b: FontFace | undefined) {
+  return (a.label ?? null) === (b?.label ?? null)
+}
+
 function commonPrefixLength(a: string, b: string) {
   let length = 0
   while (length < a.length && length < b.length && a[length] === b[length]) {
@@ -102,10 +106,14 @@ export function nextWeightFace(
   preferredFamily?: string,
 ) {
   const weightMatches = faces.filter((face) => face.weight === weight)
-  const variantMatches = weightMatches.filter(
+  const labelMatches = weightMatches.filter((face) =>
+    facesShareLabel(face, selectedFace),
+  )
+  const scopedMatches = labelMatches.length ? labelMatches : weightMatches
+  const variantMatches = scopedMatches.filter(
     (face) => faceVariant(face) === faceVariant(selectedFace),
   )
-  const candidates = variantMatches.length ? variantMatches : weightMatches
+  const candidates = variantMatches.length ? variantMatches : scopedMatches
   const styleMatches = candidates.filter(
     (face) => face.style === selectedFace?.style,
   )
@@ -125,10 +133,14 @@ export function nextStyleFace(
   preferredFamily?: string,
 ) {
   const styleMatches = faces.filter((face) => face.style === style)
-  const variantMatches = styleMatches.filter(
+  const labelMatches = styleMatches.filter((face) =>
+    facesShareLabel(face, selectedFace),
+  )
+  const scopedMatches = labelMatches.length ? labelMatches : styleMatches
+  const variantMatches = scopedMatches.filter(
     (face) => faceVariant(face) === faceVariant(selectedFace),
   )
-  const candidates = variantMatches.length ? variantMatches : styleMatches
+  const candidates = variantMatches.length ? variantMatches : scopedMatches
   if (candidates.length === 0) return undefined
   const currentWeight = selectedFace?.weight ?? candidates[0].weight
   const nearestDistance = Math.min(
@@ -146,7 +158,11 @@ export function nextVariantFace(
   variant: FontFaceVariant,
   preferredFamily?: string,
 ) {
-  const candidates = faces.filter((face) => faceVariant(face) === variant)
+  const variantMatches = faces.filter((face) => faceVariant(face) === variant)
+  const labelMatches = variantMatches.filter((face) =>
+    facesShareLabel(face, selectedFace),
+  )
+  const candidates = labelMatches.length ? labelMatches : variantMatches
   if (candidates.length === 0) return undefined
   const currentWeight = selectedFace?.weight ?? candidates[0].weight
   const currentStyle = selectedFace?.style ?? 'normal'

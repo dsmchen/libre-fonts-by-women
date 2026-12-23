@@ -7,6 +7,7 @@ import {
   DEFAULT_SAMPLE,
   chooseInitialFace,
   faceKey,
+  faceVariant,
   nextFaceFamily,
   nextStyleFace,
   nextVariantFace,
@@ -64,12 +65,38 @@ export function FontSpecimen({
       ? { fontFamily: `'${family}'` }
       : undefined
 
-  const weightOptions = specimenWeights(previewFaces)
-  const weightFaces = selectedFace
-    ? previewFaces.filter((face) => face.weight === selectedFace.weight)
+  const groupFaces = selectedFace
+    ? previewFaces.filter(
+        (face) => (face.label ?? null) === (selectedFace.label ?? null),
+      )
     : previewFaces
-  const styleOptions = specimenStyles(weightFaces)
-  const variantOptions = specimenVariants(previewFaces)
+  const weightOptions = specimenWeights(
+    selectedFace
+      ? groupFaces.filter(
+          (face) =>
+            face.style === selectedFace.style &&
+            faceVariant(face) === faceVariant(selectedFace),
+        )
+      : groupFaces,
+  )
+  const styleOptions = specimenStyles(
+    selectedFace
+      ? previewFaces.filter(
+          (face) =>
+            face.weight === selectedFace.weight &&
+            faceVariant(face) === faceVariant(selectedFace),
+        )
+      : previewFaces,
+  )
+  const variantOptions = specimenVariants(
+    selectedFace
+      ? previewFaces.filter(
+          (face) =>
+            face.weight === selectedFace.weight &&
+            face.style === selectedFace.style,
+        )
+      : previewFaces,
+  )
   const faceOptions = specimenFaceOptions(previewFaces, selectedFace)
 
   function selectWeight(weight: number) {

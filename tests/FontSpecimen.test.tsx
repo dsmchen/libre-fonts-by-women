@@ -215,6 +215,83 @@ test('shows style controls only for styles available at the selected weight', ()
   expect(screen.getByRole('group', { name: 'Style' })).toBeTruthy()
 })
 
+test('keeps weight and face selection within the selected face label', () => {
+  const faces: FontFace[] = [
+    {
+      family: 'palanquinthin',
+      label: 'Standard',
+      file: 'palanquin-thin-webfont.woff2',
+      weight: 100,
+      style: 'normal',
+    },
+    {
+      family: 'palanquinregular',
+      label: 'Standard',
+      file: 'palanquin-regular-webfont.woff2',
+      weight: 400,
+      style: 'normal',
+    },
+    {
+      family: 'palanquin_darkregular',
+      label: 'Dark',
+      file: 'palanquindark-regular-webfont.woff2',
+      weight: 400,
+      style: 'normal',
+    },
+    {
+      family: 'palanquinmedium',
+      label: 'Standard',
+      file: 'palanquin-medium-webfont.woff2',
+      weight: 500,
+      style: 'normal',
+    },
+    {
+      family: 'palanquin_darkmedium',
+      label: 'Dark',
+      file: 'palanquindark-medium-webfont.woff2',
+      weight: 500,
+      style: 'normal',
+    },
+  ]
+  const { container } = render(
+    <FontSpecimen faces={faces} family="palanquinregular" />,
+  )
+  const sample = container.querySelector('p') as HTMLParagraphElement
+
+  expect(sample.style.fontFamily).toContain('palanquinregular')
+  expect(screen.getByRole('button', { name: '100' })).toBeTruthy()
+  expect(screen.getByRole('button', { name: '500' })).toBeTruthy()
+  expect(
+    screen
+      .getByRole('button', { name: 'Standard' })
+      .getAttribute('aria-pressed'),
+  ).toBe('true')
+
+  fireEvent.click(screen.getByRole('button', { name: 'Dark' }))
+  expect(sample.style.fontFamily).toContain('palanquin_darkregular')
+  expect(screen.queryByRole('button', { name: '100' })).toBeNull()
+  expect(screen.getByRole('button', { name: '500' })).toBeTruthy()
+  expect(
+    screen.getByRole('button', { name: 'Dark' }).getAttribute('aria-pressed'),
+  ).toBe('true')
+
+  fireEvent.click(screen.getByRole('button', { name: '500' }))
+  expect(sample.style.fontFamily).toContain('palanquin_darkmedium')
+  expect(
+    screen.getByRole('button', { name: 'Dark' }).getAttribute('aria-pressed'),
+  ).toBe('true')
+
+  fireEvent.click(screen.getByRole('button', { name: '400' }))
+  expect(sample.style.fontFamily).toContain('palanquin_darkregular')
+  expect(
+    screen.getByRole('button', { name: 'Dark' }).getAttribute('aria-pressed'),
+  ).toBe('true')
+
+  fireEvent.click(screen.getByRole('button', { name: 'Standard' }))
+  expect(sample.style.fontFamily).toContain('palanquinregular')
+  expect(screen.getByRole('button', { name: '100' })).toBeTruthy()
+})
+
 test('offers a face control for families sharing weight and style metadata', () => {
   const faces: FontFace[] = [
     {
