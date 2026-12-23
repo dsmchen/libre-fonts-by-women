@@ -2612,13 +2612,6 @@
         "label": "Variable"
       },
       {
-        "family": "lexend-deca",
-        "file": "lexenddeca-regular-webfont.woff2",
-        "weight": 400,
-        "style": "normal",
-        "label": "Deca"
-      },
-      {
         "family": "lexend-exa",
         "file": "lexendexa-regular-webfont.woff2",
         "weight": 400,

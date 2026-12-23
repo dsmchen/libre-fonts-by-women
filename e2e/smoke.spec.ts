@@ -343,6 +343,46 @@ test.describe('catalogue smoke tests', () => {
     ).toHaveCount(1)
   })
 
+  test('Lexend exposes labelled static faces alongside its variable face', async ({
+    page,
+  }) => {
+    await openPage(page, '/fonts/lexend-deca/')
+
+    const sample = page.locator('section[aria-label="Specimen"] p').first()
+    const family = () =>
+      sample.evaluate((element) => getComputedStyle(element).fontFamily)
+
+    await expect(page.getByRole('slider')).toHaveCount(1)
+    await expect(page.getByRole('group', { name: 'Face' })).toBeVisible()
+    for (const label of [
+      'Variable',
+      'Exa',
+      'Giga',
+      'Mega',
+      'Peta',
+      'Tera',
+      'Zetta',
+    ]) {
+      await expect(
+        page.getByRole('button', { name: label, exact: true }),
+      ).toBeVisible()
+    }
+    await expect(
+      page.getByRole('button', { name: 'Deca', exact: true }),
+    ).toHaveCount(0)
+
+    await page.getByRole('button', { name: 'Exa', exact: true }).click()
+    expect(await family()).toContain('lexend-exa')
+    await expect(page.getByRole('slider')).toHaveCount(0)
+    await expect(
+      page.getByRole('button', { name: 'Exa', exact: true }),
+    ).toHaveAttribute('aria-pressed', 'true')
+
+    await page.getByRole('button', { name: 'Variable', exact: true }).click()
+    expect(await family()).toContain('lexend-deca-variable')
+    await expect(page.getByRole('slider')).toHaveCount(1)
+  })
+
   test('every variable-axis family exposes live axis controls', async ({
     page,
   }) => {

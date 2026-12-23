@@ -455,6 +455,59 @@ test('offers static italic styles alongside a variable roman face', () => {
   expect(screen.queryByRole('group', { name: 'Face' })).toBeNull()
 })
 
+test('offers static faces alongside a variable face sharing its selection', () => {
+  const faces: FontFace[] = [
+    {
+      family: 'lexend-deca-variable',
+      label: 'Variable',
+      file: 'lexend-deca-variable.woff2',
+      weight: 400,
+      weightRange: [100, 900],
+      style: 'normal',
+      variable: true,
+    },
+    {
+      family: 'lexend-exa',
+      label: 'Exa',
+      file: 'lexendexa-regular-webfont.woff2',
+      weight: 400,
+      style: 'normal',
+    },
+    {
+      family: 'lexend-giga',
+      label: 'Giga',
+      file: 'lexendgiga-regular-webfont.woff2',
+      weight: 400,
+      style: 'normal',
+    },
+  ]
+  const axes = [{ tag: 'wght', min: 100, max: 900, default: 400 }]
+  const { container } = render(
+    <FontSpecimen axes={axes} faces={faces} family="lexend-deca-variable" />,
+  )
+  const sample = container.querySelector('p') as HTMLParagraphElement
+
+  expect(sample.style.fontFamily).toContain('lexend-deca-variable')
+  expect(screen.getByRole('group', { name: 'Face' })).toBeTruthy()
+  expect(
+    screen
+      .getByRole('button', { name: 'Variable' })
+      .getAttribute('aria-pressed'),
+  ).toBe('true')
+  expect(screen.getByRole('slider', { name: /Weight/ })).toBeTruthy()
+
+  fireEvent.click(screen.getByRole('button', { name: 'Exa' }))
+  expect(sample.style.fontFamily).toContain('lexend-exa')
+  expect(screen.queryByRole('slider', { name: /Weight/ })).toBeNull()
+  expect(
+    screen.getByRole('button', { name: 'Exa' }).getAttribute('aria-pressed'),
+  ).toBe('true')
+
+  fireEvent.click(screen.getByRole('button', { name: 'Variable' }))
+  expect(sample.style.fontFamily).toContain('lexend-deca-variable')
+  expect(screen.getByRole('slider', { name: /Weight/ })).toBeTruthy()
+})
+
 test('shows only axis sliders for a single variable face', () => {
   render(
     <FontSpecimen

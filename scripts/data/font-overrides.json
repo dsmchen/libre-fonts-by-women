@@ -208,7 +208,6 @@
       "facePrefixes": ["lexend"],
       "faceLabels": {
         "lexend-deca-variable": "Variable",
-        "lexend-deca": "Deca",
         "lexend-exa": "Exa",
         "lexend-giga": "Giga",
         "lexend-mega": "Mega",
@@ -222,6 +221,7 @@
         "url": "https://openfontlicense.org/open-font-license-official-text/"
       },
       "specimenFamily": "lexend-deca-variable",
+      "skipArchivedFaces": true,
       "faces": [
         {
           "family": "lexend-deca-variable",
@@ -230,6 +230,42 @@
           "weightRange": [100, 900],
           "style": "normal",
           "variable": true
+        },
+        {
+          "family": "lexend-exa",
+          "file": "lexendexa-regular-webfont.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "family": "lexend-giga",
+          "file": "lexendgiga-regular-webfont.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "family": "lexend-mega",
+          "file": "lexendmega-regular-webfont.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "family": "lexend-peta",
+          "file": "lexendpeta-regular-webfont.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "family": "lexend-tera",
+          "file": "lexendtera-regular-webfont.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "family": "lexend-zetta",
+          "file": "lexendzetta-regular-webfont.woff2",
+          "weight": 400,
+          "style": "normal"
         }
       ]
     },

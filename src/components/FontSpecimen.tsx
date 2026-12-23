@@ -12,7 +12,6 @@ import {
   nextVariantFace,
   nextWeightFace,
   specimenFaceOptions,
-  specimenFaces,
   specimenStyles,
   specimenVariants,
   specimenWeights,
@@ -31,7 +30,7 @@ export function FontSpecimen({
   axes = [],
 }: FontSpecimenProps) {
   const [text, setText] = useState(DEFAULT_SAMPLE)
-  const previewFaces = specimenFaces(faces)
+  const previewFaces = faces
   const initialFace = chooseInitialFace(previewFaces, family)
   const [selectedKey, setSelectedKey] = useState(
     initialFace ? faceKey(initialFace) : null,
