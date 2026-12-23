@@ -191,21 +191,21 @@ test.describe('catalogue smoke tests', () => {
         }
       })
 
-    expect(await preview()).toEqual({
+    await expect.poll(preview).toEqual({
       family: expect.stringContaining('caladearegular'),
       style: 'normal',
       weight: '400',
     })
 
     await page.getByRole('button', { name: '700', exact: true }).click()
-    expect(await preview()).toEqual({
+    await expect.poll(preview).toEqual({
       family: expect.stringContaining('caladeabold'),
       style: 'normal',
       weight: '700',
     })
 
     await page.getByRole('button', { name: 'Italic', exact: true }).click()
-    expect(await preview()).toEqual({
+    await expect.poll(preview).toEqual({
       family: expect.stringContaining('caladeabold_italic'),
       style: 'italic',
       weight: '700',
@@ -228,17 +228,17 @@ test.describe('catalogue smoke tests', () => {
     await expect(page.getByRole('group', { name: 'Style' })).toBeVisible()
 
     await page.getByRole('button', { name: 'Italic', exact: true }).click()
-    expect(await family()).toContain('league_gothicitalic')
+    await expect.poll(family).toContain('league_gothicitalic')
     await expect(page.getByRole('slider')).toHaveCount(0)
     await expect(
       page.getByRole('button', { name: 'Standard', exact: true }),
     ).toHaveAttribute('aria-pressed', 'true')
 
     await page.getByRole('button', { name: 'Condensed', exact: true }).click()
-    expect(await family()).toContain('league_gothiccondensed_italic')
+    await expect.poll(family).toContain('league_gothiccondensed_italic')
 
     await page.getByRole('button', { name: 'Roman', exact: true }).click()
-    expect(await family()).toContain('league-gothic-variable')
+    await expect.poll(family).toContain('league-gothic-variable')
     await expect(page.getByRole('slider')).toHaveCount(1)
   })
 
@@ -258,7 +258,7 @@ test.describe('catalogue smoke tests', () => {
         }
       })
 
-    expect(await preview()).toEqual({
+    await expect.poll(preview).toEqual({
       family: expect.stringContaining('andadaregular'),
       style: 'normal',
       weight: '400',
@@ -273,21 +273,21 @@ test.describe('catalogue smoke tests', () => {
     ).toHaveCount(4)
 
     await page.getByRole('button', { name: 'Small caps', exact: true }).click()
-    expect(await preview()).toEqual({
+    await expect.poll(preview).toEqual({
       family: expect.stringContaining('andada_scregular'),
       style: 'normal',
       weight: '400',
     })
 
     await page.getByRole('button', { name: '700', exact: true }).click()
-    expect(await preview()).toEqual({
+    await expect.poll(preview).toEqual({
       family: expect.stringContaining('andada_scbold'),
       style: 'normal',
       weight: '700',
     })
 
     await page.getByRole('button', { name: 'Italic', exact: true }).click()
-    expect(await preview()).toEqual({
+    await expect.poll(preview).toEqual({
       family: expect.stringContaining('andada_scbold_italic'),
       style: 'italic',
       weight: '700',
@@ -303,7 +303,7 @@ test.describe('catalogue smoke tests', () => {
     const family = () =>
       sample.evaluate((element) => getComputedStyle(element).fontFamily)
 
-    expect(await family()).toContain('Basalte-Fond')
+    await expect.poll(family).toContain('Basalte-Fond')
     const styles = page.locator('section[aria-labelledby="styles"] li')
     await expect(styles).toHaveCount(2)
     await expect(styles.filter({ hasText: 'Fond' })).toHaveCount(1)
@@ -317,7 +317,7 @@ test.describe('catalogue smoke tests', () => {
     ).toHaveAttribute('aria-pressed', 'false')
 
     await page.getByRole('button', { name: 'Volume', exact: true }).click()
-    expect(await family()).toContain('Basalte-Volume')
+    await expect.poll(family).toContain('Basalte-Volume')
     await expect(
       page.getByRole('button', { name: 'Volume', exact: true }),
     ).toHaveAttribute('aria-pressed', 'true')
@@ -377,14 +377,14 @@ test.describe('catalogue smoke tests', () => {
     ).toHaveCount(7)
 
     await page.getByRole('button', { name: 'Exa', exact: true }).click()
-    expect(await family()).toContain('lexend-exa-variable')
+    await expect.poll(family).toContain('lexend-exa-variable')
     await expect(page.getByRole('slider')).toHaveCount(1)
     await expect(
       page.getByRole('button', { name: 'Exa', exact: true }),
     ).toHaveAttribute('aria-pressed', 'true')
 
     await page.getByRole('button', { name: 'Deca', exact: true }).click()
-    expect(await family()).toContain('lexend-deca-variable')
+    await expect.poll(family).toContain('lexend-deca-variable')
     await expect(page.getByRole('slider')).toHaveCount(1)
   })
 
@@ -405,7 +405,7 @@ test.describe('catalogue smoke tests', () => {
     ).toBeVisible()
 
     await page.getByRole('button', { name: 'Dark', exact: true }).click()
-    expect(await family()).toContain('palanquin_darkregular')
+    await expect.poll(family).toContain('palanquin_darkregular')
     await expect(
       page.getByRole('button', { name: '100', exact: true }),
     ).toHaveCount(0)
@@ -414,13 +414,13 @@ test.describe('catalogue smoke tests', () => {
     ).toBeVisible()
 
     await page.getByRole('button', { name: '500', exact: true }).click()
-    expect(await family()).toContain('palanquin_darkmedium')
+    await expect.poll(family).toContain('palanquin_darkmedium')
     await expect(
       page.getByRole('button', { name: 'Dark', exact: true }),
     ).toHaveAttribute('aria-pressed', 'true')
 
     await page.getByRole('button', { name: '400', exact: true }).click()
-    expect(await family()).toContain('palanquin_darkregular')
+    await expect.poll(family).toContain('palanquin_darkregular')
     await expect(
       page.getByRole('button', { name: 'Dark', exact: true }),
     ).toHaveAttribute('aria-pressed', 'true')
@@ -441,20 +441,20 @@ test.describe('catalogue smoke tests', () => {
     await expect(page.getByRole('group', { name: 'Weight' })).toHaveCount(0)
 
     await page.getByRole('button', { name: 'Unicase', exact: true }).click()
-    expect(await family()).toContain('delius_unicaseregular')
+    await expect.poll(family).toContain('delius_unicaseregular')
     await expect(page.getByRole('group', { name: 'Weight' })).toBeVisible()
     await expect(
       page.getByRole('button', { name: '700', exact: true }),
     ).toBeVisible()
 
     await page.getByRole('button', { name: '700', exact: true }).click()
-    expect(await family()).toContain('delius_unicasebold')
+    await expect.poll(family).toContain('delius_unicasebold')
     await expect(page.getByRole('group', { name: 'Face' })).toHaveCount(0)
 
     await page.getByRole('button', { name: '400', exact: true }).click()
     await expect(page.getByRole('group', { name: 'Face' })).toBeVisible()
     await page.getByRole('button', { name: 'Standard', exact: true }).click()
-    expect(await family()).toContain('deliusregular')
+    await expect.poll(family).toContain('deliusregular')
     await expect(page.getByRole('group', { name: 'Weight' })).toHaveCount(0)
   })
 
@@ -473,18 +473,18 @@ test.describe('catalogue smoke tests', () => {
     await expect(page.getByRole('group', { name: 'Style' })).toBeVisible()
 
     await page.getByRole('button', { name: 'Caption', exact: true }).click()
-    expect(await family()).toContain('pt_sans_captionregular')
+    await expect.poll(family).toContain('pt_sans_captionregular')
     await expect(page.getByRole('group', { name: 'Style' })).toHaveCount(0)
     await expect(
       page.getByRole('button', { name: '700', exact: true }),
     ).toBeVisible()
 
     await page.getByRole('button', { name: '700', exact: true }).click()
-    expect(await family()).toContain('pt_sans_captionbold')
+    await expect.poll(family).toContain('pt_sans_captionbold')
     await expect(page.getByRole('group', { name: 'Style' })).toHaveCount(0)
 
     await page.getByRole('button', { name: 'Standard', exact: true }).click()
-    expect(await family()).toContain('pt_sansbold')
+    await expect.poll(family).toContain('pt_sansbold')
     await expect(page.getByRole('group', { name: 'Style' })).toBeVisible()
   })
 
@@ -549,7 +549,7 @@ test.describe('catalogue smoke tests', () => {
         }
       })
 
-    expect(await preview()).toMatchObject({
+    await expect.poll(preview).toMatchObject({
       family: expect.stringContaining('fraunces-variable'),
       style: 'normal',
       weight: '400',
@@ -565,7 +565,7 @@ test.describe('catalogue smoke tests', () => {
     await expect.poll(async () => (await preview()).weight).toBe('900')
 
     await page.getByRole('button', { name: 'Italic', exact: true }).click()
-    expect(await preview()).toMatchObject({
+    await expect.poll(preview).toMatchObject({
       family: expect.stringContaining('fraunces-variable'),
       style: 'italic',
       weight: '900',

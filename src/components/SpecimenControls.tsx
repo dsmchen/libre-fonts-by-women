@@ -42,18 +42,23 @@ function axisLabel(tag: string) {
 }
 
 function OptionFieldset<T extends string | number>({
+  name,
   label,
   options,
   selected,
   onSelect,
 }: {
+  name: string
   label: string
   options: readonly Option<T>[]
   selected: T | undefined
   onSelect: (value: T) => void
 }) {
   return (
-    <fieldset className="min-w-0">
+    <fieldset
+      className="min-w-0"
+      style={{ viewTransitionName: `specimen-${name}` }}
+    >
       <legend className={LEGEND}>{label}</legend>
       <div className="mt-2 flex flex-wrap gap-1.5">
         {options.map((option) => (
@@ -107,6 +112,7 @@ export function SpecimenControls({
           {showWeightButtons ? (
             <OptionFieldset
               label="Weight"
+              name="weight"
               onSelect={onSelectWeight}
               options={weightOptions.map((weight) => ({
                 label: String(weight),
@@ -119,6 +125,7 @@ export function SpecimenControls({
           {showStyleButtons ? (
             <OptionFieldset
               label="Style"
+              name="style"
               onSelect={onSelectStyle}
               options={styleOptions.map((style) => ({
                 label: style === 'italic' ? 'Italic' : 'Roman',
@@ -131,6 +138,7 @@ export function SpecimenControls({
           {showVariantButtons ? (
             <OptionFieldset
               label="Variant"
+              name="variant"
               onSelect={onSelectVariant}
               options={variantOptions.map((variant) => ({
                 label: variant === 'small-caps' ? 'Small caps' : 'Normal',
@@ -143,6 +151,7 @@ export function SpecimenControls({
           {showFaceButtons ? (
             <OptionFieldset
               label="Face"
+              name="face"
               onSelect={onSelectFace}
               options={faceOptions.map((face) => ({
                 label: face.label,

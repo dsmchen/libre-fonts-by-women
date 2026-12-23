@@ -1,6 +1,7 @@
 'use client'
 
 import { useId, useState } from 'react'
+import { flushSync } from 'react-dom'
 import type { CSSProperties } from 'react'
 import { SpecimenControls } from '@/components/SpecimenControls'
 import {
@@ -102,24 +103,42 @@ export function FontSpecimen({
   )
   const faceOptions = specimenFaceOptions(previewFaces, selectedFace)
 
+  function updateSelectedFace(next: FontFace | undefined) {
+    if (!next) return
+    const key = faceKey(next)
+    const viewTransitionDocument = document as Document & {
+      startViewTransition?: (update: () => void) => unknown
+    }
+    const reduceMotion = window.matchMedia(
+      '(prefers-reduced-motion: reduce)',
+    ).matches
+    if (viewTransitionDocument.startViewTransition && !reduceMotion) {
+      viewTransitionDocument.startViewTransition(() => {
+        flushSync(() => setSelectedKey(key))
+      })
+      return
+    }
+    setSelectedKey(key)
+  }
+
   function selectWeight(weight: number) {
-    const next = nextWeightFace(previewFaces, selectedFace, weight, family)
-    if (next) setSelectedKey(faceKey(next))
+    updateSelectedFace(
+      nextWeightFace(previewFaces, selectedFace, weight, family),
+    )
   }
 
   function selectStyle(style: FontFace['style']) {
-    const next = nextStyleFace(previewFaces, selectedFace, style, family)
-    if (next) setSelectedKey(faceKey(next))
+    updateSelectedFace(nextStyleFace(previewFaces, selectedFace, style, family))
   }
 
   function selectVariant(variant: FontFaceVariant) {
-    const next = nextVariantFace(previewFaces, selectedFace, variant, family)
-    if (next) setSelectedKey(faceKey(next))
+    updateSelectedFace(
+      nextVariantFace(previewFaces, selectedFace, variant, family),
+    )
   }
 
   function selectFace(familyName: string) {
-    const next = nextFaceFamily(previewFaces, selectedFace, familyName)
-    if (next) setSelectedKey(faceKey(next))
+    updateSelectedFace(nextFaceFamily(previewFaces, selectedFace, familyName))
   }
 
   function updateAxis(tag: string, value: number) {

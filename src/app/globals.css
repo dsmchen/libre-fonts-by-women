@@ -276,6 +276,23 @@
   .page-enter-late {
     animation-delay: var(--motion-delay-page-late);
   }
+
+  ::view-transition {
+    pointer-events: none;
+  }
+
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation-duration: var(--motion-duration-slow);
+    animation-timing-function: var(--motion-ease-out);
+  }
+
+  ::view-transition-group(root),
+  ::view-transition-old(root),
+  ::view-transition-new(root) {
+    animation: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -284,5 +301,11 @@
   .font-row-link::before,
   .font-row-name::after {
     transition: none;
+  }
+
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
   }
 }
