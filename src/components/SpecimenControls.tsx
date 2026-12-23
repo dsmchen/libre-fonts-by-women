@@ -7,6 +7,8 @@ const CONTROL_BUTTON =
 
 const LEGEND = 'text-[0.65rem] uppercase tracking-[0.14em] text-muted'
 
+const AXIS_LABEL = 'text-xs text-muted'
+
 const AXIS_LABELS: Record<string, string> = {
   wght: 'Weight',
   wdth: 'Width',
@@ -173,7 +175,7 @@ export function SpecimenControls({
               return (
                 <div key={axis.tag}>
                   <div className="flex items-baseline justify-between gap-4">
-                    <label className={LEGEND} htmlFor={fieldId}>
+                    <label className={AXIS_LABEL} htmlFor={fieldId}>
                       {axisLabel(axis.tag)}
                     </label>
                     <output
