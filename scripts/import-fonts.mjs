@@ -248,6 +248,7 @@ function main() {
       ),
     )
     const skip = new Set(overrides.skipSlugs ?? [])
+    const idOverrides = overrides.idOverrides ?? {}
 
     // The archived page is newer; GitLab only fills entries it still has.
     const merged = new Map(archive.entries)
@@ -255,6 +256,11 @@ function main() {
       if (!merged.has(slug) && !skip.has(slug)) merged.set(slug, entry)
     }
     for (const slug of skip) merged.delete(slug)
+    for (const slug of Object.keys(idOverrides)) {
+      if (!merged.has(slug)) {
+        throw new Error(`idOverrides references unknown source slug: ${slug}`)
+      }
+    }
 
     const familyMap = new Map([
       ...parseCssFamilyMap(
@@ -267,7 +273,7 @@ function main() {
 
     const records = []
     for (const [slug, entry] of merged) {
-      const id = idFromSlug(slug)
+      const id = idFromSlug(slug, idOverrides)
       const override = overridesById[id] ?? {}
       const credits = parseCredits(entry.description)
       const name = override.name ?? credits.name

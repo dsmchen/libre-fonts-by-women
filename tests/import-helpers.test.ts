@@ -17,6 +17,17 @@ test('idFromSlug normalises slugs to kebab-case', () => {
   expect(idFromSlug('--Foo Bar--')).toBe('foo-bar')
 })
 
+test('idFromSlug applies curated overrides by source slug', () => {
+  expect(
+    idFromSlug('degheest-FT88-Regular', {
+      'degheest-FT88-Regular': 'degheest-ft88',
+    }),
+  ).toBe('degheest-ft88')
+  expect(idFromSlug('degheest-louise', { other: 'renamed' })).toBe(
+    'degheest-louise',
+  )
+})
+
 test('normaliseFamily removes spaces, accents and punctuation', () => {
   expect(normaliseFamily('Inclusive Sans')).toBe('inclusivesans')
   expect(normaliseFamily('Ácrata')).toBe('acrata')

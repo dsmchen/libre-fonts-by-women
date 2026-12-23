@@ -12,6 +12,14 @@
     "universe-else",
     "yamantrav"
   ],
+  "idOverrides": {
+    "coconat-regular": "coconat",
+    "degheest-Basalte-Fond": "degheest-basalte",
+    "degheest-FT88-Regular": "degheest-ft88",
+    "lexend-deca": "lexend",
+    "monhugo-in": "monhugo",
+    "ortica-light": "ortica"
+  },
   "fonts": {
     "acrata": {
       "name": "\u00c1crata",
@@ -31,7 +39,7 @@
         "url": "https://openfontlicense.org/open-font-license-official-text/"
       }
     },
-    "coconat-regular": {
+    "coconat": {
       "name": "Coconat",
       "license": {
         "id": "OFL-1.1",
@@ -82,7 +90,7 @@
         "url": "https://openfontlicense.org/open-font-license-official-text/"
       }
     },
-    "degheest-basalte-fond": {
+    "degheest-basalte": {
       "name": "Degheest Basalte",
       "project": "Degheest",
       "facePrefixes": ["basalte"],
@@ -108,7 +116,7 @@
         "url": "https://openfontlicense.org/open-font-license-official-text/"
       }
     },
-    "degheest-ft88-regular": {
+    "degheest-ft88": {
       "name": "Degheest FT88",
       "project": "Degheest",
       "facePrefixes": ["ft88"],
@@ -204,7 +212,7 @@
       ],
       "skipArchivedFaces": true
     },
-    "lexend-deca": {
+    "lexend": {
       "name": "Lexend",
       "facePrefixes": ["lexend"],
       "faceLabels": {
@@ -311,7 +319,7 @@
       "facePrefixes": ["literata"],
       "skipArchivedFaces": true
     },
-    "monhugo-in": {
+    "monhugo": {
       "name": "Mon Hugo In & Out",
       "facePrefixes": ["monhugo"],
       "faceLabels": {
@@ -332,7 +340,7 @@
         "url": "https://openfontlicense.org/open-font-license-official-text/"
       }
     },
-    "ortica-light": {
+    "ortica": {
       "name": "Ortica",
       "license": {
         "id": "OFL-1.1",

@@ -2,7 +2,8 @@
  * Pure parsing and matching helpers shared by the font importer and its tests.
  */
 
-export function idFromSlug(slug) {
+export function idFromSlug(slug, idOverrides = {}) {
+  if (Object.hasOwn(idOverrides, slug)) return idOverrides[slug]
   return slug
     .normalize('NFKD')
     .replace(/[\u0300-\u036f]/g, '')

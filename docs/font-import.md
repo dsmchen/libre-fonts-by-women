@@ -39,6 +39,9 @@ resumed; existing valid files are skipped. Use `--force` to refetch.
   when the source provides no woff2).
 - `scripts/data/font-overrides.json` — manual corrections for names, designers,
   shared projects, specimen families, face matching and locally vendored faces.
+  `idOverrides` maps source slugs to cleaner curated record ids when the
+  archive's demo class includes a face or style suffix (for example
+  `degheest-Basalte-Fond` → `degheest-basalte`).
 - `scripts/data/font-enrichment.json` — manual categories, scripts and family groups
   for entries Google Fonts does not cover.
 

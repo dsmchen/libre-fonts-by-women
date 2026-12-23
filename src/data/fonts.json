@@ -997,13 +997,13 @@
     "sourceUrl": "https://www.design-research.be/by-womxn/"
   },
   {
-    "id": "coconat-regular",
+    "id": "coconat",
     "sourceSlug": "coconat-regular",
     "name": "Coconat",
     "designers": ["Sara Lavazza"],
     "category": "display",
     "scripts": ["Latin"],
-    "familyGroup": "coconat-regular",
+    "familyGroup": "coconat",
     "description": "Coconat Regular and Bold Extented by Sara Lavazza is an arrogant two style non-conventional type family: a flared fair-proportioned regular style which changes completely its impact in the extended bold version.",
     "specimenFamily": "coconat-regular",
     "links": [
@@ -1401,7 +1401,7 @@
     "sourceUrl": "https://www.design-research.be/by-womxn/"
   },
   {
-    "id": "degheest-ft88-regular",
+    "id": "degheest-ft88",
     "sourceSlug": "degheest-FT88-Regular",
     "name": "Degheest FT88",
     "project": "Degheest",
@@ -1479,7 +1479,7 @@
     "sourceUrl": "https://www.design-research.be/by-womxn/"
   },
   {
-    "id": "degheest-basalte-fond",
+    "id": "degheest-basalte",
     "sourceSlug": "degheest-Basalte-Fond",
     "name": "Degheest Basalte",
     "project": "Degheest",
@@ -2584,13 +2584,13 @@
     "sourceUrl": "https://www.design-research.be/by-womxn/"
   },
   {
-    "id": "lexend-deca",
+    "id": "lexend",
     "sourceSlug": "lexend-deca",
     "name": "Lexend",
     "designers": ["Bonnie Shaver-Troup", "Thomas Jockin"],
     "category": "sans",
     "scripts": ["Latin"],
-    "familyGroup": "lexend-deca",
+    "familyGroup": "lexend",
     "description": "Lexend Deca Exa, Giga, Mega, Peta, Tera, Zetta by Bonnie Shaver-Troup and Thomas Jockin is a variable font designed to improve reading, based on a study by educational therapist Bonnie Shaver-Troup who identified that the use of a sans-serif font reduces cognitive noise, expanded scaling improves potential for character recognition and hyper-expansion of character spacing creates a greater lag time and reduces potential crowding and masking effects.",
     "specimenFamily": "lexend-deca-variable",
     "links": [
@@ -2778,13 +2778,13 @@
     "sourceUrl": "https://www.design-research.be/by-womxn/"
   },
   {
-    "id": "monhugo-in",
+    "id": "monhugo",
     "sourceSlug": "monhugo-in",
     "name": "Mon Hugo In & Out",
     "designers": ["Vika Usmanova"],
     "category": "display",
     "scripts": ["Latin", "Cyrillic"],
-    "familyGroup": "monhugo-in",
+    "familyGroup": "monhugo",
     "description": "Mon Hugo In & Mon Hugo Out by Vika Usmanova is a Latin and Cyrillic font family. It is an heavy techno font without capitals.",
     "specimenFamily": "monhugo-in",
     "links": [
@@ -3234,13 +3234,13 @@
     "sourceUrl": "https://www.design-research.be/by-womxn/"
   },
   {
-    "id": "ortica-light",
+    "id": "ortica",
     "sourceSlug": "ortica-light",
     "name": "Ortica",
     "designers": ["Benedetta Bovani"],
     "category": "serif",
     "scripts": ["Latin"],
-    "familyGroup": "ortica-light",
+    "familyGroup": "ortica",
     "description": "Ortica Light and Bold, by Benedetta Bovani, is a calligraphic serif with two contrasting but matching personalities. Ortica Bold takes inspiration from the work of Czech designer Vojtech Preissig: like his Preissig Antiqua it’s made just of straight segments. Ortica Light has an apparently smoother personality: it has curves but it also has sharp and spiky serifs. Used big, Ortica fully shows its construction and character; in smaller sizes it still keeps its elegance and functionality.",
     "specimenFamily": "ortica-light",
     "links": [

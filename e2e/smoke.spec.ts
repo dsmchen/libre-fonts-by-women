@@ -297,7 +297,7 @@ test.describe('catalogue smoke tests', () => {
   test('Degheest Basalte exposes Fond and Volume faces in the specimen', async ({
     page,
   }) => {
-    await openPage(page, '/fonts/degheest-basalte-fond/')
+    await openPage(page, '/fonts/degheest-basalte/')
 
     const sample = page.locator('section[aria-label="Specimen"] p').first()
     const family = () =>
@@ -346,7 +346,7 @@ test.describe('catalogue smoke tests', () => {
   test('Lexend exposes all seven width faces as variable fonts', async ({
     page,
   }) => {
-    await openPage(page, '/fonts/lexend-deca/')
+    await openPage(page, '/fonts/lexend/')
 
     const sample = page.locator('section[aria-label="Specimen"] p').first()
     const family = () =>
@@ -470,7 +470,7 @@ test.describe('catalogue smoke tests', () => {
       'league-gothic',
       'league-spartan',
       'literata',
-      'lexend-deca',
+      'lexend',
       'montserrat',
       'rasa',
       'ruda',
