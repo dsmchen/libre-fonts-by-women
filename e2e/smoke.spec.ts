@@ -360,6 +360,10 @@ test.describe('catalogue smoke tests', () => {
   }) => {
     await openPage(page, '/fonts/fraunces/')
 
+    const styles = page.locator('section[aria-labelledby="styles"] li')
+    await expect(styles).toHaveCount(2)
+    await expect(styles.filter({ hasText: '300' })).toHaveCount(0)
+
     const sample = page.locator('section[aria-label="Specimen"] p').first()
     const preview = () =>
       sample.evaluate((element) => {

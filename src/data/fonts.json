@@ -1630,12 +1630,6 @@
     ],
     "faces": [
       {
-        "family": "fraunces",
-        "file": "Fraunces72ptSuperSoft-Light.woff2",
-        "weight": 300,
-        "style": "normal"
-      },
-      {
         "family": "fraunces-variable",
         "file": "fraunces-italic-variable.woff2",
         "weight": 400,

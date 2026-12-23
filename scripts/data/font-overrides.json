@@ -158,6 +158,7 @@
           "variable": true
         }
       ],
+      "skipArchivedFaces": true,
       "license": {
         "id": "OFL-1.1",
         "name": "SIL Open Font License 1.1",
