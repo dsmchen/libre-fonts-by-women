@@ -565,6 +565,7 @@ test('drives variable font axes and defaults to the roman face', () => {
   ]
   const axes = [
     { tag: 'SOFT', min: 0, max: 100, default: 0 },
+    { tag: 'WONK', min: 0, max: 1, default: 0 },
     { tag: 'wght', min: 100, max: 900, default: 400 },
   ]
   const { container } = render(
@@ -583,6 +584,22 @@ test('drives variable font axes and defaults to the roman face', () => {
   expect(
     screen.getByRole('button', { name: 'Roman' }).getAttribute('aria-pressed'),
   ).toBe('true')
+
+  const wonk = screen.getByRole('switch', {
+    name: /Wonk/,
+  }) as HTMLInputElement
+  expect(screen.queryByRole('slider', { name: /Wonk/ })).toBeNull()
+  expect(wonk.checked).toBe(false)
+  fireEvent.click(wonk)
+  expect(wonk.checked).toBe(true)
+  expect(sample.style.getPropertyValue('font-variation-settings')).toMatch(
+    /WONK["'] 1/,
+  )
+  fireEvent.click(wonk)
+  expect(wonk.checked).toBe(false)
+  expect(sample.style.getPropertyValue('font-variation-settings')).toMatch(
+    /WONK["'] 0/,
+  )
 
   const weight = screen.getByRole('slider', { name: /Weight/ })
   fireEvent.change(weight, { target: { value: '700' } })

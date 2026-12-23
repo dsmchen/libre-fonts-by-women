@@ -628,6 +628,20 @@ test.describe('catalogue smoke tests', () => {
       .toMatch(/wght[^0-9]+900/)
     await expect.poll(async () => (await preview()).weight).toBe('900')
 
+    const wonk = page.getByRole('switch', { name: /Wonk/ })
+    const wonkTrack = wonk.locator('xpath=following-sibling::span').first()
+    await expect(wonk).not.toBeChecked()
+    await wonkTrack.click()
+    await expect(wonk).toBeChecked()
+    await expect
+      .poll(async () => (await preview()).variation)
+      .toMatch(/WONK[^0-9]+1/)
+    await wonkTrack.click()
+    await expect(wonk).not.toBeChecked()
+    await expect
+      .poll(async () => (await preview()).variation)
+      .toMatch(/WONK[^0-9]+0/)
+
     await page.getByRole('button', { name: 'Italic', exact: true }).click()
     await expect.poll(preview).toMatchObject({
       family: expect.stringContaining('fraunces-variable'),

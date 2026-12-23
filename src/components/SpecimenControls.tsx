@@ -43,6 +43,10 @@ function axisLabel(tag: string) {
   return AXIS_LABELS[tag] ?? tag.toUpperCase()
 }
 
+function isToggleAxis(axis: FontAxis) {
+  return axis.min === 0 && axis.max === 1
+}
+
 function OptionFieldset<T extends string | number>({
   name,
   label,
@@ -98,80 +102,110 @@ export function SpecimenControls({
   const showStyleButtons = styleOptions.length > 1
   const showVariantButtons = variantOptions.length > 1
   const showFaceButtons = faceOptions.length > 1
-  const showAxisSliders = Boolean(selectedFace?.variable && axes.length > 0)
+  const showAxisControls = Boolean(selectedFace?.variable && axes.length > 0)
   const showOptionGroups =
     showWeightButtons ||
     showStyleButtons ||
     showVariantButtons ||
     showFaceButtons
 
-  if (!showOptionGroups && !showAxisSliders) return null
+  if (!showOptionGroups && !showAxisControls) return null
 
   return (
-    <div className="mt-6 grid gap-4">
-      {showOptionGroups ? (
-        <div className="flex flex-wrap items-start gap-x-8 gap-y-4">
-          {showWeightButtons ? (
-            <OptionFieldset
-              label="Weight"
-              name="weight"
-              onSelect={onSelectWeight}
-              options={weightOptions.map((weight) => ({
-                label: String(weight),
-                value: weight,
-              }))}
-              selected={selectedFace?.weight}
-            />
-          ) : null}
-
-          {showStyleButtons ? (
-            <OptionFieldset
-              label="Style"
-              name="style"
-              onSelect={onSelectStyle}
-              options={styleOptions.map((style) => ({
-                label: style === 'italic' ? 'Italic' : 'Roman',
-                value: style,
-              }))}
-              selected={selectedFace?.style}
-            />
-          ) : null}
-
-          {showVariantButtons ? (
-            <OptionFieldset
-              label="Variant"
-              name="variant"
-              onSelect={onSelectVariant}
-              options={variantOptions.map((variant) => ({
-                label: variant === 'small-caps' ? 'Small caps' : 'Normal',
-                value: variant,
-              }))}
-              selected={selectedFace?.variant ?? 'normal'}
-            />
-          ) : null}
-
-          {showFaceButtons ? (
-            <OptionFieldset
-              label="Face"
-              name="face"
-              onSelect={onSelectFace}
-              options={faceOptions.map((face) => ({
-                label: face.label,
-                value: face.family,
-              }))}
-              selected={selectedFace?.family}
-            />
-          ) : null}
-        </div>
+    <div className="mt-6 flex flex-wrap items-start gap-x-8 gap-y-4">
+      {showWeightButtons ? (
+        <OptionFieldset
+          label="Weight"
+          name="weight"
+          onSelect={onSelectWeight}
+          options={weightOptions.map((weight) => ({
+            label: String(weight),
+            value: weight,
+          }))}
+          selected={selectedFace?.weight}
+        />
       ) : null}
 
-      {showAxisSliders ? (
-        <fieldset className="min-w-0 max-w-md">
+      {showStyleButtons ? (
+        <OptionFieldset
+          label="Style"
+          name="style"
+          onSelect={onSelectStyle}
+          options={styleOptions.map((style) => ({
+            label: style === 'italic' ? 'Italic' : 'Roman',
+            value: style,
+          }))}
+          selected={selectedFace?.style}
+        />
+      ) : null}
+
+      {showVariantButtons ? (
+        <OptionFieldset
+          label="Variant"
+          name="variant"
+          onSelect={onSelectVariant}
+          options={variantOptions.map((variant) => ({
+            label: variant === 'small-caps' ? 'Small caps' : 'Normal',
+            value: variant,
+          }))}
+          selected={selectedFace?.variant ?? 'normal'}
+        />
+      ) : null}
+
+      {showFaceButtons ? (
+        <OptionFieldset
+          label="Face"
+          name="face"
+          onSelect={onSelectFace}
+          options={faceOptions.map((face) => ({
+            label: face.label,
+            value: face.family,
+          }))}
+          selected={selectedFace?.family}
+        />
+      ) : null}
+
+      {showAxisControls ? (
+        <fieldset className="min-w-0 w-80 max-w-full">
           <legend className={LEGEND}>Variable axes</legend>
-          <div className="mt-3 grid gap-3">
+          <div className="mt-2 grid grid-cols-2 gap-x-5 gap-y-3">
             {axes.map((axis) => {
               const fieldId = `${axisId}-${axis.tag}`
               const value = axisValues[axis.tag] ?? axis.default
+              if (isToggleAxis(axis)) {
+                return (
+                  <label
+                    className="flex cursor-pointer items-start justify-between gap-4 self-start"
+                    htmlFor={fieldId}
+                    key={axis.tag}
+                  >
+                    <span className={AXIS_LABEL}>{axisLabel(axis.tag)}</span>
+                    <span className="relative inline-flex shrink-0">
+                      <input
+                        checked={value >= axis.max}
+                        className="peer sr-only"
+                        id={fieldId}
+                        onChange={(event) =>
+                          onAxisChange(
+                            axis.tag,
+                            event.target.checked ? axis.max : axis.min,
+                          )
+                        }
+                        role="switch"
+                        type="checkbox"
+                      />
+                      <span
+                        aria-hidden="true"
+                        className="h-5 w-9 rounded-full border border-rule bg-paper transition-colors peer-checked:border-ink peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent"
+                      />
+                      <span
+                        aria-hidden="true"
+                        className="pointer-events-none absolute top-1/2 left-0.5 h-3.5 w-3.5 -translate-y-1/2 rounded-full bg-muted transition-transform peer-checked:translate-x-4 peer-checked:bg-paper"
+                      />
+                    </span>
+                  </label>
+                )
+              }
               return (
                 <div key={axis.tag}>
                   <div className="flex items-baseline justify-between gap-4">
