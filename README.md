@@ -53,8 +53,8 @@ attribution docs.
   scans key pages and states against WCAG 2.1/2.2 A and AA. CI runs lint,
   formatting, data validation, unit tests, build, export checks, the
   Playwright/axe suite and Lighthouse CI against the built export. Lighthouse
-  enforces accessibility and SEO scores and warns on performance, best
-  practices, LCP, CLS and TBT using median runs; reports are uploaded to
+  enforces accessibility, best practices and SEO scores and warns on
+  performance, LCP, CLS and TBT using median runs; reports are uploaded to
   temporary public storage and saved as CI artifacts. CI also publishes the
   accessibility summary and reports. The axe pass caught and fixed a real menu
   ARIA structure issue.

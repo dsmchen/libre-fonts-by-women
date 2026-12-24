@@ -22,8 +22,8 @@
           { "minScore": 1, "aggregationMethod": "median" }
         ],
         "categories:best-practices": [
-          "warn",
-          { "minScore": 0.95, "aggregationMethod": "median" }
+          "error",
+          { "minScore": 1, "aggregationMethod": "median" }
         ],
         "categories:seo": [
           "error",
