@@ -7,6 +7,7 @@
         "http://127.0.0.1:4173/",
         "http://127.0.0.1:4173/fonts/fraunces/",
         "http://127.0.0.1:4173/fonts/lexend/",
+        "http://127.0.0.1:4173/fonts/yaldevi/",
         "http://127.0.0.1:4173/about/"
       ],
       "numberOfRuns": 3
