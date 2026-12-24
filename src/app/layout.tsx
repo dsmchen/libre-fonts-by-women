@@ -17,6 +17,7 @@ export const metadata: Metadata = {
   },
   description:
     'A catalogue of libre fonts by women designers, based on Badass Libre Fonts by Womxn (2018).',
+  icons: { icon: '/favicon.svg' },
   openGraph: {
     type: 'website',
     siteName: 'Libre Fonts by Women',
