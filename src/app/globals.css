@@ -278,13 +278,13 @@
   }
 }
 
+/* Transform-only so above-the-fold headings and specimen text paint immediately
+   and still count as LCP candidates. */
 @keyframes page-enter {
   from {
-    opacity: 0;
     transform: translateY(6px);
   }
   to {
-    opacity: 1;
     transform: none;
   }
 }
