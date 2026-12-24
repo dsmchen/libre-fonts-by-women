@@ -13,6 +13,7 @@
     "format:check": "prettier --check .",
     "preview": "npx serve out",
     "check:export": "node scripts/check-export.mjs",
+    "lighthouse": "lhci autorun",
     "test": "vitest run",
     "data:import": "node scripts/import-fonts.mjs",
     "data:download": "node scripts/fetch-fonts.mjs",
@@ -28,6 +29,7 @@
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
+    "@lhci/cli": "^0.18.0",
     "@playwright/test": "^1.66.1",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/react": "^16.3.3",

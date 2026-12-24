@@ -51,9 +51,13 @@ attribution docs.
   exercise URL-synced filters, theme persistence across tabs, keyboard
   navigation and a 375px mobile viewport against the built export. Axe-core
   scans key pages and states against WCAG 2.1/2.2 A and AA. CI runs lint,
-  formatting, data validation, unit tests, build, export checks and the
-  Playwright/axe suite. It also publishes the accessibility summary and
-  reports. The axe pass caught and fixed a real menu ARIA structure issue.
+  formatting, data validation, unit tests, build, export checks, the
+  Playwright/axe suite and Lighthouse CI against the built export. Lighthouse
+  enforces accessibility and SEO scores and warns on performance, best
+  practices, LCP, CLS and TBT using median runs; reports are uploaded to
+  temporary public storage and saved as CI artifacts. CI also publishes the
+  accessibility summary and reports. The axe pass caught and fixed a real menu
+  ARIA structure issue.
 
 ### Design and engineering notes
 
@@ -66,13 +70,11 @@ attribution docs.
 - The visual language is editorial and restrained, letting the type specimens
   carry the page while still including dark mode and motion polish.
 
-Possible next steps: Lighthouse performance budgets.
-
 ## Tech stack
 
 Next.js 16 (App Router, static export), React 19, TypeScript, Tailwind CSS v4,
-Vitest and Testing Library, Playwright with axe-core, and Node scripts for
-importing and validating the dataset.
+Vitest and Testing Library, Playwright with axe-core, Lighthouse CI, and Node
+scripts for importing and validating the dataset.
 
 ## Requirements
 
@@ -86,6 +88,7 @@ npm run dev              # local development
 npm run build            # static export to out/
 npm run preview          # serve out/ (npx serve, downloaded on demand)
 npm run check:export     # QA the exported out/ after a build
+npm run lighthouse       # Lighthouse CI against out/ (build first)
 npm test                 # unit and component tests (Vitest)
 npx playwright install chromium  # once, to install the test browser
 npm run test:e2e         # Playwright + axe smoke tests against out/

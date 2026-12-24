@@ -35,3 +35,6 @@ out
 # Playwright
 /playwright-report
 /test-results
+
+# Lighthouse CI
+/.lighthouseci

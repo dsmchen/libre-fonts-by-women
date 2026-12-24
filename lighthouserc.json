@@ -1,0 +1,50 @@
+{
+  "ci": {
+    "collect": {
+      "startServerCommand": "node scripts/serve-export.mjs",
+      "startServerReadyPattern": "Serving out/",
+      "url": [
+        "http://127.0.0.1:4173/",
+        "http://127.0.0.1:4173/fonts/fraunces/",
+        "http://127.0.0.1:4173/fonts/lexend/",
+        "http://127.0.0.1:4173/about/"
+      ],
+      "numberOfRuns": 3
+    },
+    "assert": {
+      "assertions": {
+        "categories:performance": [
+          "warn",
+          { "minScore": 0.9, "aggregationMethod": "median" }
+        ],
+        "categories:accessibility": [
+          "error",
+          { "minScore": 1, "aggregationMethod": "median" }
+        ],
+        "categories:best-practices": [
+          "warn",
+          { "minScore": 0.95, "aggregationMethod": "median" }
+        ],
+        "categories:seo": [
+          "error",
+          { "minScore": 1, "aggregationMethod": "median" }
+        ],
+        "largest-contentful-paint": [
+          "warn",
+          { "maxNumericValue": 2500, "aggregationMethod": "median" }
+        ],
+        "cumulative-layout-shift": [
+          "warn",
+          { "maxNumericValue": 0.1, "aggregationMethod": "median" }
+        ],
+        "total-blocking-time": [
+          "warn",
+          { "maxNumericValue": 300, "aggregationMethod": "median" }
+        ]
+      }
+    },
+    "upload": {
+      "target": "temporary-public-storage"
+    }
+  }
+}
