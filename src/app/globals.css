@@ -99,6 +99,53 @@
   }
 }
 
+.axis-range {
+  --range-progress: 0%;
+  --range-height: 1.25rem;
+  --range-track-height: 2px;
+  --range-thumb-size: 0.875rem;
+  --range-track-background: linear-gradient(
+    to right,
+    var(--color-accent) var(--range-progress),
+    var(--color-rule) var(--range-progress)
+  );
+  appearance: none;
+  height: var(--range-height);
+  border-radius: calc(var(--range-height) / 2);
+  background: transparent;
+  cursor: pointer;
+}
+
+.axis-range::-webkit-slider-runnable-track {
+  height: var(--range-track-height);
+  border-radius: calc(var(--range-track-height) / 2);
+  background: var(--range-track-background);
+}
+
+.axis-range::-webkit-slider-thumb {
+  width: var(--range-thumb-size);
+  height: var(--range-thumb-size);
+  margin-top: calc((var(--range-track-height) - var(--range-thumb-size)) / 2);
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-accent);
+  appearance: none;
+}
+
+.axis-range::-moz-range-track {
+  height: var(--range-track-height);
+  border-radius: calc(var(--range-track-height) / 2);
+  background: var(--range-track-background);
+}
+
+.axis-range::-moz-range-thumb {
+  width: var(--range-thumb-size);
+  height: var(--range-thumb-size);
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-accent);
+}
+
 .filter-pills {
   scrollbar-width: none;
 }

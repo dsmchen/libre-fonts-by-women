@@ -1,4 +1,5 @@
 import { useId } from 'react'
+import type { CSSProperties } from 'react'
 import type { SpecimenFaceOption } from '@/lib/specimen'
 import type { FontAxis, FontFace, FontFaceVariant } from '@/types/font'
 
@@ -220,7 +221,7 @@ export function SpecimenControls({
                     </output>
                   </div>
                   <input
-                    className="mt-1 w-full accent-accent"
+                    className="axis-range mt-1 w-full"
                     id={fieldId}
                     max={axis.max}
                     min={axis.min}
@@ -228,6 +229,15 @@ export function SpecimenControls({
                       onAxisChange(axis.tag, Number(event.target.value))
                     }
                     step={1}
+                    style={
+                      {
+                        '--range-progress': `${
+                          axis.max === axis.min
+                            ? 0
+                            : ((value - axis.min) / (axis.max - axis.min)) * 100
+                        }%`,
+                      } as CSSProperties
+                    }
                     type="range"
                     value={value}
                   />
