@@ -629,7 +629,7 @@ test.describe('catalogue smoke tests', () => {
     await expect.poll(async () => (await preview()).weight).toBe('900')
 
     const wonk = page.getByRole('switch', { name: /Wonk/ })
-    const wonkTrack = wonk.locator('xpath=following-sibling::span').first()
+    const wonkTrack = wonk.locator('..')
     await expect(wonk).not.toBeChecked()
     await wonkTrack.click()
     await expect(wonk).toBeChecked()

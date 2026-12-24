@@ -20,6 +20,9 @@ const AXIS_LABELS: Record<string, string> = {
   WONK: 'Wonk',
 }
 
+// Fraunces only applies the WONK axis to glyphs at optical sizes 22 and up.
+const WONK_MIN_OPSZ = 22
+
 type SpecimenControlsProps = {
   axes: readonly FontAxis[]
   axisValues: Readonly<Record<string, number>>
@@ -174,36 +177,48 @@ export function SpecimenControls({
               const fieldId = `${axisId}-${axis.tag}`
               const value = axisValues[axis.tag] ?? axis.default
               if (isToggleAxis(axis)) {
+                const hintId = `${fieldId}-hint`
+                const disabled =
+                  axis.tag === 'WONK' &&
+                  (axisValues.opsz ?? Infinity) < WONK_MIN_OPSZ
                 return (
                   <label
-                    className="flex cursor-pointer items-start justify-between gap-4 self-start"
+                    className="flex cursor-pointer flex-col gap-1 self-start has-[:disabled]:cursor-not-allowed"
                     htmlFor={fieldId}
                     key={axis.tag}
                   >
-                    <span className={AXIS_LABEL}>{axisLabel(axis.tag)}</span>
-                    <span className="relative inline-flex shrink-0">
-                      <input
-                        checked={value >= axis.max}
-                        className="peer sr-only"
-                        id={fieldId}
-                        onChange={(event) =>
-                          onAxisChange(
-                            axis.tag,
-                            event.target.checked ? axis.max : axis.min,
-                          )
-                        }
-                        role="switch"
-                        type="checkbox"
-                      />
-                      <span
-                        aria-hidden="true"
-                        className="h-5 w-9 rounded-full border border-rule bg-paper transition-colors peer-checked:border-ink peer-checked:bg-ink peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent"
-                      />
-                      <span
-                        aria-hidden="true"
-                        className="pointer-events-none absolute top-1/2 left-0.5 h-3.5 w-3.5 -translate-y-1/2 rounded-full bg-muted transition-transform peer-checked:translate-x-4 peer-checked:bg-paper"
-                      />
+                    <span className="flex w-full items-start justify-between gap-4">
+                      <span className={AXIS_LABEL}>{axisLabel(axis.tag)}</span>
+                      <span className="relative inline-flex h-5 w-9 shrink-0 items-center rounded-full border border-rule bg-paper px-0.5 transition-colors has-[:checked]:border-ink has-[:checked]:bg-ink has-[:disabled]:opacity-50 has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-accent">
+                        <input
+                          aria-describedby={disabled ? hintId : undefined}
+                          checked={value >= axis.max}
+                          className="peer sr-only"
+                          disabled={disabled}
+                          id={fieldId}
+                          onChange={(event) =>
+                            onAxisChange(
+                              axis.tag,
+                              event.target.checked ? axis.max : axis.min,
+                            )
+                          }
+                          role="switch"
+                          type="checkbox"
+                        />
+                        <span
+                          aria-hidden="true"
+                          className="pointer-events-none h-3.5 w-3.5 rounded-full bg-muted transition-transform peer-checked:translate-x-4 peer-checked:bg-paper"
+                        />
+                      </span>
                     </span>
+                    {disabled ? (
+                      <span
+                        className="text-[0.65rem] leading-snug text-muted"
+                        id={hintId}
+                      >
+                        Needs optical size 22+
+                      </span>
+                    ) : null}
                   </label>
                 )
               }

@@ -623,6 +623,42 @@ test('drives variable font axes and defaults to the roman face', () => {
   expect(sample.style.fontWeight).toBe('700')
 })
 
+test('disables Wonk below the optical size where it applies', () => {
+  const faces: FontFace[] = [
+    {
+      family: 'fraunces-variable',
+      file: 'fraunces-variable.woff2',
+      weight: 400,
+      weightRange: [100, 900],
+      style: 'normal',
+      variable: true,
+    },
+  ]
+  const axes = [
+    { tag: 'WONK', min: 0, max: 1, default: 0 },
+    { tag: 'opsz', min: 9, max: 144, default: 48 },
+    { tag: 'wght', min: 100, max: 900, default: 400 },
+  ]
+  render(<FontSpecimen axes={axes} faces={faces} family="fraunces-variable" />)
+
+  const wonk = screen.getByRole('switch', {
+    name: /Wonk/,
+  }) as HTMLInputElement
+  const opticalSize = screen.getByRole('slider', { name: /Optical size/ })
+
+  expect(wonk.disabled).toBe(false)
+  expect(screen.queryByText('Needs optical size 22+')).toBeNull()
+
+  fireEvent.change(opticalSize, { target: { value: '21' } })
+  expect(wonk.disabled).toBe(true)
+  expect(wonk.getAttribute('aria-describedby')).toBeTruthy()
+  expect(screen.getByText('Needs optical size 22+')).toBeTruthy()
+
+  fireEvent.change(opticalSize, { target: { value: '22' } })
+  expect(wonk.disabled).toBe(false)
+  expect(screen.queryByText('Needs optical size 22+')).toBeNull()
+})
+
 test('offers static italic styles alongside a variable roman face', () => {
   const faces: FontFace[] = [
     {
