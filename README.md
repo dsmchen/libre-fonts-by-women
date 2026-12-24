@@ -11,15 +11,15 @@ a collection by Loraine Furter.
 | :-----------------------------------------------------: | :---------------------------------------------------: |
 | ![Index in light mode](docs/screenshots/home-light.png) | ![Index in dark mode](docs/screenshots/home-dark.png) |
 
-|                     Font detail (Literata)                     |                        Mobile index                        |
+|                     Font detail (Fraunces)                     |                        Mobile index                        |
 | :------------------------------------------------------------: | :--------------------------------------------------------: |
-| ![Literata font detail page](docs/screenshots/font-detail.png) | ![Mobile index in light mode](docs/screenshots/mobile.png) |
+| ![Fraunces font detail page](docs/screenshots/font-detail.png) | ![Mobile index in light mode](docs/screenshots/mobile.png) |
 
 ## About this project
 
 Libre Fonts by Women is based on _Badass Libre Fonts by Womxn_ (2018), a
 collection by Loraine Furter. This re-edition rebuilds the original catalogue as
-a fast, accessible static archive: every font can be previewed in the browser,
+a fast, accessible static archive. Every font can be previewed in the browser,
 filtered by category, script or search, and traced back to its source and
 license.
 
@@ -33,31 +33,31 @@ attribution docs.
   sorting are synced to the URL so views can be shared. Keyboard shortcuts cover
   search (`⌘K` / `Ctrl K`, `/`, `Escape`), dropdown navigation and previous/next
   font browsing.
-- **Live specimens** — index specimens load lazily as rows enter the viewport,
-  and each font page has an editable sample, weight and style controls for
-  static families with multiple vendored faces, live variable-axis sliders for
-  every family whose metadata records axes, plus a preview of every face. All
-  93 records (85 families, 235 faces) are included with their original licenses
-  and source links.
+- **Live specimens** — index specimens load lazily as rows enter the viewport.
+  Each font page has an editable sample, weight and style controls for static
+  families with multiple vendored faces, and variable-axis sliders or
+  binary-axis switches (such as Fraunces’ Wonk) for families whose metadata
+  records axes. Every face is previewed. All 93 records (85 families, 235 faces)
+  include their original licenses and source links.
 - **Considered interface details** — system, light and dark themes persist in
   `localStorage` and sync across tabs; custom dropdowns support full keyboard
   use; micro-interactions respect `prefers-reduced-motion`.
 - **Data pipeline, not hand-maintained pages** — scripts import the original
-  archive, merge enrichment overrides, validate records and vendored files,
-  generate the sitemap, and check the exported site for broken internal links,
-  missing fonts, license notices and attribution.
+  archive, merge enrichment overrides, and validate records and vendored files.
+  They also generate the sitemap and check the exported site for broken
+  internal links, missing fonts, license notices and attribution.
 - **Verified before shipping** — Vitest covers search, filters, keyboard
   navigation, theme handling and interactive components. Playwright smoke tests
   exercise URL-synced filters, theme persistence across tabs, keyboard
-  navigation and a 375px mobile viewport against the built export, while
-  axe-core scans key pages and states against WCAG 2.1/2.2 A and AA. CI runs
-  lint, formatting, data validation, unit tests, build, export checks and the
-  Playwright/axe suite, and publishes the accessibility summary and reports.
-  The axe pass also caught and fixed a real menu ARIA structure issue.
+  navigation and a 375px mobile viewport against the built export. Axe-core
+  scans key pages and states against WCAG 2.1/2.2 A and AA. CI runs lint,
+  formatting, data validation, unit tests, build, export checks and the
+  Playwright/axe suite. It also publishes the accessibility summary and
+  reports. The axe pass caught and fixed a real menu ARIA structure issue.
 
 ### Design and engineering notes
 
-- The site is a static export with no server runtime; the catalogue data is
+- The site is a static export with no server runtime. The catalogue data is
   compiled into the export, and the interactive index hydrates from URL
   parameters.
 - Font files are self-hosted in `public/fonts/` with their license texts
