@@ -62,6 +62,29 @@ export function FontNav({ previous, next }: FontNavProps) {
 const KEYCAP =
   'hidden h-5 min-w-5 items-center justify-center border border-rule px-1 text-xs leading-none tracking-normal text-muted sm:inline-flex'
 
+function ArrowIcon({ direction }: { direction: 'left' | 'right' }) {
+  return (
+    <svg
+      aria-hidden="true"
+      className="h-3 w-3"
+      fill="none"
+      stroke="currentColor"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth="1.5"
+      viewBox="0 0 24 24"
+    >
+      <path
+        d={
+          direction === 'left'
+            ? 'M19 12H5m6-6-6 6 6 6'
+            : 'M5 12h14m-6-6 6 6-6 6'
+        }
+      />
+    </svg>
+  )
+}
+
 function NavLink({
   direction,
   font,
@@ -88,13 +111,13 @@ function NavLink({
       >
         {isNext ? null : (
           <kbd aria-hidden="true" className={KEYCAP}>
-            ←
+            <ArrowIcon direction="left" />
           </kbd>
         )}
         <span>{direction}</span>
         {isNext ? (
           <kbd aria-hidden="true" className={KEYCAP}>
-            →
+            <ArrowIcon direction="right" />
           </kbd>
         ) : null}
       </span>

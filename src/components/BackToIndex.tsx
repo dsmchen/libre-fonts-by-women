@@ -56,7 +56,18 @@ export function BackToIndex() {
       href="/"
       onClick={handleClick}
     >
-      <span aria-hidden="true">←</span>
+      <svg
+        aria-hidden="true"
+        className="h-3.5 w-3.5 shrink-0"
+        fill="none"
+        stroke="currentColor"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        strokeWidth="1.5"
+        viewBox="0 0 24 24"
+      >
+        <path d="M19 12H5m6-6-6 6 6 6" />
+      </svg>
       All fonts
     </Link>
   )

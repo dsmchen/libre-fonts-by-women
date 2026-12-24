@@ -162,43 +162,51 @@
 
 .link-sweep,
 .link-sweep-base {
-  text-decoration: none;
-  background-repeat: no-repeat;
-  background-position: 0 100%;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
+  position: relative;
   padding-bottom: 0.16em;
   transition:
-    background-size var(--motion-duration-slow) var(--motion-ease-out),
-    color var(--motion-duration-fast) var(--motion-ease-out);
+    color var(--motion-duration-fast) var(--motion-ease-out),
+    text-decoration-color var(--motion-duration-fast) var(--motion-ease-out);
 }
 
-.link-sweep {
-  background-image: linear-gradient(var(--color-accent), var(--color-accent));
-  background-size: 0% 1px;
+.link-sweep:not(.link-sweep-base) {
+  text-decoration: none;
+}
+
+.link-sweep:not(.link-sweep-base)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  background-color: var(--color-accent);
+  pointer-events: none;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform var(--motion-duration-slow) var(--motion-ease-out);
 }
 
 .link-sweep-base {
-  background-image:
-    linear-gradient(var(--color-accent), var(--color-accent)),
-    linear-gradient(var(--color-rule), var(--color-rule));
-  background-size:
-    0% 1px,
-    100% 1px;
+  text-decoration: underline;
+  text-decoration-color: var(--color-rule);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
 }
 
 .link-sweep:hover,
 .link-sweep:focus-visible {
-  background-size: 100% 1px;
   color: var(--color-accent);
+}
+
+.link-sweep:not(.link-sweep-base):hover::after,
+.link-sweep:not(.link-sweep-base):focus-visible::after {
+  transform: scaleX(1);
 }
 
 .link-sweep-base:hover,
 .link-sweep-base:focus-visible {
-  background-size:
-    100% 1px,
-    100% 1px;
-  color: var(--color-accent);
+  text-decoration-color: var(--color-accent);
 }
 
 .font-row-link {
@@ -345,6 +353,7 @@
 @media (prefers-reduced-motion: reduce) {
   .link-sweep,
   .link-sweep-base,
+  .link-sweep:not(.link-sweep-base)::after,
   .font-row-link::before,
   .font-row-name::after {
     transition: none;

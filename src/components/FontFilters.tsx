@@ -7,7 +7,7 @@ import type { SortKey } from '@/lib/font-index'
 import { isTypingTarget } from '@/lib/keyboard'
 
 const PILL =
-  'shrink-0 border border-rule px-2.5 py-1 text-[0.65rem] uppercase tracking-[0.14em] text-muted transition-colors hover:border-ink hover:text-ink aria-pressed:border-ink aria-pressed:bg-ink aria-pressed:text-paper'
+  'shrink-0 border border-rule bg-paper px-2.5 py-1 text-[0.65rem] uppercase tracking-[0.14em] text-muted transition-colors hover:border-ink hover:text-ink aria-pressed:border-ink aria-pressed:bg-ink aria-pressed:text-paper'
 
 const SORT_OPTIONS: ReadonlyArray<{ value: SortKey; label: string }> = (
   Object.keys(SORTS) as SortKey[]
