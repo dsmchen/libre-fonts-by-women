@@ -4,6 +4,7 @@ import type { ReactNode } from 'react'
 import fontData from '@/data/fonts.json'
 import type { FontRecord } from '@/types/font'
 import { BackToIndex } from '@/components/BackToIndex'
+import { ExternalArrow } from '@/components/ExternalArrow'
 import { FontNav } from '@/components/FontNav'
 import type { NavFont } from '@/components/FontNav'
 import { FontSpecimen } from '@/components/FontSpecimen'
@@ -140,6 +141,7 @@ export default async function FontPage({ params }: FontPageProps) {
                   href={font.license.url}
                 >
                   {font.license.name}
+                  <ExternalArrow />
                 </a>
               ) : (
                 font.license.name
@@ -215,18 +217,7 @@ export default async function FontPage({ params }: FontPageProps) {
             <li key={link.url}>
               <a className="link-sweep link-sweep-base" href={link.url}>
                 {linkLabel(link, font.links)}
-                <svg
-                  aria-hidden="true"
-                  className="ml-1 inline-block h-3 w-3 align-[-0.125em] text-muted"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth="1.5"
-                  viewBox="0 0 24 24"
-                >
-                  <path d="M7 17 17 7M7 7h10v10" />
-                </svg>
+                <ExternalArrow />
               </a>
             </li>
           ))}

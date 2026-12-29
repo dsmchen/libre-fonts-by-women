@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { ExternalArrow } from './ExternalArrow'
 
 export function SiteFooter() {
   return (
@@ -24,6 +25,7 @@ export function SiteFooter() {
             href="https://github.com/dsmchen/libre-fonts-by-women"
           >
             Source on GitHub
+            <ExternalArrow />
           </a>
         </p>
       </div>
